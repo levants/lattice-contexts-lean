@@ -1,0 +1,78 @@
+# Correspondence between the paper and Lean
+
+[RESULTS.md](RESULTS.md) lists all 48 numbered results and their 48
+local proof blocks in the active manuscript. Ten definitions and one
+remark are indexed separately in [coverage-checks.json](coverage-checks.json).
+The declaration count in the audit also includes foundational lemmas,
+helper results and data definitions.
+
+## Hypotheses
+
+The lattice foundations use `Lean.Order.CompleteLattice`: a partial order
+with a supremum for every predicate. `⊑` denotes the paper's `≤`.
+There is no added finiteness, distributivity, or nonempty-family
+restriction. `Context` assumes downward closure and arbitrary join closure
+in both incidence coordinates; its Galois maps and closure laws are
+proved. `Bond` adds exactly the two closed-generator identities. `Info`
+assumes only the incidence law for two functions, with no monotonicity
+assumption. Classical point carriers may be empty. Sets are predicates.
+
+The six companion foundation modules are bundled in this project and
+compiled with its own version pins. The manuscript result numbers in
+[RESULTS.md](RESULTS.md) are generated from the current TeX auxiliary file.
+
+The categorical layer uses Mathlib `Category`, `Functor`, full
+subcategories, natural isomorphisms, `Equivalence`, and `Adjunction`.
+Object and attribute carriers in a bundled category share a fixed Lean
+universe. The underlying algebraic statements generally allow separate
+universes. The terminal-object obstruction and the counterexample to
+fullness are instantiated at universe zero. In particular, the former
+also proves failure of Mathlib `HasTerminal` and `HasLimits`, rather than
+leaving the consequence to an informal category-theoretic argument.
+
+The axiom audit checks every indexed named theorem and definition,
+including data definitions whose fields contain proofs. Category and
+functor laws enter their transitive dependencies. Only `propext`,
+`Classical.choice`, and `Quot.sound` are permitted. The source scan rejects
+admissions, `native_decide`, custom axioms, and unsafe declarations.
+`leanchecker --fresh --verbose BondChecksFactorization` replays the compiled
+root module with Lean's own kernel. It is not a second, independently
+implemented proof checker.
+
+## Guide by mathematical construction
+
+| Paper | Lean interpretation |
+| --- | --- |
+| §§3–4 | `Context` implements the two arbitrary-join axioms, and `Bond` adds closure of the two generators. `Bond.comp_F` and `Bond.comp_G` calculate the two composite generators. The finite chain example has actual bond witnesses. |
+| §5 | Classical extents and intents on the underlying sets are principal ideals. Rectangle lifting and singleton recovery are inverses. The functors, natural isomorphisms and adjoint equivalences are Mathlib objects. |
+| §§6–8 | Functional pairs initially have arbitrary component functions. The induced bond recovers a normalized pair with closure-valued components. Ordinary function composition gives the normalized category, with the closure pair as identity. The concept equivalence and the quotient universal property are checked separately. |
+| §9 | Transposing the incidence exchanges the carriers and reverses the arrow. The dual bond test uses the transposed target, with the original carrier orders. |
+| §10 | The image contains target extents in the range on closed source extents. Its lattice structure uses joins in the closed target and meets computed inside the image. Its incidence is the restriction of target incidence. The epic and monic factors are Mathlib morphisms. |
+| §§6, 10–11 | [BondChecksCarrierModels.lean](BondChecksCarrierModels.lean) contains both direct-image criteria, the two legs through the polarity of the bond, the unique comparison isomorphism with both triangles and the exact image of the three-element example. |
+
+## Image, uniqueness and orthogonality
+
+[BondChecksMonics.lean](BondChecksMonics.lean) tests cancellation against
+a two-element context. [BondChecksBalanced.lean](BondChecksBalanced.lean)
+turns the kernel criteria into identities of closures and constructs an
+actual inverse to a bimorphism. [BondChecksSubcontexts.lean](BondChecksSubcontexts.lean)
+treats restrictions, including the nullary joins and meets.
+[BondChecksImage.lean](BondChecksImage.lean) retains the original
+attribute carrier when restricting the image. The point witness in
+`Image` belongs to the full source extent lattice.
+
+[BondChecksUniqueness.lean](BondChecksUniqueness.lean) identifies the
+image carriers of alternative factorizations and constructs the unique
+commuting isomorphism. [BondChecksFactorization.lean](BondChecksFactorization.lean)
+proves uniqueness even among all bonds satisfying the first triangle.
+Its `diagonal_unique` states existence and uniqueness for every epic/monic
+square. The Mathlib weak factorization system instance packages existence;
+the separate uniqueness theorem supplies orthogonality.
+
+## Reading the evidence
+
+The source scan and kernel replay apply to the formal declarations under
+the pinned toolchain. The manuscript map documents their interpretation.
+Hash and label checks identify the text audited and detect missing units;
+the correspondence between a Lean proposition and its printed statement
+requires mathematical reading. See [README.md](README.md) for reproduction.

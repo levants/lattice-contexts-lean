@@ -1,0 +1,782 @@
+{
+  "schema": 1,
+  "root_module": "BondChecksFactorization",
+  "results": [
+    {
+      "label": "categories:prop:singleton-determination-powersets",
+      "declarations": [
+        "BondChecks.singleton_determination"
+      ],
+      "correspondence": "Arbitrary sets, including empty carriers."
+    },
+    {
+      "label": "categories:thm:classical-specialization-equivalence-to-lt-bonds",
+      "declarations": [
+        "BondChecks.classical_bond_iff",
+        "BondChecks.ClassicalBond.lift",
+        "BondChecks.ClassicalBond.recover"
+      ],
+      "correspondence": "Both directions for a prescribed raw relation, with row and column closure."
+    },
+    {
+      "label": "categories:cor:galois-connection-composition-phi-and-psi",
+      "declarations": [
+        "BondChecks.Bond.comp_F",
+        "BondChecks.Bond.comp_G"
+      ],
+      "correspondence": "Exact operator formulas."
+    },
+    {
+      "label": "categories:thm:classical-bond-composition-equiv-def",
+      "declarations": [
+        "BondChecks.ClassicalBond.comp_incidence",
+        "BondChecks.ClassicalBond.lift_comp",
+        "BondChecks.ClassicalBond.lift_singleton"
+      ],
+      "correspondence": "The classical composite is identified by its universal formula, rather than assumed equal."
+    },
+    {
+      "label": "categories:prop:comp-bonds-galois-ideal",
+      "declarations": [
+        "BondChecks.Bond.ofGalois",
+        "BondChecks.Bond.comp"
+      ],
+      "correspondence": "The constructed Context carries both downward and arbitrary-join closure proofs."
+    },
+    {
+      "label": "categories:thm:comp-bonds-bond",
+      "declarations": [
+        "BondChecks.Bond.comp"
+      ],
+      "correspondence": "Both closed-generator conditions are checked as structure fields."
+    },
+    {
+      "label": "categories:cor:classical-lifted-composition-equality",
+      "declarations": [
+        "BondChecks.ClassicalBond.lift_comp"
+      ],
+      "correspondence": "Equality of the full lifted relations."
+    },
+    {
+      "label": "categories:prop:identity-bonds",
+      "declarations": [
+        "BondChecks.Bond.id",
+        "BondChecks.Bond.id_comp",
+        "BondChecks.Bond.comp_id"
+      ],
+      "correspondence": "Both unit laws."
+    },
+    {
+      "label": "categories:prop:associativity-of-composition",
+      "declarations": [
+        "BondChecks.Bond.assoc",
+        "BondChecks.Bond.comp"
+      ],
+      "correspondence": "All iterated composites are typed bonds."
+    },
+    {
+      "label": "categories:cor:classical-realization-full-faithful",
+      "declarations": [
+        "BondChecks.Categorical.classicalPower",
+        "BondChecks.Categorical.classicalPowerFullyFaithful",
+        "BondChecks.Categorical.classicalToPowerFullyFaithful"
+      ],
+      "correspondence": "Actual functors; the image object property is precisely being an associated power context."
+    },
+    {
+      "label": "powerfunctors:lem:principal-derivations",
+      "declarations": [
+        "BondChecks.up_principal",
+        "BondChecks.down_principal",
+        "BondChecks.double_up_principal",
+        "BondChecks.double_down_principal",
+        "BondChecks.closed_extent_iff_principal",
+        "BondChecks.closed_intent_iff_principal"
+      ],
+      "correspondence": "Includes both fixed-point consequences."
+    },
+    {
+      "label": "powerfunctors:thm:bond-condition-equivalence",
+      "declarations": [
+        "BondChecks.bondOfClassical",
+        "BondChecks.bondOfClassical_incidence",
+        "BondChecks.bond_classical_rows",
+        "BondChecks.bond_classical_columns",
+        "BondChecks.Categorical.restore",
+        "BondChecks.Categorical.underlying_restore",
+        "BondChecks.Categorical.restore_underlying"
+      ],
+      "correspondence": "Both directions retain the same relation; no extra order condition is imposed on a classical bond."
+    },
+    {
+      "label": "powerfunctors:prop:bond-composition-compatibility",
+      "declarations": [
+        "BondChecks.classical_composition",
+        "BondChecks.Categorical.underlying"
+      ],
+      "correspondence": "The universal classical formula and the functor composition field identify the relations."
+    },
+    {
+      "label": "powerfunctors:thm:underlying-bond-functor",
+      "declarations": [
+        "BondChecks.Categorical.underlying",
+        "BondChecks.Categorical.underlyingFullyFaithful"
+      ],
+      "correspondence": "Bundled Mathlib functor and FullyFaithful data."
+    },
+    {
+      "label": "powerfunctors:thm:power-bond-functor",
+      "declarations": [
+        "BondChecks.Bond.rectangle",
+        "BondChecks.Bond.rectangle_id",
+        "BondChecks.Bond.rectangle_comp",
+        "BondChecks.Categorical.powerFunctor",
+        "BondChecks.Categorical.powerFullyFaithful"
+      ],
+      "correspondence": "Full subcategory target and full-faithfulness."
+    },
+    {
+      "label": "powerfunctors:prop:classical-comparison",
+      "declarations": [
+        "BondChecks.classicalLambda",
+        "BondChecks.classicalRho",
+        "BondChecks.classical_rho_lambda",
+        "BondChecks.classical_lambda_rho",
+        "BondChecks.classical_lambda_natural",
+        "BondChecks.Categorical.classicalUnit"
+      ],
+      "correspondence": "Arbitrary classical point sets; exact comparison relations."
+    },
+    {
+      "label": "powerfunctors:prop:canonical-power-comparison",
+      "declarations": [
+        "BondChecks.lambda_incidence",
+        "BondChecks.rho_incidence",
+        "BondChecks.rho_lambda",
+        "BondChecks.lambda_rho",
+        "BondChecks.Categorical.powerUnit"
+      ],
+      "correspondence": "Mathlib natural isomorphism, including both naturality directions. The condensed TeX proof transfers the classical comparison through the fully faithful underlying-bond functor. Lean establishes the same comparison and naturality directly."
+    },
+    {
+      "label": "powerfunctors:thm:bond-adjoint-equivalences",
+      "declarations": [
+        "BondChecks.Categorical.classicalEquivalence",
+        "BondChecks.Categorical.powerEquivalence",
+        "BondChecks.Categorical.powerReflection",
+        "BondChecks.Categorical.powerCoreflection",
+        "BondChecks.Categorical.classicalLeftAdjunction",
+        "BondChecks.Categorical.classicalRightAdjunction",
+        "BondChecks.Categorical.classical_lambda_coherence",
+        "BondChecks.Categorical.classical_rho_coherence",
+        "BondChecks.Categorical.underlying_lambda_coherence",
+        "BondChecks.Categorical.underlying_rho_coherence",
+        "BondChecks.Categorical.rectangle_lambda_coherence",
+        "BondChecks.Categorical.rectangle_rho_coherence"
+      ],
+      "correspondence": "All four adjunctions, coherence, and triangle equations. The optional reflective/coreflective terminology is omitted from the revised statement."
+    },
+    {
+      "label": "powerfunctors:lem:closure-invariance",
+      "declarations": [
+        "CharacterizationsChecks.normalized_invariant",
+        "BondChecks.Info.normalized_input"
+      ],
+      "correspondence": "Both component identities follow from equality of incidence fibers."
+    },
+    {
+      "label": "powerfunctors:thm:underlying-info-functor",
+      "declarations": [
+        "BondChecks.Categorical.underlyingInfo",
+        "BondChecks.Categorical.underlyingInfoFullyFaithful"
+      ],
+      "correspondence": "The underlying functor retains both arbitrary component functions and their incidence law."
+    },
+    {
+      "label": "powerfunctors:cor:infomorphism-isomorphisms",
+      "declarations": [
+        "BondChecks.Categorical.infoIso",
+        "BondChecks.Categorical.info_isIso_iff",
+        "BondChecks.Categorical.underlyingInfo_isIso_iff"
+      ],
+      "correspondence": "Bijections suffice; reverse incidence is derived in infoIso, as in the simplified manuscript statement."
+    },
+    {
+      "label": "powerfunctors:thm:power-info-functor",
+      "declarations": [
+        "BondChecks.PointInfo.lift",
+        "BondChecks.PointInfo.lift_id",
+        "BondChecks.PointInfo.lift_comp",
+        "BondChecks.PointInfo.lift_faithful",
+        "BondChecks.Categorical.powerInfo",
+        "BondChecks.Categorical.powerInfo_faithful",
+        "BondChecks.Categorical.powerInfo_not_full"
+      ],
+      "correspondence": "Exact direct images and a well-typed power-subcategory counterexample to fullness."
+    },
+    {
+      "label": "bondinfos:thm:infomorphism-induced-bond",
+      "declarations": [
+        "BondChecks.Info.induced",
+        "BondChecks.Info.induced_incidence",
+        "BondChecks.Info.induced_F",
+        "BondChecks.Info.induced_G"
+      ],
+      "correspondence": "Incidence and both operators."
+    },
+    {
+      "label": "bondinfos:prop:infomorphism-identity",
+      "declarations": [
+        "BondChecks.Info.induced_id",
+        "BondChecks.Info.induced_comp",
+        "BondChecks.Categorical.inducedBond"
+      ],
+      "correspondence": "Exact bond equality. Bundled Mathlib functor.",
+      "merged_from": [
+        "bondinfos:prop:infomorphism-identity",
+        "bondinfos:prop:infomorphism-composition",
+        "bondinfos:thm:infomorphism-to-bond-functor"
+      ]
+    },
+    {
+      "label": "bondinfos:thm:bond-induced-infomorphism",
+      "declarations": [
+        "BondChecks.Bond.representative",
+        "BondChecks.Bond.representative_normalized"
+      ],
+      "correspondence": "Incidence law and closed values, without assuming monotonicity of a raw infomorphism."
+    },
+    {
+      "label": "bondinfos:prop:bond-infomorphism-round-trip",
+      "declarations": [
+        "BondChecks.Bond.induced_representative",
+        "BondChecks.Bond.representative_induced"
+      ],
+      "correspondence": "Both round trips; component formulas are the definitions of normalize."
+    },
+    {
+      "label": "bondinfos:cor:normalized-infomorphisms-bonds",
+      "declarations": [
+        "BondChecks.Info.normalized_iff",
+        "BondChecks.Info.induced_injective_on_normalized",
+        "BondChecks.Bond.induced_representative",
+        "BondChecks.Bond.representative_normalized"
+      ],
+      "correspondence": "Injectivity and surjectivity of the restricted maps."
+    },
+    {
+      "label": "bondinfos:prop:bond-induced-concept-adjunction",
+      "declarations": [
+        "BondChecks.bondLeft",
+        "BondChecks.bondRight",
+        "BondChecks.bond_concept_adjunction",
+        "CharacterizationsChecks.Context.toConcept",
+        "CharacterizationsChecks.Context.toExtent",
+        "CharacterizationsChecks.Context.toExtent_toConcept",
+        "CharacterizationsChecks.Context.toConcept_toExtent",
+        "CharacterizationsChecks.Context.concept_order",
+        "BondChecks.conceptPairLeft_formula",
+        "BondChecks.conceptPairRight_formula",
+        "BondChecks.conceptPair_adjunction"
+      ],
+      "correspondence": "Both displayed concept-pair formulas and the adjunction are checked explicitly, together with the inverse closed-extent translations."
+    },
+    {
+      "label": "bondinfos:ex:minimal-counterexample",
+      "declarations": [
+        "BondChecks.Categorical.classicalExampleBond",
+        "BondChecks.Categorical.classical_example_no_representative"
+      ],
+      "correspondence": "Exact one-point/two-point example, both closed fibers, and impossibility for any infomorphism."
+    },
+    {
+      "label": "infoquotients:prop:infomorphism-category-not-complete",
+      "declarations": [
+        "BondChecks.Categorical.no_terminal_object",
+        "BondChecks.Categorical.no_hasTerminal",
+        "BondChecks.Categorical.not_complete"
+      ],
+      "correspondence": "Both terminal nonexistence and failure of Mathlib HasLimits; a Type-0 instance realizes the paper category."
+    },
+    {
+      "label": "infoquotients:cor:bond-concept-equivalence",
+      "declarations": [
+        "BondChecks.Info.kernel_comp",
+        "BondChecks.Info.induced_eq_iff_normalize_eq",
+        "BondChecks.Categorical.kernel_iff",
+        "BondChecks.Categorical.quotientBonds",
+        "BondChecks.Categorical.bondQuotient",
+        "BondChecks.Categorical.quotient_bond_functor_inverse",
+        "BondChecks.Categorical.bond_quotient_functor_inverse",
+        "BondChecks.Categorical.quotientConceptEquivalence",
+        "BondChecks.Categorical.bondConceptEquivalence",
+        "BondChecks.Categorical.bondConceptAdjunction",
+        "BondChecks.Categorical.concept_bond_info_strict_inverse",
+        "BondChecks.Categorical.concept_info_bond_strict_inverse"
+      ],
+      "correspondence": "Actual quotient category, strict inverse quotient functors, adjoint equivalence, and strict concept-context isomorphism."
+    },
+    {
+      "label": "dualbonds:prop:transpose-context",
+      "declarations": [
+        "CharacterizationsChecks.Context.transpose",
+        "BondChecks.Categorical.transposed_F",
+        "BondChecks.Categorical.transposed_G",
+        "BondChecks.Categorical.transposed_c",
+        "BondChecks.Categorical.transposed_d",
+        "BondChecks.Categorical.transposeObject_twice"
+      ],
+      "correspondence": "The Context constructor checks all four Galois-ideal fields. Equality of bundled contexts by reduction, not merely an isomorphism.",
+      "merged_from": [
+        "dualbonds:prop:transpose-context",
+        "dualbonds:thm:double-transpose"
+      ]
+    },
+    {
+      "label": "dualbonds:prop:transpose-infomorphism",
+      "declarations": [
+        "BondChecks.Info.transpose",
+        "CharacterizationsChecks.transpose_infomorphism",
+        "BondChecks.Info.transpose_twice",
+        "BondChecks.Info.transpose_comp",
+        "BondChecks.Categorical.infoTranspose",
+        "BondChecks.Categorical.infoTranspose_inverse_one",
+        "BondChecks.Categorical.infoTranspose_inverse_two",
+        "BondChecks.Categorical.infoSelfDuality",
+        "BondChecks.Bond.transpose",
+        "BondChecks.Bond.transpose_twice",
+        "BondChecks.Bond.transpose_comp",
+        "BondChecks.Categorical.bondTranspose",
+        "BondChecks.Categorical.bondTranspose_inverse_one",
+        "BondChecks.Categorical.bondTranspose_inverse_two",
+        "BondChecks.Categorical.bondSelfDuality"
+      ],
+      "correspondence": "Component swap satisfies the reversed incidence law. Strict inverse functor equalities are proved separately from the packaged equivalence. Relation converse and both reversed closure conditions. Strict inverse functor equalities, with the opposite-category types explicit.",
+      "merged_from": [
+        "dualbonds:prop:transpose-infomorphism",
+        "dualbonds:thm:ltinfo-self-dual",
+        "dualbonds:prop:transpose-bond",
+        "dualbonds:thm:ltbond-self-dual"
+      ]
+    },
+    {
+      "label": "dualbonds:prop:dual-bond-as-bond",
+      "declarations": [
+        "BondChecks.dual_bond_iff",
+        "BondChecks.dual_bond_symmetry",
+        "BondChecks.Categorical.dualTransposeOrderIso"
+      ],
+      "correspondence": "All three formulations; transpose swaps the two closure conditions. Actual order isomorphism by relation inclusion, with an involutive inverse.",
+      "merged_from": [
+        "dualbonds:prop:dual-bond-as-bond",
+        "dualbonds:cor:dual-bond-symmetry"
+      ]
+    },
+    {
+      "label": "thm:subcontexts:monic-kernel-characterization",
+      "declarations": [
+        "BondChecks.Monics.equal_composites_row_le",
+        "BondChecks.Monics.equal_composites_row_generators",
+        "BondChecks.Monics.source_generator_eq",
+        "BondChecks.Monics.probeContext",
+        "BondChecks.Monics.probe_context_F",
+        "BondChecks.Monics.probe_context_G",
+        "BondChecks.Monics.probe_c",
+        "BondChecks.Monics.probe_d",
+        "BondChecks.Monics.probe_galois",
+        "BondChecks.Monics.probeBond",
+        "BondChecks.Monics.probe_incidence",
+        "BondChecks.Monics.probe_eq_iff",
+        "BondChecks.Monics.probe_comp_top",
+        "BondChecks.Monics.probe_comp_bottom",
+        "BondChecks.Monics.probe_composites_eq",
+        "BondChecks.Monics.monic_kernel_necessity",
+        "BondChecks.Monics.kernel_cancel",
+        "BondChecks.Monics.monic_kernel_sufficiency",
+        "BondChecks.Monics.monic_iff_same_kernel",
+        "BondChecks.BalancedChecks.transpose_mono_of_epi",
+        "BondChecks.BalancedChecks.epic_kernel_necessity",
+        "BondChecks.BalancedChecks.epic_iff_same_kernel",
+        "BondChecks.Bond.comp_F"
+      ],
+      "correspondence": "Consolidates lem:subcontexts:equal-composite-generators, lem:subcontexts:monic-kernel-necessity, thm:subcontexts:monic-kernel-characterization, thm:subcontexts:epic-kernel-necessity. Both incidence chains are checked, deriving opposite inequalities from equality of composites and concluding by antisymmetry. All raw carrier universes are arbitrary. Necessity uses the stated two-element order context in every bundled universe. The probe relation is literally the displayed union. Both Galois-ideal join conditions, both bond closures, both composite row values, and cancellation by Mathlib Mono are derived. The reverse implication holds for every bond. Actual Mathlib Mono iff equality of row-generator kernels, with no extra hypotheses. The sufficient proof gives equality of incoming generators at every object before concluding equality of bonds. The theorem is a necessary condition for epicity, on target attributes v,w in V. Its proof transposes the cancellation equation and applies the checked monic kernel comparison."
+    },
+    {
+      "label": "cor:subcontexts:monic-source-closure",
+      "declarations": [
+        "BondChecks.BalancedChecks.monic_source_closure",
+        "BondChecks.BalancedChecks.source_kernel_of_closure",
+        "BondChecks.BalancedChecks.monic_iff_source_closure",
+        "BondChecks.BalancedChecks.epic_target_closure",
+        "BondChecks.BalancedChecks.target_kernel_of_closure",
+        "BondChecks.BalancedChecks.epi_of_transpose_mono",
+        "BondChecks.BalancedChecks.epic_iff_same_kernel",
+        "BondChecks.BalancedChecks.epic_iff_target_closure"
+      ],
+      "correspondence": "Consolidates cor:subcontexts:monic-source-closure, cor:subcontexts:epic-target-closure. Both directions: source closure equality is equivalent to Mathlib Mono. The converse uses FGF to recover the row kernel test. Both directions: target closure equality is equivalent to Mathlib Epi. The converse recovers column kernels, applies the full monic test to the transpose, and transposes cancellation back."
+    },
+    {
+      "label": "lem:subcontexts:inverse-incidence",
+      "declarations": [
+        "BondChecks.BalancedChecks.inverse_middle_iff",
+        "BondChecks.BalancedChecks.inverse_incidence_iff",
+        "BondChecks.BalancedChecks.inverse_incidence_chain",
+        "BondChecks.BalancedChecks.inverse_incidence_bond",
+        "BondChecks.BalancedChecks.inverse_galois",
+        "BondChecks.BalancedChecks.inverseBond",
+        "BondChecks.BalancedChecks.inverseBond_incidence",
+        "BondChecks.BalancedChecks.inverseBond_F",
+        "BondChecks.BalancedChecks.inverseBond_G"
+      ],
+      "correspondence": "Consolidates lem:subcontexts:inverse-incidence, cor:subcontexts:inverse-incidence-bond. All five conditions in the expanded chain are checked, including both principal-fiber comparisons of J and the principal-row comparison of I. The middle inverse-incidence equivalence retains the two antitone inequality arguments. The extracted corollary retains the bimorphism hypothesis and reverses the typed endpoints. A checked existential packages the exact incidence relation and both generators; the Galois law and both bond closure fields are derived."
+    },
+    {
+      "label": "thm:subcontexts:balanced-bond-category",
+      "declarations": [
+        "BondChecks.BalancedChecks.comp_inverse_incidence",
+        "BondChecks.BalancedChecks.inverse_comp_incidence",
+        "BondChecks.BalancedChecks.comp_inverse",
+        "BondChecks.BalancedChecks.inverse_comp",
+        "BondChecks.BalancedChecks.isIso_of_monic_epic",
+        "BondChecks.BalancedChecks.bondCategoryBalanced"
+      ],
+      "correspondence": "Consolidates thm:subcontexts:balanced-bond-category. Using the inverse bond of the preceding corollary, the two direct incidence chains prove the inverse equations. The conclusion is actual Mathlib IsIso and Balanced in every bundled universe, with no Sup equivalence used."
+    },
+    {
+      "label": "cor:subcontexts:isomorphism-kernels",
+      "declarations": [
+        "BondChecks.BalancedChecks.isIso_iff_kernels",
+        "BondChecks.BalancedChecks.isIso_iff_closures"
+      ],
+      "correspondence": "Consolidates cor:subcontexts:isomorphism-kernels, cor:subcontexts:isomorphism-closures. Actual Mathlib IsIso iff both pointwise kernel comparisons, using monic and epic sufficiency and the explicit inverse. Actual Mathlib IsIso iff both context closure identities, using both closure characterizations and balancedness."
+    },
+    {
+      "label": "prop:subcontexts:object-restriction-bond",
+      "declarations": [
+        "BondChecks.Subcontexts.inclusionBond",
+        "BondChecks.Subcontexts.inclusion_generators",
+        "BondChecks.Subcontexts.inclusion_postcompose",
+        "BondChecks.Subcontexts.projectionBond",
+        "BondChecks.Subcontexts.projection_generators",
+        "BondChecks.Subcontexts.projection_precompose_transpose",
+        "BondChecks.Subcontexts.projection_precompose"
+      ],
+      "correspondence": "Consolidates prop:subcontexts:object-restriction-bond, prop:subcontexts:restriction-postcomposition, prop:subcontexts:attribute-restriction-bond, prop:subcontexts:restriction-precomposition. General restriction: both triples are contexts and the restricted rows equal the ambient rows. No preservation of ambient joins or meets is assumed; both bond closures are proved. For any such restricted context, postcomposition preserves the underlying relation, with the two targets kept distinct. No sublattice operation assumptions are used. General attribute restriction: both triples are contexts with equal columns on the restricted carrier. Transposition of the general inclusion bond gives the ambient-to-restricted bond and its generators. Equality of the underlying relations follows by transposing the general postcomposition identity. The bonds have distinct sources and the same target."
+    },
+    {
+      "label": "lem:subcontexts:restriction-join-criterion",
+      "declarations": [
+        "BondChecks.RestrictionChecks.restriction_join_criterion"
+      ],
+      "correspondence": "Consolidates lem:subcontexts:restriction-join-criterion. An exact inherited-order restriction is a Context iff F_I of its intrinsic joins equals F_I of ambient joins, for all families including empty ones. The formal statement allows any monotone carrier map; set inclusions are its specified specialization. The proof constructs all Context fields and proves the converse from the restricted join axiom."
+    },
+    {
+      "label": "prop:subcontexts:object-sublattice-context",
+      "declarations": [
+        "BondChecks.Subcontexts.ordinaryObjectContext",
+        "BondChecks.Subcontexts.ordinaryObject_incidence",
+        "BondChecks.Subcontexts.FixedSublattice.sup_val",
+        "BondChecks.Subcontexts.FixedSublattice.inf_val",
+        "BondChecks.Subcontexts.inclusion_postcompose",
+        "BondChecks.Subcontexts.inclusion_cancel",
+        "BondChecks.Subcontexts.ordinaryObject_mono",
+        "BondChecks.Subcontexts.closedObjectContext",
+        "BondChecks.Subcontexts.closedObject_incidence",
+        "BondChecks.Subcontexts.FixedSublattice.bottom_val",
+        "BondChecks.Subcontexts.FixedSublattice.top_val",
+        "BondChecks.Subcontexts.closedObjectBond",
+        "BondChecks.Subcontexts.closedObject_generators",
+        "BondChecks.Subcontexts.closedObject_mono",
+        "BondChecks.Subcontexts.ordinaryAttributeContext",
+        "BondChecks.Subcontexts.ordinaryAttribute_incidence",
+        "BondChecks.Subcontexts.projectionBond",
+        "BondChecks.Subcontexts.ordinaryAttributeBond",
+        "BondChecks.Subcontexts.projection_precompose",
+        "BondChecks.Subcontexts.projection_cancel",
+        "BondChecks.Subcontexts.ordinaryAttribute_epi",
+        "BondChecks.Subcontexts.closedAttributeContext",
+        "BondChecks.Subcontexts.closedAttribute_incidence",
+        "BondChecks.Subcontexts.transpose_object_closure",
+        "BondChecks.Subcontexts.closedAttributeBond",
+        "BondChecks.Subcontexts.closedAttribute_transpose",
+        "BondChecks.Subcontexts.closedAttribute_generators",
+        "BondChecks.Subcontexts.projection_cancel_transpose",
+        "BondChecks.Subcontexts.closedAttribute_epi"
+      ],
+      "correspondence": "Consolidates prop:subcontexts:object-sublattice-context, cor:subcontexts:object-restriction-monic, prop:subcontexts:closed-extent-context, prop:subcontexts:closed-extent-bond, prop:subcontexts:closed-extent-monic, prop:subcontexts-epi:context, prop:subcontexts-epi:bond, prop:subcontexts-epi:epic, prop:subcontexts-epi:closed-context, prop:subcontexts-epi:closed-bond, prop:subcontexts-epi:closed-epic. Ordinary complete object sublattice with inherited order and all ambient joins and meets, including empty families. The restricted Context proves both downward and join closure conditions. The direct incidence chain proves pointwise invariance under postcomposition and cancellation; the result is also a Mathlib Mono in LatticeContext. Complete sublattice of Fix(c), with c of ambient joins and ambient meets. No preservation of ambient joins or ambient bottom is assumed. Restriction is a Context by closure-invariance of incidence. Exact restricted incidence is a bond; the column join in the subtype maps to c of the ambient restricted-column join. Both generator closure conditions are structure fields. The general postcomposition identity also applies to closed-extent restrictions, so its cancellation gives actual Mathlib Mono without a repeated incidence chain. Transpose, ordinary object restriction, transpose back; exact restricted relation and all context axioms. The ordinary complete-sublattice restriction supplies a context; the general attribute restriction bond applies to it. The general precomposition identity gives equality of the underlying outgoing relations. Their typed endpoints also agree; the conclusion is actual Mathlib Epi. Complete sublattice of Fix(d). The transposed object closure is d, and subtype joins are d of ambient joins, including empty joins. Exact restricted relation with the ambient-to-restricted direction and checked closures. Transpose identifies it with the closed-extent object-restriction bond. Transposes the composite equality, cancels the object-restriction bond, then transposes back. The conclusion is an actual Mathlib Epi."
+    },
+    {
+      "label": "lem:subcontexts:image-adjunction",
+      "declarations": [
+        "BondChecks.ImageChecks.Image",
+        "BondChecks.ImageChecks.phi",
+        "BondChecks.ImageChecks.psi",
+        "BondChecks.ImageChecks.image_closed",
+        "BondChecks.ImageChecks.image_adjunction",
+        "BondChecks.ImageChecks.image_mono",
+        "BondChecks.ImageChecks.imageLattice",
+        "BondChecks.ImageChecks.image_sup_val",
+        "BondChecks.ImageChecks.image_inf_formula",
+        "BondChecks.ImageChecks.phi_preservesJoins"
+      ],
+      "correspondence": "Consolidates lem:subcontexts:image-adjunction. Use the full source closed-extent lattice, not an arbitrary closed sublattice. The literal image has its inherited order, joins of closed target extents, and internal meets. Both adjunction directions and arbitrary join preservation are checked; ambient meet preservation is not assumed."
+    },
+    {
+      "label": "lem:subcontexts:epic-image-factor",
+      "declarations": [
+        "BondChecks.ImageChecks.image_column_iff",
+        "BondChecks.ImageChecks.imageContext",
+        "BondChecks.ImageChecks.imageContext_incidence",
+        "BondChecks.ImageChecks.imageContext_F",
+        "BondChecks.ImageChecks.imageContext_G",
+        "BondChecks.ImageChecks.factor",
+        "BondChecks.ImageChecks.factor_target_closure",
+        "BondChecks.ImageChecks.factor_epic"
+      ],
+      "correspondence": "Consolidates lem:subcontexts:epic-image-factor. The image restriction is an actual Context with the exact restricted incidence. Its column generator is G_J Phi_R Psi_R. The epic factor retains the raw relation R; both bond closures are proved, and target closure equality gives actual Mathlib Epi."
+    },
+    {
+      "label": "thm:subcontexts:epi-mono-factorization",
+      "declarations": [
+        "BondChecks.ImageChecks.inclusion",
+        "BondChecks.ImageChecks.inclusion_monic",
+        "BondChecks.ImageChecks.factor_epic",
+        "BondChecks.ImageChecks.factorization"
+      ],
+      "correspondence": "Consolidates thm:subcontexts:epi-mono-factorization. The explicit image context supplies the intermediate carrier. The two factors are actual Mathlib Mono and Epi; their composite equals R on its typed endpoints."
+    },
+    {
+      "label": "cor:subcontexts:monic-subcontext",
+      "declarations": [
+        "BondChecks.ImageChecks.factor_monic_of_monic",
+        "BondChecks.ImageChecks.factor_isIso_of_monic",
+        "BondChecks.ImageChecks.inclusion_epic_of_epic",
+        "BondChecks.ImageChecks.inclusion_isIso_of_epic"
+      ],
+      "correspondence": "Consolidates cor:subcontexts:monic-subcontext, cor:subcontexts:epic-image-inclusion. For monic R, direct postcomposition and cancellation prove the epic factor monic. Balancedness gives actual Mathlib IsIso on the original source and image-context objects, not an assertion of ambient meet preservation. The existing image inclusion points from the image context to the target. Epicity of the given composite makes the inclusion epic by precomposition and cancellation; its known monicity and balancedness give actual Mathlib IsIso. This does not assert a distinct source-side subcontext construction."
+    },
+    {
+      "label": "thm:subcontexts:factorization-uniqueness",
+      "declarations": [
+        "BondChecks.UniquenessChecks.composite_target_closure",
+        "BondChecks.UniquenessChecks.column_F_val",
+        "BondChecks.UniquenessChecks.imageMap",
+        "BondChecks.UniquenessChecks.same_image",
+        "BondChecks.UniquenessChecks.comparison",
+        "BondChecks.UniquenessChecks.comparison_monic",
+        "BondChecks.UniquenessChecks.comparison_epic",
+        "BondChecks.UniquenessChecks.comparisonIso",
+        "BondChecks.UniquenessChecks.factorIso",
+        "BondChecks.UniquenessChecks.comparison_inclusion",
+        "BondChecks.UniquenessChecks.comparison_factor",
+        "BondChecks.UniquenessChecks.factorization_unique",
+        "BondChecks.FactorizationChecks.factorization_unique_bond",
+        "BondChecks.FactorizationChecks.comparison_properties"
+      ],
+      "correspondence": "Consolidates thm:subcontexts:factorization-uniqueness. The strengthened theorem quantifies uniquely over all bonds satisfying the first triangle. The checked comparison is an actual Mathlib isomorphism and satisfies the second triangle. The previous image-comparison construction and its unique-Iso theorem remain the existence proof; epic cancellation supplies uniqueness among every bond. Notation changes retain the canonical image context separately from source restrictions."
+    },
+    {
+      "label": "prop:subcontexts:orthogonal-factorization-system",
+      "declarations": [
+        "BondChecks.FactorizationChecks.compare_factorizations",
+        "BondChecks.FactorizationChecks.diagonal_unique",
+        "BondChecks.FactorizationChecks.epi_mono_lifting",
+        "BondChecks.FactorizationChecks.epiMonoHasFactorization",
+        "BondChecks.FactorizationChecks.epiMonoWeakFactorization"
+      ],
+      "correspondence": "Direct proof: factor the two horizontal bonds, compare factorizations, and compose the inverse comparison with the two image factors. Both triangles and uniqueness hold. Mathlib lifting/factorization classes give the exact orthogonal classes. The legacy remark label is retained as an alias."
+    }
+  ],
+  "supplementary": [
+    {
+      "topic": "Composition table",
+      "declarations": [
+        "BondChecks.Three.chain_table",
+        "BondChecks.Three.ordinary_composition_full"
+      ]
+    },
+    {
+      "topic": "Normalized category and closure-pair identities",
+      "declarations": [
+        "BondChecks.Info.normalized_comp",
+        "BondChecks.Info.normalize_idempotent",
+        "BondChecks.Info.normalized_identity_left",
+        "BondChecks.Info.normalized_identity_right",
+        "BondChecks.Categorical.normalBonds",
+        "BondChecks.Categorical.bondsNormal",
+        "BondChecks.Categorical.normal_bond_inverse",
+        "BondChecks.Categorical.bond_normal_inverse"
+      ]
+    },
+    {
+      "topic": "Quotient universal property",
+      "declarations": [
+        "BondChecks.Categorical.quotientFactor",
+        "BondChecks.Categorical.quotient_factorization",
+        "BondChecks.Categorical.quotient_hom_universal"
+      ]
+    },
+    {
+      "topic": "Back-diagonal and profile comparisons",
+      "declarations": [
+        "BondChecks.back_diagonal_left",
+        "BondChecks.back_diagonal_right",
+        "BondChecks.row_profile_iff",
+        "BondChecks.column_profile_iff"
+      ]
+    },
+    {
+      "topic": "Transferred classical and power self-duality",
+      "declarations": [
+        "BondChecks.Categorical.classicalSelfDuality",
+        "BondChecks.Categorical.powerSelfDuality"
+      ]
+    },
+    {
+      "topic": "Either normalized component determines the induced bond",
+      "declarations": [
+        "BondChecks.Revision.induced_iff_closed_object",
+        "BondChecks.Revision.induced_iff_closed_attribute",
+        "BondChecks.Revision.object_determines_closed_attribute"
+      ]
+    },
+    {
+      "topic": "Classical induced-bond functor and commutative power square",
+      "declarations": [
+        "BondChecks.Categorical.classicalInduced",
+        "BondChecks.Categorical.classical_induced_incidence",
+        "BondChecks.Categorical.classical_power_square"
+      ]
+    },
+    {
+      "topic": "Sup and concept-context equivalences",
+      "declarations": [
+        "BondChecks.Revision.concept_target_adjunction",
+        "BondChecks.Categorical.conceptSupFullyFaithful",
+        "BondChecks.Categorical.orderConcept_c",
+        "BondChecks.Categorical.orderConcept_d",
+        "BondChecks.Categorical.conceptSupEquivalence",
+        "BondChecks.Categorical.bondSupEquivalence",
+        "BondChecks.Categorical.classicalSupEquivalence",
+        "BondChecks.Categorical.powerSupEquivalence"
+      ]
+    },
+    {
+      "topic": "Terminality under the three morphism conventions",
+      "declarations": [
+        "BondChecks.Categorical.classicalTerminalIsTerminal",
+        "BondChecks.Categorical.monotone_terminal_obstruction",
+        "BondChecks.Categorical.joinTerminalIsTerminal"
+      ]
+    },
+    {
+      "topic": "Deferred subcontext lattice foundations and a strict empty-join regression",
+      "declarations": [
+        "BondChecks.Subcontexts.FixedSublattice.lattice",
+        "BondChecks.Subcontexts.FixedSublattice.sup_val",
+        "BondChecks.Subcontexts.FixedSublattice.inf_val",
+        "BondChecks.Subcontexts.FixedSublattice.bottom_val",
+        "BondChecks.Subcontexts.FixedSublattice.top_val",
+        "BondChecks.Subcontexts.Regression.topSublattice",
+        "BondChecks.Subcontexts.Regression.closed_bottom_not_ambient"
+      ]
+    },
+    {
+      "topic": "Two-element probes and exact monicity kernels",
+      "declarations": [
+        "BondChecks.Monics.Two.lattice",
+        "BondChecks.Monics.probeContext",
+        "BondChecks.Monics.probe_context_F",
+        "BondChecks.Monics.probe_context_G",
+        "BondChecks.Monics.probe_c",
+        "BondChecks.Monics.probe_d",
+        "BondChecks.Monics.probeBond",
+        "BondChecks.Monics.probe_incidence",
+        "BondChecks.Monics.probe_G",
+        "BondChecks.Monics.sameKernel_iff_relation_eq",
+        "BondChecks.Monics.monic_iff_same_kernel",
+        "BondChecks.Monics.kernelRelation",
+        "BondChecks.Monics.monic_of_kernel_relation_eq"
+      ]
+    },
+    {
+      "topic": "Explicit inverse of every bimorphism and actual categorical balancedness",
+      "declarations": [
+        "BondChecks.BalancedChecks.transpose_mono_of_epi",
+        "BondChecks.BalancedChecks.inverseBond",
+        "BondChecks.BalancedChecks.inverseBond_incidence",
+        "BondChecks.BalancedChecks.inverseBond_F",
+        "BondChecks.BalancedChecks.inverseBond_G",
+        "BondChecks.BalancedChecks.comp_inverse",
+        "BondChecks.BalancedChecks.inverse_comp",
+        "BondChecks.BalancedChecks.isIso_of_monic_epic",
+        "BondChecks.BalancedChecks.bondCategoryBalanced"
+      ]
+    },
+    {
+      "topic": "Finite checks of the two image-construction restrictions",
+      "declarations": [
+        "BondChecks.ImageChecks.Regression.right_map_escapes_two_endpoint_sublattice",
+        "BondChecks.ImageChecks.Regression.image_misses_ambient_top"
+      ]
+    },
+    {
+      "topic": "Orthogonal epi\u2013mono factorization (rem:subcontexts:orthogonal-factorization-system)",
+      "declarations": [
+        "BondChecks.FactorizationChecks.compare_factorizations",
+        "BondChecks.FactorizationChecks.diagonal_unique",
+        "BondChecks.FactorizationChecks.epiMonoHasFactorization",
+        "BondChecks.FactorizationChecks.epi_mono_lifting",
+        "BondChecks.FactorizationChecks.epiMonoWeakFactorization"
+      ]
+    },
+    {
+      "declarations": [
+        "BondChecks.Bond.middle_iff",
+        "BondChecks.Bond.comp_incidence",
+        "CharacterizationsChecks.Context.incidence_iff_le_F",
+        "CharacterizationsChecks.Context.incidence_iff_le_G"
+      ],
+      "correspondence": "All four forms use the incidence/principal-fiber equivalences.",
+      "former_label": "categories:prop:equiv-notions-composition",
+      "label": "categories:eq:equiv-notions-composition",
+      "topic": "Composition equivalences in equation categories:eq:equiv-notions-composition"
+    },
+    {
+      "topic": "Direct images on fixed power contexts before and after passage to bonds.",
+      "declarations": [
+        "BondChecks.DirectImages.pointGenerated_iff",
+        "BondChecks.DirectImages.lift_iff",
+        "BondChecks.DirectImages.recovered_lift",
+        "BondChecks.DirectImages.represented_iff"
+      ]
+    },
+    {
+      "topic": "Comparison of the target-image context with the polarity of the bond, including both triangles.",
+      "declarations": [
+        "BondChecks.PolarityFactors.first",
+        "BondChecks.PolarityFactors.second",
+        "BondChecks.PolarityFactors.through_polarity",
+        "BondChecks.PolarityFactors.image_comparison"
+      ]
+    },
+    {
+      "topic": "The closed-extent image of the three-element chain bond in Table 1.",
+      "declarations": [
+        "BondChecks.ImageChecks.Regression.three_image_values"
+      ]
+    }
+  ],
+  "deferred_sources": [],
+  "deferred_results": [],
+  "deferred_displays": [],
+  "expected_counts": {
+    "active_results": 48,
+    "active_proofs": 48,
+    "deferred_results": 0,
+    "deferred_proofs": 0,
+    "deferred_displays": 0
+  },
+  "integration_note": "Original 33-result fragment contracts are archived in ../subcontext-integration-20261109/pre-integration-coverage-manifest.json; 13 consolidated results and the direct orthogonality proposition are now active.",
+  "promotion_note": "The condensed candidate became the main manuscript on 2026-11-12. Merged results retain the union of their earlier Lean declarations. The pre-promotion manifest is archived in ../condensed-promotion-20261112/before/."
+}

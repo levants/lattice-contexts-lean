@@ -1,0 +1,53 @@
+name = "bondChecks"
+version = "0.1.0"
+defaultTargets = ["BondChecksFactorization"]
+
+[[lean_lib]]
+name = "CharacterizationsChecks"
+
+[[lean_lib]]
+name = "BondChecks"
+
+[[lean_lib]]
+name = "BondChecksComparison"
+
+[[lean_lib]]
+name = "BondChecksExamples"
+
+[[lean_lib]]
+name = "BondChecksClassical"
+
+[[lean_lib]]
+name = "BondChecksCategory"
+
+[[lean_lib]]
+name = "BondChecksComplete"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "BondChecksRevision"
+
+[[lean_lib]]
+name = "BondChecksSubcontexts"
+
+[[lean_lib]]
+name = "BondChecksMonics"
+
+[[lean_lib]]
+name = "BondChecksBalanced"
+
+[[lean_lib]]
+name = "BondChecksImage"
+
+[[lean_lib]]
+name = "BondChecksUniqueness"
+
+[[lean_lib]]
+name = "BondChecksFactorization"
+
+[[lean_lib]]
+name = "BondChecksCarrierModels"

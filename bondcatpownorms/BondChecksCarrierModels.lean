@@ -1,0 +1,155 @@
+module
+
+public import BondChecksUniqueness
+public import Mathlib.Data.Set.Lattice.Image
+
+/-!
+# Two descriptions on the original carriers
+
+The first section recovers a point map from a powerset map by evaluating it
+on singletons. The second compares the polarity of a bond with the image
+context of Section 10. Both comparisons use the manuscript's composition.
+-/
+
+@[expose] public section
+
+universe u v w z
+
+namespace BondChecks.DirectImages
+open CharacterizationsChecks
+open scoped Std.Internal.Order
+
+/-- These two conditions recognize direct images, including on empty carriers. -/
+def PointGenerated {A : Type u} {B : Type v} (H : Set A → Set B) : Prop :=
+  (∀ S : Set (Set A), H (⋃₀ S) = ⋃₀ (H '' S)) ∧
+  ∀ a : A, ∃ b : B, H {a} = {b}
+
+/-- Unions reconstruct the map once the images of its singletons are known. -/
+theorem pointGenerated_iff {A : Type u} {B : Type v} (H : Set A → Set B) :
+    PointGenerated H ↔ ∃ f : A → B, H = Set.image f := by
+  classical
+  constructor
+  · rintro ⟨unions, points⟩
+    choose f hf using points
+    refine ⟨f, funext fun S ↦ ?_⟩
+    let atoms : Set (Set A) := (fun a : A ↦ {a}) '' S
+    have cover : ⋃₀ atoms = S := by ext a; simp [atoms]
+    calc
+      H S = H (⋃₀ atoms) := congrArg H cover.symm
+      _ = ⋃₀ (H '' atoms) := unions atoms
+      _ = f '' S := by ext b; simp [atoms, hf, eq_comm]
+  · rintro ⟨f, rfl⟩
+    constructor
+    · intro S
+      exact Set.image_sUnion
+    · intro a
+      exact ⟨f a, Set.image_singleton⟩
+
+/-- The incidence law on singleton rectangles supplies the point infomorphism. -/
+theorem lift_iff {X : Type u} {U : Type v} {Y : Type w} {V : Type z}
+    {M : X → U → Prop} {N : Y → V → Prop} (h : Info (power M) (power N)) :
+    (∃ a : PointInfo M N, a.lift = h) ↔ PointGenerated h.obj ∧ PointGenerated h.attr := by
+  constructor
+  · rintro ⟨a, rfl⟩
+    exact ⟨(pointGenerated_iff _).mpr ⟨a.obj, rfl⟩, (pointGenerated_iff _).mpr ⟨a.attr, rfl⟩⟩
+  · rintro ⟨ho, ha⟩
+    obtain ⟨f, hf⟩ := (pointGenerated_iff _).mp ho
+    obtain ⟨g, hg⟩ := (pointGenerated_iff _).mp ha
+    have law (x : X) (t : V) : M x (g t) ↔ N (f x) t := by
+      have singletonLaw := h.law ({x} : Set X) ({t} : Set V)
+      rw [hf, hg] at singletonLaw
+      rw [Set.image_singleton, Set.image_singleton] at singletonLaw
+      change (∀ a, a = x → ∀ b, b = g t → M a b) ↔
+        (∀ a, a = f x → ∀ b, b = t → N a b) at singletonLaw
+      simpa using singletonLaw
+    exact ⟨⟨f, g, law⟩, Info.ext hf.symm hg.symm⟩
+
+/-- Singleton recovery reads the incidence of the underlying point map. -/
+theorem recovered_lift {X : Type u} {U : Type v} {Y : Type w} {V : Type z}
+    {M : X → U → Prop} {N : Y → V → Prop} (a : PointInfo M N) (x : X) (t : V) :
+    (ClassicalBond.recover a.lift.induced).rel x t ↔ N (a.obj x) t := by
+  change a.lift.induced.rel.incidence (fun y ↦ y = x) (fun v ↦ v = t) ↔ _
+  rw [Info.induced_incidence]
+  constructor
+  · intro h
+    exact h _ ⟨x, rfl, rfl⟩ t rfl
+  · intro h y ⟨z, hz, hy⟩ v hv
+    subst z
+    subst y
+    subst v
+    exact h
+
+/-- A bond class contains a direct-image lift iff each point fiber has a point witness. -/
+theorem represented_iff {X : Type u} {U : Type v} {Y : Type w} {V : Type z}
+    {M : X → U → Prop} {N : Y → V → Prop} (K : Bond (power M) (power N)) :
+    (∃ a : PointInfo M N, a.lift.induced = K) ↔
+      (∀ x, ∃ y, ∀ t, (ClassicalBond.recover K).rel x t ↔ N y t) ∧
+      (∀ t, ∃ s, ∀ x, (ClassicalBond.recover K).rel x t ↔ M x s) := by
+  constructor
+  · rintro ⟨a, rfl⟩
+    exact ⟨fun x ↦ ⟨a.obj x, recovered_lift a x⟩,
+      fun t ↦ ⟨a.attr t, fun x ↦ (recovered_lift a x t).trans (a.law x t).symm⟩⟩
+  · rintro ⟨rows, columns⟩
+    choose f hf using rows
+    choose g hg using columns
+    let a : PointInfo M N := ⟨f, g, fun x t ↦ (hg t x).symm.trans (hf x t)⟩
+    have same : ClassicalBond.recover a.lift.induced = ClassicalBond.recover K :=
+      ClassicalBond.ext (fun x t ↦ (recovered_lift a x t).trans (hf x t).symm)
+    exact ⟨a, (ClassicalBond.lift_recover _).symm.trans
+      ((congrArg ClassicalBond.lift same).trans (ClassicalBond.lift_recover _))⟩
+
+end BondChecks.DirectImages
+
+namespace BondChecks.PolarityFactors
+open CharacterizationsChecks Lean.Order CategoryTheory
+open BondChecks.Categorical BondChecks.ImageChecks BondChecks.BalancedChecks
+
+variable {X U Y V : Type u} [Lean.Order.CompleteLattice X] [Lean.Order.CompleteLattice U]
+variable [Lean.Order.CompleteLattice Y] [Lean.Order.CompleteLattice V]
+variable {I : Context X U} {J : Context Y V}
+
+/-- The first copy of the incidence goes from the source to the polarity of R. -/
+def first (R : Bond I J) : Bond I R.rel := ⟨R.rel, R.rel.FGF, R.col_closed⟩
+
+/-- The second copy has the same incidence, with different endpoint closures. -/
+def second (R : Bond I J) : Bond R.rel J := ⟨R.rel, R.row_closed, R.rel.GFG⟩
+
+theorem through_polarity (R : Bond I J) : Bond.comp (second R) (first R) = R := by
+  apply Bond.ext
+  intro a t
+  rw [Bond.comp_incidence]
+  exact (Bond.id R.rel).absorb_left a t
+
+/-- The unique comparison commutes with both the epic and the monic factors. -/
+theorem image_comparison (R : Bond I J) :
+    ∃! S : ofContext (imageContext R) ≅ ofContext R.rel,
+      Bond.comp S.hom (factor R) = first R ∧ Bond.comp (second R) S.hom = inclusion R := by
+  apply UniquenessChecks.factorization_unique R (first R) (second R)
+  · exact (epic_iff_target_closure _).mpr (fun _ ↦ rfl)
+  · exact (monic_iff_source_closure _).mpr (fun _ ↦ rfl)
+  · exact through_polarity R
+
+end BondChecks.PolarityFactors
+
+namespace BondChecks.ImageChecks.Regression
+
+/-- The image in Table 1 consists of the lower two points of the target chain. -/
+theorem three_image_values (b : Three) :
+    (∃ z : Image Three.rBond, z.val = b) ↔ b = Three.lo ∨ b = Three.mid := by
+  constructor
+  · intro h
+    cases b with
+    | lo => exact Or.inl rfl
+    | mid => exact Or.inr rfl
+    | hi => exact (image_misses_ambient_top h).elim
+  · rintro (rfl | rfl)
+    · refine ⟨phi Three.rBond ⟨Three.lo, Three.c_identity _⟩, ?_⟩
+      change Three.ctx.G (Three.rBond.rel.F Three.lo) = Three.lo
+      rw [Three.r_F, Three.ctx_G]
+      rfl
+    · refine ⟨phi Three.rBond ⟨Three.mid, Three.c_identity _⟩, ?_⟩
+      change Three.ctx.G (Three.rBond.rel.F Three.mid) = Three.mid
+      rw [Three.r_F, Three.ctx_G]
+      rfl
+
+end BondChecks.ImageChecks.Regression

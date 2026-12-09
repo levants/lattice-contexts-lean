@@ -1,0 +1,810 @@
+{
+  "formal_environment_count": 59,
+  "formal_result_count": 48,
+  "local_proof_block_count": 48,
+  "covered_result_count": 48,
+  "covered_local_proof_block_count": 48,
+  "active_result_count": 48,
+  "active_local_proof_block_count": 48,
+  "deferred_result_count": 0,
+  "deferred_local_proof_block_count": 0,
+  "deferred_display_count": 0,
+  "deferred_sources_excluded_from_active_manuscript": true,
+  "deferred_displays": [],
+  "unmapped_results": [],
+  "unmapped_proof_blocks": [],
+  "human_correspondence_review_required": true,
+  "units": [
+    {
+      "kind": "definition",
+      "label": "dualbonds:def:lattice-theoretic-context",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/contexts-and-bonds.tex",
+      "line": 46,
+      "statement_sha256": "c50b760a6cfd3af5723cb46d0734ade4b1ee00c53f5aeccc4adb8ec4533a1589",
+      "proofs": []
+    },
+    {
+      "kind": "definition",
+      "label": "dualbonds:def:bond",
+      "scope": "active",
+      "aliases": [
+        "categories:eq:bond-closure-conditions"
+      ],
+      "file": "sections/contexts-and-bonds.tex",
+      "line": 74,
+      "statement_sha256": "3c0b6ea31c71e057dc68c352d9d44aeb2412bfdc03a2dcb0d61fe05a5814e3c2",
+      "proofs": []
+    },
+    {
+      "kind": "proposition",
+      "label": "categories:prop:singleton-determination-powersets",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/contexts-and-bonds.tex",
+      "line": 147,
+      "statement_sha256": "ae04d1c5d06ba522a68eedcec6cc4449c1a713082bd7df5617892dd05cef5cca",
+      "proofs": [
+        "5f3ab1e08cb2df085ad7dfa00fdf1cce5334ab31d963bf1a485bf06a2e3972ac"
+      ]
+    },
+    {
+      "kind": "theorem",
+      "label": "categories:thm:classical-specialization-equivalence-to-lt-bonds",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/contexts-and-bonds.tex",
+      "line": 168,
+      "statement_sha256": "8432bd69e2b8e20e4a07670e74fc724a26bc63b460af24a8dd769cc819dcbc82",
+      "proofs": [
+        "277cfd3b908ec36fd6b1612ceb986d2ba5b50a5f8ec0879617a52f42833a99d7"
+      ]
+    },
+    {
+      "kind": "definition",
+      "label": "categories:def:composition-bonds",
+      "scope": "active",
+      "aliases": [
+        "categories:eq:composition-bonds"
+      ],
+      "file": "sections/parts/composition-formulas.tex",
+      "line": 9,
+      "statement_sha256": "f130a1d6df21e634a49a5f4206d06fa508bbe3125b5527a3e189ce8509a41119",
+      "proofs": []
+    },
+    {
+      "kind": "corollary",
+      "label": "categories:cor:galois-connection-composition-phi-and-psi",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/parts/composition-formulas.tex",
+      "line": 37,
+      "statement_sha256": "91d41413e53ffd62b6704bf5d97c5d740b1768f2426ce7d2e17bf1ac00db7240",
+      "proofs": [
+        "91de3dbdc901a721e4b552abae002ddbad21c5be0852037566ce6a874c38d137"
+      ]
+    },
+    {
+      "kind": "theorem",
+      "label": "categories:thm:classical-bond-composition-equiv-def",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/parts/classical-composition.tex",
+      "line": 40,
+      "statement_sha256": "051731fe3a8b20a5bc36507a983400504074c317178b34004b292099f825268f",
+      "proofs": [
+        "4a94bbb8227d1335f20e5d0f78ac2bb7f317937ace7a8cef0c5de8130af2aa08"
+      ]
+    },
+    {
+      "kind": "proposition",
+      "label": "categories:prop:comp-bonds-galois-ideal",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/parts/composition-closure.tex",
+      "line": 6,
+      "statement_sha256": "f97ba9a009f3e768adba2d8fbabb1689abc1f1d1d4669ba9e5aaaa6ad7791642",
+      "proofs": [
+        "257222c7d0231cf2c1239c127879791ac6872a2ef3910ef11826b45ee22ecd8c"
+      ]
+    },
+    {
+      "kind": "theorem",
+      "label": "categories:thm:comp-bonds-bond",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/parts/composition-closure.tex",
+      "line": 45,
+      "statement_sha256": "8f131ddfa9f4c12e5e735e22e670f24546c834d95d6806c3607e876ff1ebcc32",
+      "proofs": [
+        "8c44424729efc800422a35eff4bfb97a991671d91aa18ae780095fa4ddbd9669"
+      ]
+    },
+    {
+      "kind": "corollary",
+      "label": "categories:cor:classical-lifted-composition-equality",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/parts/composition-closure.tex",
+      "line": 68,
+      "statement_sha256": "a47400e209edf4a25a98b53514d3caae646103137e05ed3bfa68613dcc25f3d5",
+      "proofs": [
+        "a71fbe6cb2fd33d3fb95947382a2c261f7e2a6d134d0dd9d04517f105b591163"
+      ]
+    },
+    {
+      "kind": "proposition",
+      "label": "categories:prop:identity-bonds",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/parts/composition-laws.tex",
+      "line": 10,
+      "statement_sha256": "285228332cbaeb4903ba1a2fd6a21485b40f58dfe26e83522a90e8c710fc8ada",
+      "proofs": [
+        "9926c559bd74ce8fe3786701957cfd5fa2e09a9c474029c70b95154d75eda98d"
+      ]
+    },
+    {
+      "kind": "proposition",
+      "label": "categories:prop:associativity-of-composition",
+      "scope": "active",
+      "aliases": [
+        "categories:eq:associativity-bond-types",
+        "categories:eq:associativity"
+      ],
+      "file": "sections/parts/composition-laws.tex",
+      "line": 33,
+      "statement_sha256": "4845ef64649824c54939be0fbb10e8d9181ccc5c3321c77f2e453409a3ab0d36",
+      "proofs": [
+        "76e044a783e4303ef3abfce208ee10d1303885931361761e1703ecd846241e7d"
+      ]
+    },
+    {
+      "kind": "corollary",
+      "label": "categories:cor:classical-realization-full-faithful",
+      "scope": "active",
+      "aliases": [
+        "categories:eq:classical-realization-functor"
+      ],
+      "file": "sections/parts/composition-laws.tex",
+      "line": 98,
+      "statement_sha256": "ff6be22aa57e022e70975842987d1fec1a2c6a1e5a2eb884634ed03e6f0c46e0",
+      "proofs": [
+        "7e07b9fd0fa287fde827ddb790ef39fca1bcb7433394b39a07f5f1db96ec7443"
+      ]
+    },
+    {
+      "kind": "lemma",
+      "label": "powerfunctors:lem:principal-derivations",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/parts/principal-ideals.tex",
+      "line": 16,
+      "statement_sha256": "b51112bb2d81c5212f9e3ee6a4f737cb7bc0287683b20fd0f891b7c72d7750fb",
+      "proofs": [
+        "db8aa7fa8f611a269bd152a36fe92bfca607490491e949ecf27ae4f103afeeaa"
+      ]
+    },
+    {
+      "kind": "remark",
+      "label": "powerfunctors:rem:not-literal-identification",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/parts/principal-ideals.tex",
+      "line": 49,
+      "statement_sha256": "99511d358f28e245905c27f10b25c9daf3c1b291978e76259e680640eec89ba1",
+      "proofs": []
+    },
+    {
+      "kind": "theorem",
+      "label": "powerfunctors:thm:bond-condition-equivalence",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/parts/underlying-bonds.tex",
+      "line": 9,
+      "statement_sha256": "207bfd67a2bc8f4dfaa3a79ba730d2c7f5f9fe5152f3d2ade9eb7b409f3f2107",
+      "proofs": [
+        "5de7697e7953a7cf808218956aa05860bd87e6c1144b17d738928d0fda10f83e"
+      ]
+    },
+    {
+      "kind": "proposition",
+      "label": "powerfunctors:prop:bond-composition-compatibility",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/parts/underlying-bonds.tex",
+      "line": 54,
+      "statement_sha256": "625edc1ba9405d73dd7a53105ce6d9a4a1f62f22484d6d7ce446dc0d81a77a94",
+      "proofs": [
+        "6206db081818147a630da357ce93a83f64c0f3170fc6458caab3cbaa59d4b1c1"
+      ]
+    },
+    {
+      "kind": "theorem",
+      "label": "powerfunctors:thm:underlying-bond-functor",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/parts/underlying-bonds.tex",
+      "line": 79,
+      "statement_sha256": "6ae06c81ad2436f2fbf921ad75b4a7c553d2fd3b147c075da0df69e134731518",
+      "proofs": [
+        "9519fd1db8c72d9f9c64229c534309d66ff620d20ee76d8ad11ef681ace30db8"
+      ]
+    },
+    {
+      "kind": "theorem",
+      "label": "powerfunctors:thm:power-bond-functor",
+      "scope": "active",
+      "aliases": [
+        "powerfunctors:eq:power-bond-assignments"
+      ],
+      "file": "sections/parts/power-lift.tex",
+      "line": 18,
+      "statement_sha256": "4b1877fbc80d089bf6db567011490977f8ab1c1633dd4f84f2dd1e45f36ba643",
+      "proofs": [
+        "f862c1bd127c761e08653d1c0fcfc65ef14b379bb64f68b3e5a83838f90d231b"
+      ]
+    },
+    {
+      "kind": "proposition",
+      "label": "powerfunctors:prop:classical-comparison",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/parts/adjoint-equivalences.tex",
+      "line": 7,
+      "statement_sha256": "609b78dbac6de81bb9449908ca0c6cfc73a0cf613bf9f69ed466598cf89f3069",
+      "proofs": [
+        "2c449c50a9b2000ce58bbbd79aa09f6acf514e234ee3dac6aafb9f813f84762d"
+      ]
+    },
+    {
+      "kind": "proposition",
+      "label": "powerfunctors:prop:canonical-power-comparison",
+      "scope": "active",
+      "aliases": [
+        "powerfunctors:eq:comparison-bonds-inverse"
+      ],
+      "file": "sections/parts/adjoint-equivalences.tex",
+      "line": 71,
+      "statement_sha256": "fbd00a40a1ba7d08807fc9c17d54819a0a3d478d32c68d087adc5f15728ebcd6",
+      "proofs": [
+        "36ff32f3191f8162297f580a5a65022ccdbddff7ab6c4dc2acce07fb36a889ce"
+      ]
+    },
+    {
+      "kind": "theorem",
+      "label": "powerfunctors:thm:bond-adjoint-equivalences",
+      "scope": "active",
+      "aliases": [
+        "powerfunctors:eq:ambidextrous-adjunctions"
+      ],
+      "file": "sections/parts/adjoint-equivalences.tex",
+      "line": 126,
+      "statement_sha256": "a4085038d59a1d0df4e3d877b38abb2b6e27138cc7ad87cdf13d62a7581d9f4f",
+      "proofs": [
+        "32e3485ac3115e9f39dde5c0ac9dacafe211d85acd57ab3fa359b584054bf6b9"
+      ]
+    },
+    {
+      "kind": "definition",
+      "label": "powerfunctors:def:infomorphism",
+      "scope": "active",
+      "aliases": [
+        "powerfunctors:eq:classical-infomorphism"
+      ],
+      "file": "sections/infomorphisms.tex",
+      "line": 14,
+      "statement_sha256": "46fa027664214d97e5fe18da38f17ddc558176b4f07002995cc9df95381063fe",
+      "proofs": []
+    },
+    {
+      "kind": "lemma",
+      "label": "powerfunctors:lem:closure-invariance",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/infomorphisms.tex",
+      "line": 40,
+      "statement_sha256": "5f3aa45457879147f3450da33814ce64f1f12d0e10844749ae7f6887d9fea6a0",
+      "proofs": [
+        "c2d2902c3afdf67fb2059fec18af00032785328aacbd3c930ad86df6ded440f7"
+      ]
+    },
+    {
+      "kind": "theorem",
+      "label": "powerfunctors:thm:underlying-info-functor",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/infomorphisms.tex",
+      "line": 64,
+      "statement_sha256": "6e25ced6fccc1cac93dd7245ca547f88c8b00255c030c18ec96216889aba944b",
+      "proofs": [
+        "7bc42f2221960e677fbc42863e696bd7370882393206be3006f90c909839912b"
+      ]
+    },
+    {
+      "kind": "corollary",
+      "label": "powerfunctors:cor:infomorphism-isomorphisms",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/infomorphisms.tex",
+      "line": 78,
+      "statement_sha256": "9ff33709a2138c0305121fdf5d7ce0fe6b62dd98382fec49e292931f3ccacb22",
+      "proofs": [
+        "37afdb22277e7a73a5b20451155c901e1ea101955f425acf2320d050ff2fcd51"
+      ]
+    },
+    {
+      "kind": "theorem",
+      "label": "powerfunctors:thm:power-info-functor",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/infomorphisms.tex",
+      "line": 101,
+      "statement_sha256": "8c4291efc41d4567e66c2c05011ee11302ea18572181211d48ddb9f052c53949",
+      "proofs": [
+        "56cd6a7d225b8afa1723dd4c46d124386a154fe3ec14c38e6eb3829d011d4457"
+      ]
+    },
+    {
+      "kind": "definition",
+      "label": "infoquotients:def:infomorphism-generated-bond",
+      "scope": "active",
+      "aliases": [
+        "bondinfos:eq:infomorphism-induced-bond"
+      ],
+      "file": "sections/induced-bonds.tex",
+      "line": 10,
+      "statement_sha256": "58328d8455bef08def64d2ba055c4e3251c20906539eb7bf417bcf73a6857d67",
+      "proofs": []
+    },
+    {
+      "kind": "theorem",
+      "label": "bondinfos:thm:infomorphism-induced-bond",
+      "scope": "active",
+      "aliases": [
+        "bondinfos:eq:infomorphism-induced-bond-galois-closure"
+      ],
+      "file": "sections/induced-bonds.tex",
+      "line": 20,
+      "statement_sha256": "5216e3cd85bb189c69850a08a188103a351f9181623356c6ba6b8c0a8befade9",
+      "proofs": [
+        "f31ef5350850c61e1708b08f0c64612623c11144db5b28cedb3a62f36d0dad7f"
+      ]
+    },
+    {
+      "kind": "theorem",
+      "label": "bondinfos:prop:infomorphism-identity",
+      "scope": "active",
+      "aliases": [
+        "bondinfos:prop:infomorphism-composition",
+        "bondinfos:thm:infomorphism-to-bond-functor"
+      ],
+      "file": "sections/induced-bonds.tex",
+      "line": 58,
+      "statement_sha256": "667b146a0b3ba2677ea125872008456d6a43a24e91388ab9498b3f09fbb6aa54",
+      "proofs": [
+        "0d48ea8cc852b2148d3a3994c51248ba43f0d32f8f1ccbd377bba8a85416aa70"
+      ]
+    },
+    {
+      "kind": "definition",
+      "label": "infoquotients:def:bond-generated-infomorphism",
+      "scope": "active",
+      "aliases": [
+        "infoquotients:eq:bond-generated-infomorphism"
+      ],
+      "file": "sections/representatives.tex",
+      "line": 8,
+      "statement_sha256": "c3368e2467697fe6623e61c53527ec1c089462cd2361a17049c17dba68fbf6ee",
+      "proofs": []
+    },
+    {
+      "kind": "theorem",
+      "label": "bondinfos:thm:bond-induced-infomorphism",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/representatives.tex",
+      "line": 19,
+      "statement_sha256": "2a1c8b9703faa718711da5ff01c3577da0db95fb7c5c02704e73d64928fc5172",
+      "proofs": [
+        "4f49a78db557c8dc0f880b9b66f609a31758e3661ce2552f0167d8b624babdd2"
+      ]
+    },
+    {
+      "kind": "proposition",
+      "label": "bondinfos:prop:bond-infomorphism-round-trip",
+      "scope": "active",
+      "aliases": [
+        "infoquotients:prop:bond-functional-representative",
+        "bondinfos:eq:round-trip-normalization"
+      ],
+      "file": "sections/representatives.tex",
+      "line": 45,
+      "statement_sha256": "624778e2875f2ef36e7ae559849992b9e31883bc847c9f6b94f5fd70b1d474ab",
+      "proofs": [
+        "dcc9168370c7bcd382c88a15ae867a1b0d4f473d90c8920f845361693baedbfc"
+      ]
+    },
+    {
+      "kind": "definition",
+      "label": "bondinfos:def:normalized-infomorphism",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/representatives.tex",
+      "line": 67,
+      "statement_sha256": "489a11145d414efa22ff93d788fa4ea291e8c8fde85f58cb25e561fc29f9c40f",
+      "proofs": []
+    },
+    {
+      "kind": "corollary",
+      "label": "bondinfos:cor:normalized-infomorphisms-bonds",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/representatives.tex",
+      "line": 82,
+      "statement_sha256": "3c8c4d272980567617346c6fba35c6c65b1f5c7d83c6b0b6699c65181a92f924",
+      "proofs": [
+        "17c24f2c49b8e8d49e74d3359574f629827b1a1b7c9b3472c7ded9db8c3643da"
+      ]
+    },
+    {
+      "kind": "proposition",
+      "label": "bondinfos:prop:bond-induced-concept-adjunction",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/representatives.tex",
+      "line": 112,
+      "statement_sha256": "7acb94644bad29ab1b1f89f560478d8166bec5656b501b30009db4217bf82355",
+      "proofs": [
+        "ee3bfb956e9e8a6b6df5806cbf2129440813d1b54645c37eaba34f4be59b6340"
+      ]
+    },
+    {
+      "kind": "example",
+      "label": "bondinfos:ex:minimal-counterexample",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/representatives.tex",
+      "line": 154,
+      "statement_sha256": "362cca39553ce9f022f6d523c3c1018d4ea7e19f6b0882c24ce7c9fe7c6a51ba",
+      "proofs": [
+        "13ce66021ba22221e70adbdf6c0962f3423dbca09ef1e9c37aae0ae14ac893ba"
+      ]
+    },
+    {
+      "kind": "proposition",
+      "label": "infoquotients:prop:infomorphism-category-not-complete",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/terminal-obstruction.tex",
+      "line": 8,
+      "statement_sha256": "b9981e27cc04f2dc21edb1f9ae519c1b332aa10d422f74c743c722a2b812d112",
+      "proofs": [
+        "6f7c0c0247b7fac71d16dc3def51a784a2203a741c0d29e8b12507d3320f11ae"
+      ]
+    },
+    {
+      "kind": "definition",
+      "label": "infoquotients:def:bond-equivalence",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/quotient.tex",
+      "line": 9,
+      "statement_sha256": "61e4d6d0f338be50cebc9801f1828b4d58d54443deebc24ade36f389ab866647",
+      "proofs": []
+    },
+    {
+      "kind": "corollary",
+      "label": "infoquotients:cor:bond-concept-equivalence",
+      "scope": "active",
+      "aliases": [
+        "infoquotients:eq:concept-bond-isomorphism"
+      ],
+      "file": "sections/quotient.tex",
+      "line": 96,
+      "statement_sha256": "1d90455e3f0e03f7e669bcb7c91e6ea4d3032da2291ae5b072a40d8221f31a35",
+      "proofs": [
+        "144af6b0022644694423a9e6bf879ad751b4381d4fe9927b7530a160f1d497b4"
+      ]
+    },
+    {
+      "kind": "definition",
+      "label": "dualbonds:def:transposed-context",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/transposed-contexts.tex",
+      "line": 6,
+      "statement_sha256": "d9942ced09c77f1f831d6a3693c29671501667b1ba9a4e343ba803068a53796d",
+      "proofs": []
+    },
+    {
+      "kind": "proposition",
+      "label": "dualbonds:prop:transpose-context",
+      "scope": "active",
+      "aliases": [
+        "dualbonds:thm:double-transpose",
+        "dualbonds:rem:concept-order-reversal",
+        "dualbonds:eq:transpose-galois-maps",
+        "dualbonds:eq:transpose-closures"
+      ],
+      "file": "sections/transposed-contexts.tex",
+      "line": 15,
+      "statement_sha256": "6c120bcdf27d0b818e27ed1e4912e030e52520986e55785fd282744baff786df",
+      "proofs": [
+        "53d6d189cf9222547bbc996323352d19358b5557df8cae0de2145a447858f738"
+      ]
+    },
+    {
+      "kind": "theorem",
+      "label": "dualbonds:prop:transpose-infomorphism",
+      "scope": "active",
+      "aliases": [
+        "dualbonds:thm:ltinfo-self-dual",
+        "dualbonds:prop:transpose-bond",
+        "dualbonds:thm:ltbond-self-dual"
+      ],
+      "file": "sections/self-duality.tex",
+      "line": 7,
+      "statement_sha256": "a88887fb413f3642a8dd060da94544cca27a1afb353b1d177da1a7f29cda4da9",
+      "proofs": [
+        "fad4a5aa8ae4ee0c220e6d929aad56d3e83d9e6cdefe7d139d4af6012467adbd"
+      ]
+    },
+    {
+      "kind": "definition",
+      "label": "dualbonds:def:dual-bond",
+      "scope": "active",
+      "aliases": [
+        "dualbonds:eq:dual-bond-closures"
+      ],
+      "file": "sections/dual-bonds.tex",
+      "line": 8,
+      "statement_sha256": "2e30f581228ad4a83c58abd93024e56d6579b8c9a1e8c9f9d80393c96b665146",
+      "proofs": []
+    },
+    {
+      "kind": "proposition",
+      "label": "dualbonds:prop:dual-bond-as-bond",
+      "scope": "active",
+      "aliases": [
+        "dualbonds:cor:dual-bond-symmetry"
+      ],
+      "file": "sections/dual-bonds.tex",
+      "line": 20,
+      "statement_sha256": "43ec93cbe4c7a58e2cd67f343357e2f64aa95197bf748053029d71016bd19d71",
+      "proofs": [
+        "769fa7859c3f1442747f3a15006b4b79defc180f94f226c350a98c24186a1e1e"
+      ]
+    },
+    {
+      "kind": "theorem",
+      "label": "thm:subcontexts:monic-kernel-characterization",
+      "scope": "active",
+      "aliases": [
+        "eq:subcontexts-monic-kernel-characterization",
+        "eq:subcontexts-epic-kernels"
+      ],
+      "file": "sections/parts/subcontext-monics-epics.tex",
+      "line": 12,
+      "statement_sha256": "e8339b8c17de19361fd3717b286a3192521e33e3fdfa8b55e4ff1af7fad68690",
+      "proofs": [
+        "329c0d4771d0b8657b8d01cb17e05a8dbc5a3e686321e547220edcec18a0e970"
+      ]
+    },
+    {
+      "kind": "corollary",
+      "label": "cor:subcontexts:monic-source-closure",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/parts/subcontext-monics-epics.tex",
+      "line": 82,
+      "statement_sha256": "0cb04afa1dc45c23f4eb99ef80f7ad34df4aab1fbcb6f6680e35f5aef33b6a4f",
+      "proofs": [
+        "8d684ab6c3b61d4d29c89960889db1195bb53a67b652828146fb58196cd39739"
+      ]
+    },
+    {
+      "kind": "lemma",
+      "label": "lem:subcontexts:inverse-incidence",
+      "scope": "active",
+      "aliases": [
+        "eq:subcontexts-inverse-incidence-definition",
+        "eq:subcontexts-inverse-incidence-equivalence"
+      ],
+      "file": "sections/parts/subcontext-monics-epics.tex",
+      "line": 114,
+      "statement_sha256": "965f65f22abc2b5f50ae5e52b66e21c610c484e5ed89d5e4949de008ee454cae",
+      "proofs": [
+        "a06031a5b0bae8f07052d303e7176522dabd2e97d966957d23ec007a0adad4f8"
+      ]
+    },
+    {
+      "kind": "theorem",
+      "label": "thm:subcontexts:balanced-bond-category",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/parts/subcontext-monics-epics.tex",
+      "line": 160,
+      "statement_sha256": "d4d8a2eafdbbf9a39b181d3a8ec98a891a687f848dfe872bef440d1cc3d583bd",
+      "proofs": [
+        "59d1d93e72931ba8dbfeb651c177a2faad197ea865f654d67b1ebcf6bb7e734a"
+      ]
+    },
+    {
+      "kind": "corollary",
+      "label": "cor:subcontexts:isomorphism-kernels",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/parts/subcontext-monics-epics.tex",
+      "line": 188,
+      "statement_sha256": "b5bf379d1f34d6932124595fe11dca993b57cf964b0aa2fcaff96be1205c3b8b",
+      "proofs": [
+        "9cd14056935d6b6dd6eaf90f2408f7003a1ccefe311786d7550d7f011816693a"
+      ]
+    },
+    {
+      "kind": "proposition",
+      "label": "prop:subcontexts:object-restriction-bond",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/parts/subcontext-restrictions.tex",
+      "line": 16,
+      "statement_sha256": "c17dee5b00a85e9fd3aec936ce2b839edfeaee121209083339a8e0d09c21a9f7",
+      "proofs": [
+        "f2d24014c78e95de9839dc5bc3578b52bf57ecbce27a43bd1a8a0c2e053ff9dc"
+      ]
+    },
+    {
+      "kind": "lemma",
+      "label": "lem:subcontexts:restriction-join-criterion",
+      "scope": "active",
+      "aliases": [
+        "eq:subcontexts-restriction-join-criterion"
+      ],
+      "file": "sections/parts/subcontext-restrictions.tex",
+      "line": 50,
+      "statement_sha256": "12b564328907c8f03591685b29af7278648ec8838bf869781552b994afcf12c1",
+      "proofs": [
+        "0a525705f5b34734c77ae44c43c763560f474c632478f052c781ddb71faac134"
+      ]
+    },
+    {
+      "kind": "proposition",
+      "label": "prop:subcontexts:object-sublattice-context",
+      "scope": "active",
+      "aliases": [
+        "eq:subcontexts-closed-operations"
+      ],
+      "file": "sections/parts/subcontext-restrictions.tex",
+      "line": 77,
+      "statement_sha256": "1de7937e26e4403b136f716bddb5d72e9288afe92910303f2f5b5449f6b9cb97",
+      "proofs": [
+        "cf0ed5b2c78a5d9a4ebd0611d49c551918e232cc8c3bb290674879b8843ff93c"
+      ]
+    },
+    {
+      "kind": "lemma",
+      "label": "lem:subcontexts:image-adjunction",
+      "scope": "active",
+      "aliases": [
+        "eq:subcontexts-image-adjunction"
+      ],
+      "file": "sections/parts/subcontext-images.tex",
+      "line": 20,
+      "statement_sha256": "eb43636f5685e4d8beb95d339d685ca98b3a307fa089800c5b1f2fe86a3d990b",
+      "proofs": [
+        "7b20f436bb9bf7235361ab85e882ee06839954202de8f06310a4d2dfeaec17d0"
+      ]
+    },
+    {
+      "kind": "lemma",
+      "label": "lem:subcontexts:epic-image-factor",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/parts/subcontext-images.tex",
+      "line": 64,
+      "statement_sha256": "dfaa0d48e3e1e50e0f727c8971d340e0099b4aef5252b81840618127de433d43",
+      "proofs": [
+        "7300375579bc14a6a2dd0bdc4fbf0e648b6b617debf0ed34e1b867f0c8dfc50d"
+      ]
+    },
+    {
+      "kind": "theorem",
+      "label": "thm:subcontexts:epi-mono-factorization",
+      "scope": "active",
+      "aliases": [
+        "eq:subcontexts-image-factorization"
+      ],
+      "file": "sections/parts/subcontext-images.tex",
+      "line": 110,
+      "statement_sha256": "294a89bb911756500cb9640126d1d062dcdc7183e7ed38fabfd9e2cf5cddfae7",
+      "proofs": [
+        "5305a9bc5e4bbdbc402b329180562ac10967db8c45fbf0e11795a6acce317175"
+      ]
+    },
+    {
+      "kind": "corollary",
+      "label": "cor:subcontexts:monic-subcontext",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/parts/subcontext-images.tex",
+      "line": 140,
+      "statement_sha256": "7ff33983afb61193e1bd5db6a9dbca2b3d34dff52c598c9e0c9cc80340e7a1f4",
+      "proofs": [
+        "4df2da7b6d10987ed6acad613c9543a98d8c0984e0f61651335ef29af437ce23"
+      ]
+    },
+    {
+      "kind": "theorem",
+      "label": "thm:subcontexts:factorization-uniqueness",
+      "scope": "active",
+      "aliases": [
+        "eq:subcontexts-factorization-comparison"
+      ],
+      "file": "sections/parts/subcontext-images.tex",
+      "line": 160,
+      "statement_sha256": "5ab11dc507c8912b3326e737dce731e9dd426fcabcadce4394cb36d839d8dfec",
+      "proofs": [
+        "b92a0949f84b6a5c9cef245a064769ec6d45006aaf57fe9e514c91bff35e4587"
+      ]
+    },
+    {
+      "kind": "proposition",
+      "label": "prop:subcontexts:orthogonal-factorization-system",
+      "scope": "active",
+      "aliases": [
+        "rem:subcontexts:orthogonal-factorization-system",
+        "eq:subcontexts-orthogonal-diagonal"
+      ],
+      "file": "sections/parts/subcontext-images.tex",
+      "line": 247,
+      "statement_sha256": "2f912deae5681b27766998605c5c06118c7377b1d2e0b6c2a1cb2ebf26e764f2",
+      "proofs": [
+        "322e767c90259e069a530ece8715d8e9eeb05b44e679a2ff8cee1c564a47f3ab"
+      ]
+    }
+  ],
+  "coverage_manifest_sha256": "44cc3d67d7f39194aaff82ca8da161513f283397a5e89d36adc59fb92a009aa0",
+  "formalization_evidence_sha256": "39574744c01d99995feba614bb736ac8f3ab8167287f5e32e3ad2af527f28843",
+  "manuscript_sources_sha256": {
+    "bondcatpownorms.tex": "7a62d620b48bea5685937c3cc81fc8a2c14384cf5500e6705b1d9b26bebdfd34",
+    "config/preamble.tex": "9473cbc1cac19209f6eef827dadd8fe5b3d3a1757771a703b7012547a469522d",
+    "config/external-references.tex": "f82d2bd2d4eb3c9cffc8a6394a62b132a0f88992e085503a245fe18661a19010",
+    "config/notation.tex": "0c9297f984549acac6dd0e2403e8fae6aeef9d1d3200095d10866fec2a365c7a",
+    "config/metadata.tex": "1a90d22d88b5e511c7fd354019dd9d012c16a5cfca4315e63771630762d6c744",
+    "sections/abstract.tex": "075c74fe838243404463bab0cf10211aa51efe2c1eb8f5f1603f60791d07d562",
+    "sections/introduction.tex": "3766cb2b8f31202f7d01f3098daa6e18064077ab1f0d5a38b35e693b0dc659fd",
+    "sections/related.tex": "a5e85dc7408eccd36735bbb384091f936e42e82f467935241d2c4e97c4e29b86",
+    "sections/contexts-and-bonds.tex": "a5643b97663fc09df2d979cc3675f9a542ce3aeb0c768ac529e54f8d668cf563",
+    "sections/composition.tex": "2fa495d70984a9149eff61aa9e4d036f9168923737201b6b5b8614775b97e236",
+    "sections/parts/composition-introduction.tex": "ef9ad35981cec3fc9c275f5c715f2b2aa0e418ea3b80e2b2962479716abd4308",
+    "sections/parts/composition-formulas.tex": "12e49651889299f8f2fd61999f1b331c2162e35789bcf33ef89709cdfc9c23ba",
+    "sections/parts/classical-composition.tex": "e7d3cb0130ebc3208397daf1fc6e91c97135a742c254f082db2abfa07defa334",
+    "sections/parts/composition-closure.tex": "1f4ec80b845ed503a409212bf3ce8e20a8ddceb4c39f1ed2cba4343ae1b1d8c6",
+    "sections/parts/composition-laws.tex": "3331aa65c751605f63bc289b2d7d81451880ac6bcd0a289334fb0847400896d7",
+    "sections/comparisons.tex": "5940c11810c04c0830a75adcc6c9685424a04dd3f1470d57dc3b55f0d1423e54",
+    "sections/parts/principal-ideals.tex": "97722a3589442732e3ae6e50ffdc506619829c16ab0db12e9072f004362e51ad",
+    "sections/parts/underlying-bonds.tex": "063ada0d946b8c57f4c0e462000c22a4849f16d751fd0fcc34cc2480f4a39cc2",
+    "sections/parts/power-lift.tex": "6012cc15d5b1ac3383a334e751acb0828a09722fb35086cbf5dcf193b64a9fba",
+    "sections/parts/adjoint-equivalences.tex": "11a62412b896785b4e1efda36f4690d757d209b214d5b415d0682c696cdbd99c",
+    "sections/infomorphisms.tex": "220eec8964123f478a21d106050a68839bf115d3e9362f8ea2f9c70ba7156480",
+    "sections/bonds-and-infomorphisms.tex": "560ba6ba6df479c077d7b58ece48ec40bb117b925c3d5f02792cbbdc127e6bb7",
+    "sections/induced-bonds.tex": "3ea99811c84ca33216f361e4fd6bd19164dce8c1c4662a5f2e5c8c2803463eeb",
+    "sections/representatives.tex": "d98502936d724b9bff029155174efa5dcbba86107429f7b6f0ddba306c74bb86",
+    "sections/bonds-as-a-quotient.tex": "46a45a97eaf1f349008598cf66dbf6dd099b40cf22a35c26bd77aa07946674cb",
+    "sections/terminal-obstruction.tex": "14bffada472a2d0e984e44633d72cbe5b2fb70f39160957b7dc66a24b39236ba",
+    "sections/quotient.tex": "9c8da83e221b892fedc89b7776de6475a621fbf4fda799119cf5db789cdad696",
+    "sections/transposition-and-duality.tex": "e9a27c50b322c0415afb340f35ced225f75a0d4f52d72bcaee81289d7784da3c",
+    "sections/transposed-contexts.tex": "2b137bcb038f03f6d5b5dc87bdecfaf3f850fc09f78768ed9c6c3baad54ed30c",
+    "sections/self-duality.tex": "6d3907758c9afe091c51323ee0f949e19e6bc5e699b9d9e0d2f40435ff595295",
+    "sections/dual-bonds.tex": "33984fa9d4904d0980fcaa401d2b3643d42a5a59054fd80a95d403e8b660eef6",
+    "sections/subcontexts-and-images.tex": "b8e26dfbd6c516caf11de1b90bc3acfc107d32cc7f25ec4cf923c4256b0fe4c6",
+    "sections/parts/subcontext-monics-epics.tex": "aef804936432a5b41bf99883cefb5f5e13fdbf2fb323ab96b62b0502c49a46a0",
+    "sections/parts/subcontext-restrictions.tex": "276aef1efe62a9b8ac542dc7261a2bb9c576c72b3d6846cc3801842e05cf09a4",
+    "sections/parts/subcontext-images.tex": "fa2cc84a30411e83168e9c861acc32e32dd3cbe9dd444a8c42f4ae6e33b00a7b",
+    "sections/discussion.tex": "2a21343f379b20c6070f141814e1fcc8d006ba8a7c8640394cce6859d6e0e3c9",
+    "sections/conclusion.tex": "e0c6f7a45de034748493f1e1ccc6a906bc230f64149648a31fcdc05e697dd22d",
+    "sections/ai-assistance.tex": "8ecb60d70e9e07678a731a029344815284f8552ab9fa9ea720bc296dc7a34f91"
+  }
+}

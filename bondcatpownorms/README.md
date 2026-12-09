@@ -1,7 +1,7 @@
 # Lattice-Theoretic Bonds: Composition, Equivalences, and Functional Normalization
 
 Lean formalization accompanying the paper by Levan Tsinadze.
-Release tag `bondcatpownorms-v1.1` pins Lean 4.35.0, Mathlib v4.35.0
+Release tag `bondcatpownorms-v1.2` pins Lean 4.35.0, Mathlib v4.35.0
 and the dependency revisions in [lake-manifest.json](lake-manifest.json).
 Each paper in the containing repository is an independent Lake project.
 
@@ -11,7 +11,7 @@ Start with the definition of `Bond` and the maps `Info.induced` and
 `Bond.representative` in [BondChecks.lean](BondChecks.lean). For the image
 construction, follow `Image`, `imageContext`, `factor` and `inclusion` in
 [BondChecksImage.lean](BondChecksImage.lean). The comparison with the
-polarity of the relation and the finite example are together in
+polarity of the relation, the closed relational fibers and the finite example are in
 [BondChecksCarrierModels.lean](BondChecksCarrierModels.lean).
 [RESULTS.md](RESULTS.md) gives the manuscript number and source location
 of each result and links to the Lean declarations. [COVERAGE.md](COVERAGE.md)

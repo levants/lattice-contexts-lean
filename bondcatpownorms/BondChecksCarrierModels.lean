@@ -4,11 +4,12 @@ public import BondChecksUniqueness
 public import Mathlib.Data.Set.Lattice.Image
 
 /-!
-# Two descriptions on the original carriers
+# Functional and relational descriptions on the original carriers
 
 The first section recovers a point map from a powerset map by evaluating it
-on singletons. The second compares the polarity of a bond with the image
-context of Section 10. Both comparisons use the manuscript's composition.
+on singletons. The closed-fiber lemmas identify the two relational components
+with principal ideals. The last sections compare the polarity and the target
+image, and compute that image on the three-element chain.
 -/
 
 @[expose] public section
@@ -99,6 +100,37 @@ theorem represented_iff {X : Type u} {U : Type v} {Y : Type w} {V : Type z}
       ((congrArg ClassicalBond.lift same).trans (ClassicalBond.lift_recover _))⟩
 
 end BondChecks.DirectImages
+
+namespace BondChecks.Bond
+open CharacterizationsChecks Lean.Order Lean.Order.PartialOrder
+open scoped Std.Internal.Order
+
+variable {X : Type u} {U : Type v} {Y : Type w} {V : Type z}
+variable [Lean.Order.CompleteLattice X] [Lean.Order.CompleteLattice U]
+variable [Lean.Order.CompleteLattice Y] [Lean.Order.CompleteLattice V]
+variable {I : Context X U} {J : Context Y V}
+
+/-- A target object has every attribute in the bond row precisely below its representative. -/
+theorem closed_object_fiber (R : Bond I J) (a : X) (b : Y) :
+    (∀ t, R.rel.incidence a t → J.incidence b t) ↔ b ⊑ R.representative.obj a := by
+  rw [show R.representative.obj a = J.G (R.rel.F a) from rfl, ← J.incidence_iff_le_G]
+  constructor
+  · intro all
+    exact all _ ((R.rel.incidence_iff_le_F _ _).mpr rel_refl)
+  · intro greatest t member
+    exact J.lower_right ((R.rel.incidence_iff_le_F _ _).mp member) greatest
+
+/-- A source attribute shared by the entire bond column lies below its representative. -/
+theorem closed_attribute_fiber (R : Bond I J) (v : V) (t : U) :
+    (∀ a, R.rel.incidence a v → I.incidence a t) ↔ t ⊑ R.representative.attr v := by
+  rw [show R.representative.attr v = I.F (R.rel.G v) from rfl, ← I.incidence_iff_le_F]
+  constructor
+  · intro all
+    exact all _ ((R.rel.incidence_iff_le_G _ _).mpr rel_refl)
+  · intro greatest a member
+    exact I.lower_left ((R.rel.incidence_iff_le_G _ _).mp member) greatest
+
+end BondChecks.Bond
 
 namespace BondChecks.PolarityFactors
 open CharacterizationsChecks Lean.Order CategoryTheory

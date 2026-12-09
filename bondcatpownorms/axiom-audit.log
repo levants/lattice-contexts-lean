@@ -88,6 +88,8 @@
 'BondChecks.DirectImages.lift_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.DirectImages.recovered_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.DirectImages.represented_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.Bond.closed_object_fiber' depends on axioms: [propext, Classical.choice]
+'BondChecks.Bond.closed_attribute_fiber' depends on axioms: [propext, Classical.choice]
 'BondChecks.PolarityFactors.first' depends on axioms: [Classical.choice]
 'BondChecks.PolarityFactors.second' depends on axioms: [Classical.choice]
 'BondChecks.PolarityFactors.through_polarity' depends on axioms: [propext, Classical.choice, Quot.sound]

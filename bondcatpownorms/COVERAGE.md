@@ -1,6 +1,6 @@
 # Correspondence between the paper and Lean
 
-[RESULTS.md](RESULTS.md) lists all 48 numbered results. The manuscript gives 46
+[RESULTS.md](RESULTS.md) lists all 49 numbered results. The manuscript gives 47
 local proofs. Lemma 6.2 and Theorem 6.3 use Lemma 3.10 and Proposition 4.10
 of the companion paper, respectively. Both results are also checked in Lean.
 Ten definitions and one remark are indexed separately in [coverage-checks.json](coverage-checks.json).
@@ -49,7 +49,7 @@ implemented proof checker.
 | §§6–8 | Functional pairs initially have arbitrary component functions. The induced bond recovers a normalized pair with closure-valued components. Ordinary function composition gives the normalized category, with the closure pair as identity. The concept equivalence and the quotient universal property are checked separately. |
 | §9 | Transposing the incidence exchanges the carriers and reverses the arrow. The dual bond test uses the transposed target, with the original carrier orders. |
 | §10 | The image contains target extents in the range on closed source extents. Its lattice structure uses joins in the closed target and meets computed inside the image. Its incidence is the restriction of target incidence. The epic and monic factors are Mathlib morphisms. |
-| §§6, 10–11 | [BondChecksCarrierModels.lean](BondChecksCarrierModels.lean) contains both direct-image criteria, the two legs through the polarity of the bond, the unique comparison isomorphism with both triangles and the exact image of the three-element example. |
+| §§6, 10–11 | [BondChecksCarrierModels.lean](BondChecksCarrierModels.lean) contains the two principal closed-fiber identities, both direct-image criteria, the two legs through the polarity of the bond, the unique comparison isomorphism with both triangles and the exact image of the three-element example. |
 
 ## Image, uniqueness and orthogonality
 

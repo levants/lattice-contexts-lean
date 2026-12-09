@@ -585,6 +585,14 @@
         "BondChecks.FactorizationChecks.epiMonoWeakFactorization"
       ],
       "correspondence": "Direct proof: factor the two horizontal bonds, compare factorizations, and compose the inverse comparison with the two image factors. Both triangles and uniqueness hold. Mathlib lifting/factorization classes give the exact orthogonal classes. The legacy remark label is retained as an alias."
+    },
+    {
+      "label": "cor:point-representatives",
+      "declarations": [
+        "BondChecks.DirectImages.represented_iff",
+        "BondChecks.DirectImages.recovered_lift"
+      ],
+      "correspondence": "Singleton recovery transfers the classical Chu-relation criterion to existence of a direct-image representative of the power-context bond. Witnesses need not be unique, and the point carriers may be empty."
     }
   ],
   "supplementary": [
@@ -743,12 +751,10 @@
       "topic": "Composition equivalences in equation categories:eq:equiv-notions-composition"
     },
     {
-      "topic": "Direct images on fixed power contexts before and after passage to bonds.",
+      "topic": "Recognition of a specified functional pair as a direct-image lift.",
       "declarations": [
         "BondChecks.DirectImages.pointGenerated_iff",
-        "BondChecks.DirectImages.lift_iff",
-        "BondChecks.DirectImages.recovered_lift",
-        "BondChecks.DirectImages.represented_iff"
+        "BondChecks.DirectImages.lift_iff"
       ]
     },
     {
@@ -765,14 +771,21 @@
       "declarations": [
         "BondChecks.ImageChecks.Regression.three_image_values"
       ]
+    },
+    {
+      "topic": "The closed relational components in Section 11.1 are the principal ideals of the two representative values.",
+      "declarations": [
+        "BondChecks.Bond.closed_object_fiber",
+        "BondChecks.Bond.closed_attribute_fiber"
+      ]
     }
   ],
   "deferred_sources": [],
   "deferred_results": [],
   "deferred_displays": [],
   "expected_counts": {
-    "active_results": 48,
-    "active_proofs": 46,
+    "active_results": 49,
+    "active_proofs": 47,
     "deferred_results": 0,
     "deferred_proofs": 0,
     "deferred_displays": 0

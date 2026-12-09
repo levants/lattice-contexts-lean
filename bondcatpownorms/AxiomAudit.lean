@@ -90,6 +90,8 @@ import BondChecksFactorization
 #print axioms BondChecks.DirectImages.lift_iff
 #print axioms BondChecks.DirectImages.recovered_lift
 #print axioms BondChecks.DirectImages.represented_iff
+#print axioms BondChecks.Bond.closed_object_fiber
+#print axioms BondChecks.Bond.closed_attribute_fiber
 #print axioms BondChecks.PolarityFactors.first
 #print axioms BondChecks.PolarityFactors.second
 #print axioms BondChecks.PolarityFactors.through_polarity

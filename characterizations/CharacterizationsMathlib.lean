@@ -1,0 +1,26 @@
+module
+
+public import CharacterizationsChecks
+public import CharacterizationsChecks.MathlibAlgebra
+public import CharacterizationsChecks.AdditionIncidences
+public import CharacterizationsChecks.Bispace
+public import CharacterizationsChecks.BitopologyMacNeille
+public import CharacterizationsChecks.CantorTransposition
+public import CharacterizationsChecks.SpatialBiframe
+public import CharacterizationsChecks.Booleanization
+public import CharacterizationsChecks.DFrameConsistency
+public import CharacterizationsChecks.ClosedActions
+public import CharacterizationsChecks.ClosureExamples
+public import CharacterizationsChecks.FiniteCompletion
+public import CharacterizationsChecks.SupLatticeComparison
+public import CharacterizationsChecks.ThreeChain
+public import CharacterizationsChecks.UnderlyingExtents
+public import CharacterizationsChecks.MathlibCategory
+public import CharacterizationsChecks.PatternProjections
+
+/-!
+# Standard-library interfaces for the remaining manuscript material
+
+This target connects the independent core formalization to Mathlib's vector spaces,
+topological spaces, categories, functors, and adjunctions.
+-/

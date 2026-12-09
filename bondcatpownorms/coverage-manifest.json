@@ -772,7 +772,7 @@
   "deferred_displays": [],
   "expected_counts": {
     "active_results": 48,
-    "active_proofs": 48,
+    "active_proofs": 46,
     "deferred_results": 0,
     "deferred_proofs": 0,
     "deferred_displays": 0

@@ -1,7 +1,7 @@
 # Lattice-Theoretic Bonds: Composition, Equivalences, and Functional Normalization
 
 Lean formalization accompanying the paper by Levan Tsinadze.
-Release tag `bondcatpownorms-v1.0` pins Lean 4.35.0, Mathlib v4.35.0
+Release tag `bondcatpownorms-v1.1` pins Lean 4.35.0, Mathlib v4.35.0
 and the dependency revisions in [lake-manifest.json](lake-manifest.json).
 Each paper in the containing repository is an independent Lake project.
 

@@ -1,8 +1,9 @@
 # Correspondence between the paper and Lean
 
-[RESULTS.md](RESULTS.md) lists all 48 numbered results and their 48
-local proof blocks in the active manuscript. Ten definitions and one
-remark are indexed separately in [coverage-checks.json](coverage-checks.json).
+[RESULTS.md](RESULTS.md) lists all 48 numbered results. The manuscript gives 46
+local proofs. Lemma 6.2 and Theorem 6.3 use Lemma 3.10 and Proposition 4.10
+of the companion paper, respectively. Both results are also checked in Lean.
+Ten definitions and one remark are indexed separately in [coverage-checks.json](coverage-checks.json).
 The declaration count in the audit also includes foundational lemmas,
 helper results and data definitions.
 

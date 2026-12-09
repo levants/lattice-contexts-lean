@@ -1,8 +1,8 @@
 # Characterizations and Completion of Infomorphisms of Lattice-Theoretic Contexts
 
 Lean formalization accompanying the paper by Levan Tsinadze. The project uses
-Lean 4.35.0 and Mathlib v4.35.0. The release tag for the paper is
-`characterizations-v1.0`.
+Lean 4.36.0 and Mathlib v4.36.0. The release tag for the paper is
+`characterizations-v1.1`.
 
 ## Reading the formalization
 

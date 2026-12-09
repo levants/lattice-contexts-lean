@@ -1,7 +1,7 @@
 module
 
 public import CharacterizationsChecks.ClosureSystems
-public import Std.Internal.Order.PropLattice
+public import Std.Internal.Order.Prop
 
 /-!
 # Powerset lifts and continuous point maps

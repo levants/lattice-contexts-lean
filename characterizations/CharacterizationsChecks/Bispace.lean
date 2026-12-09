@@ -31,9 +31,9 @@ theorem bispace_intent_id (h : IsBispace τ σ) : (mixed τ σ).d = id := by
   apply Subtype.ext
   change ((mixed τ σ).F ((mixed τ σ).G C)).val.val = C.val.val
   rw [mixed_G, mixed_F]
-  change @closure X σ (@interior X τ C.val.val) = C.val.val
   have hc := @MathlibTopology.attribute_isClosed X σ C
-  rw [@IsOpen.interior_eq X τ C.val.val ((h _).mpr hc), hc.closure_eq]
+  exact congrArg Set.Mem (show @closure X σ (@interior X τ (Set.ofPred C.val.val)) =
+    Set.ofPred C.val.val by rw [@IsOpen.interior_eq X τ _ ((h _).mpr hc), hc.closure_eq])
 
 /-- On bispaces the object function admits a companion precisely when it preserves all joins. -/
 theorem bispace_completion_iff (hx : IsBispace τ σ) (hy : IsBispace τ' σ')

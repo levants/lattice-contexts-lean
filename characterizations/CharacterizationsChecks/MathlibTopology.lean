@@ -25,19 +25,19 @@ variable {M : Type u} {N : Type v} [TopologicalSpace M] [TopologicalSpace N]
 
 noncomputable def topologicalClosure (M : Type u) [TopologicalSpace M] :
     ClosureSpace (M → Prop) where
-  c A := closure A
+  c A x := x ∈ closure (Set.ofPred A)
   laws := {
     extensive := fun _ ↦ subset_closure
     mono := fun _ _ h ↦ closure_mono h
-    idem := fun _ ↦ closure_closure }
+    idem := fun _ ↦ congrArg Set.Mem closure_closure }
 
-theorem attribute_isClosed (A : (topologicalClosure M).Attrs) : IsClosed A.val.val :=
-  closure_eq_iff_isClosed.mp A.val.property
+theorem attribute_isClosed (A : (topologicalClosure M).Attrs) : IsClosed (Set.ofPred A.val.val) :=
+  closure_eq_iff_isClosed.mp (congrArg Set.ofPred A.val.property)
 
 noncomputable def closedAttributesEquiv :
     (topologicalClosure M).Attrs ≃ OrderDual {A : Set M // IsClosed A} where
-  toFun A := ⟨A.val.val, attribute_isClosed A⟩
-  invFun A := ⟨⟨A.val, A.property.closure_eq⟩⟩
+  toFun A := ⟨Set.ofPred A.val.val, attribute_isClosed A⟩
+  invFun A := ⟨⟨(· ∈ A.val), congrArg Set.Mem A.property.closure_eq⟩⟩
   left_inv _ := Dual.ext (Subtype.ext rfl)
   right_inv _ := Subtype.ext rfl
 
@@ -48,7 +48,8 @@ theorem closed_attributes_order (A B : (topologicalClosure M).Attrs) :
 theorem topological_continuity_iff (f : M → N) :
     Continuous f ↔ ∀ A, Lean.Order.PartialOrder.rel
       (image f ((topologicalClosure M).c A)) ((topologicalClosure N).c (image f A)) :=
-  continuous_iff_image_closure_subset_closure_image
+  ⟨fun h A ↦ continuous_iff_image_closure_subset_closure_image.mp h (Set.ofPred A),
+   fun h ↦ continuous_iff_image_closure_subset_closure_image.mpr fun A ↦ h (· ∈ A)⟩
 
 noncomputable def topologicalHom (f : M → N) (hf : Continuous f) :
     Hom (topologicalClosure M).theta (topologicalClosure N).theta :=
@@ -64,11 +65,11 @@ theorem completable_iff_continuous (f : M → N) :
     (topological_continuity_iff f).symm
 
 theorem topologicalHom_obj (f : M → N) (hf : Continuous f) (A : Set M) :
-    (topologicalHom f hf).obj A = f '' A := rfl
+    (topologicalHom f hf).obj (· ∈ A) = (· ∈ f '' A) := rfl
 
 theorem topologicalHom_attr (f : M → N) (hf : Continuous f)
     (A : (topologicalClosure N).Attrs) :
-    ((topologicalHom f hf).attr A).val.val = f ⁻¹' A.val.val := rfl
+    ((topologicalHom f hf).attr A).val.val = (· ∈ f ⁻¹' Set.ofPred A.val.val) := rfl
 
 theorem topological_companion_unique (f : M → N) (hf : Continuous f)
     {g : (topologicalClosure N).Attrs → (topologicalClosure M).Attrs}
@@ -78,9 +79,9 @@ theorem topological_companion_unique (f : M → N) (hf : Continuous f)
 
 /-- The concept extent is the same closed subset as its intent, in standard topology. -/
 theorem topological_concept_diagonal (A : (topologicalClosure M).theta.Concept) :
-    A.extent = A.intent.val.val ∧ IsClosed A.extent := by
+    A.extent = A.intent.val.val ∧ IsClosed (Set.ofPred A.extent) := by
   have h := (topologicalClosure M).theta_concept_diagonal A
-  exact ⟨h.1, closure_eq_iff_isClosed.mp h.2⟩
+  exact ⟨h.1, closure_eq_iff_isClosed.mp (congrArg Set.ofPred h.2)⟩
 
 noncomputable def closedImage (f : M → N) (A : {A : Set M // IsClosed A}) :
     {B : Set N // IsClosed B} := ⟨closure (f '' A.val), isClosed_closure⟩
@@ -121,7 +122,8 @@ theorem topologicalFunctor_not_full : ¬ topologicalFunctor.{0}.Full := by
   let N : TopCat := TopCat.of Bool
   let a : topologicalFunctor.obj M ⟶ topologicalFunctor.obj N := {
     obj := relationImage
-    attr := fun B ↦ ⟨⟨relationCompanion B.val.val, (isClosed_discrete _).closure_eq⟩⟩
+    attr := fun B ↦
+      ⟨⟨relationCompanion B.val.val, congrArg Set.Mem (isClosed_discrete _).closure_eq⟩⟩
     law := by
       intro A B
       constructor

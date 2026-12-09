@@ -33,15 +33,15 @@ noncomputable instance (τ : TopologicalSpace X) : Lean.Order.CompleteLattice (O
 abbrev Attrs (σ : TopologicalSpace X) := (@MathlibTopology.topologicalClosure X σ).Attrs
 
 noncomputable def closeOpen (τ σ : TopologicalSpace X) (U : Opens τ) : Attrs σ :=
-  ⟨⟨@closure X σ U.val, @closure_closure X σ U.val⟩⟩
+  ⟨⟨(· ∈ @closure X σ U.val), congrArg Set.Mem (@closure_closure X σ U.val)⟩⟩
 
 noncomputable def interiorAttr (τ σ : TopologicalSpace X) (C : Attrs σ) : Opens τ :=
-  ⟨@interior X τ C.val.val, @isOpen_interior X τ C.val.val⟩
+  ⟨@interior X τ (Set.ofPred C.val.val), @isOpen_interior X τ (Set.ofPred C.val.val)⟩
 
 theorem galois (τ σ : TopologicalSpace X) (U : Opens τ) (C : Attrs σ) :
     C ⊑ closeOpen τ σ U ↔ U ⊑ interiorAttr τ σ C := by
   have hc := @MathlibTopology.attribute_isClosed X σ C
-  change @closure X σ U.val ⊆ C.val.val ↔ U.val ⊆ @interior X τ C.val.val
+  change @closure X σ U.val ⊆ Set.ofPred C.val.val ↔ U.val ⊆ @interior X τ (Set.ofPred C.val.val)
   constructor
   · intro h
     exact @interior_maximal X τ _ _ ((@subset_closure X σ _).trans h) U.property
@@ -52,8 +52,8 @@ noncomputable def mixed (τ σ : TopologicalSpace X) : Context (Opens τ) (Attrs
   Context.ofGalois (closeOpen τ σ) (interiorAttr τ σ) (galois τ σ)
 
 theorem incidence (τ σ : TopologicalSpace X) (U : Opens τ) (C : Attrs σ) :
-    (mixed τ σ).incidence U C ↔ U.val ⊆ C.val.val := by
-  change U.val ⊆ @interior X τ C.val.val ↔ U.val ⊆ C.val.val
+    (mixed τ σ).incidence U C ↔ U.val ⊆ Set.ofPred C.val.val := by
+  change U.val ⊆ @interior X τ (Set.ofPred C.val.val) ↔ U.val ⊆ Set.ofPred C.val.val
   exact ⟨fun h ↦ h.trans (@interior_subset X τ _),
     fun h ↦ @interior_maximal X τ _ _ h U.property⟩
 

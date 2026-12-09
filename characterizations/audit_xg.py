@@ -111,6 +111,8 @@ def main() -> None:
     ).strip()
     for entry in inventory:
         entry["file"] = str(Path(str(entry["file"])).relative_to(project))
+    manifest = json.loads((project / "lake-manifest.json").read_text())
+    mathlib, = (p for p in manifest["packages"] if p["name"] == "mathlib")
     evidence = {
         "lean_version": version,
         "theorem_count": sum(x["kind"] == "theorem" for x in inventory),
@@ -125,7 +127,8 @@ def main() -> None:
         "kernel_replay_is_independent_implementation": False,
         "source_scan_passed": True,
         "mathlib_dependency": True,
-        "mathlib_version": "v4.35.0",
+        "mathlib_version": mathlib["inputRev"],
+        "mathlib_revision": mathlib["rev"],
         "sources_sha256": {
             str(path.relative_to(project)):
                 hashlib.sha256(path.read_bytes()).hexdigest()

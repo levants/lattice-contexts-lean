@@ -1,5 +1,5 @@
 {
-  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "lean_version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
   "theorem_count": 328,
   "audited_declaration_count": 507,
   "theorems": [
@@ -595,73 +595,73 @@
       "name": "CharacterizationsChecks.Pareto.down_frontier",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 29
+      "line": 40
     },
     {
       "name": "CharacterizationsChecks.Pareto.frontier_infomorphism",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 40
+      "line": 50
     },
     {
       "name": "CharacterizationsChecks.Pareto.frontier_closed_action",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 52
+      "line": 62
     },
     {
       "name": "CharacterizationsChecks.Pareto.frontier_not_monotone",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 56
+      "line": 67
     },
     {
       "name": "CharacterizationsChecks.Pareto.frontierImage_eq_iff",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 102
+      "line": 113
     },
     {
       "name": "CharacterizationsChecks.Pareto.frontierImage_companion_value",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 125
+      "line": 135
     },
     {
       "name": "CharacterizationsChecks.Pareto.frontierImage_completion_iff",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 139
+      "line": 149
     },
     {
       "name": "CharacterizationsChecks.Pareto.frontierImage_unique_companion_iff",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 176
+      "line": 187
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.relImage_subset_iff",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 197
+      "line": 209
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.rel_companion_value",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 202
+      "line": 214
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.relImage_completion_iff",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 229
+      "line": 241
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.relImage_admits_companion_iff",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 251
+      "line": 264
     },
     {
       "name": "CharacterizationsChecks.Dual.ext",
@@ -1387,61 +1387,61 @@
       "name": "CharacterizationsChecks.MathlibAlgebra.linearHom_obj",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 57
+      "line": 55
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.linearHom_attr",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 60
+      "line": 58
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.attributes_order",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 71
+      "line": 69
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.submodule_adjunction",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 81
+      "line": 79
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.image_submodule_closed",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 85
+      "line": 83
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.linear_left_submodule",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 92
+      "line": 90
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.linear_right_submodule",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 98
+      "line": 96
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.span_empty",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 102
+      "line": 100
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.projection_zero_preimage",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 107
+      "line": 104
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.projection_kernel",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 115
+      "line": 110
     },
     {
       "name": "CharacterizationsChecks.MathlibCategory.retract_natural",
@@ -1519,49 +1519,49 @@
       "name": "CharacterizationsChecks.MathlibTopology.completable_iff_continuous",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 59
+      "line": 60
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.topologicalHom_obj",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 66
+      "line": 67
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.topologicalHom_attr",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 69
+      "line": 70
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.topological_companion_unique",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 73
+      "line": 74
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.topological_concept_diagonal",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 80
+      "line": 81
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.closed_set_adjunction",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 92
+      "line": 93
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.topologicalFunctor_not_full",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 116
+      "line": 117
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.discrete_indiscrete_closed_image",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 137
+      "line": 139
     },
     {
       "name": "CharacterizationsChecks.sup_congr",
@@ -2847,109 +2847,109 @@
       "name": "CharacterizationsChecks.Pareto.downSpace",
       "kind": "definition",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 17
+      "line": 25
     },
     {
       "name": "CharacterizationsChecks.Pareto.frontier",
       "kind": "definition",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 27
+      "line": 38
     },
     {
       "name": "CharacterizationsChecks.Pareto.down_frontier",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 29
+      "line": 40
     },
     {
       "name": "CharacterizationsChecks.Pareto.frontier_infomorphism",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 40
+      "line": 50
     },
     {
       "name": "CharacterizationsChecks.Pareto.frontier_closed_action",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 52
+      "line": 62
     },
     {
       "name": "CharacterizationsChecks.Pareto.frontier_not_monotone",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 56
+      "line": 67
     },
     {
       "name": "CharacterizationsChecks.Pareto.frontierImage",
       "kind": "definition",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 67
+      "line": 78
     },
     {
       "name": "CharacterizationsChecks.Pareto.frontierImage_eq_iff",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 102
+      "line": 113
     },
     {
       "name": "CharacterizationsChecks.Pareto.frontierImage_companion_value",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 125
+      "line": 135
     },
     {
       "name": "CharacterizationsChecks.Pareto.frontierImage_completion_iff",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 139
+      "line": 149
     },
     {
       "name": "CharacterizationsChecks.Pareto.frontierImage_unique_companion_iff",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 176
+      "line": 187
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.relImage",
       "kind": "definition",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 192
+      "line": 204
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.relBox",
       "kind": "definition",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 194
+      "line": 206
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.relImage_subset_iff",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 197
+      "line": 209
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.rel_companion_value",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 202
+      "line": 214
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.LowerSemicontinuousRel",
       "kind": "definition",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 214
+      "line": 226
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.relImage_completion_iff",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 229
+      "line": 241
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.relImage_admits_companion_iff",
       "kind": "theorem",
       "file": "CharacterizationsChecks/ClosureExamples.lean",
-      "line": 251
+      "line": 264
     },
     {
       "name": "CharacterizationsChecks.Dual.ext",
@@ -4017,73 +4017,73 @@
       "name": "CharacterizationsChecks.MathlibAlgebra.linearHom",
       "kind": "definition",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 52
+      "line": 50
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.linearHom_obj",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 57
+      "line": 55
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.linearHom_attr",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 60
+      "line": 58
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.attributesEquiv",
       "kind": "definition",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 64
+      "line": 62
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.attributes_order",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 71
+      "line": 69
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.submodule_adjunction",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 81
+      "line": 79
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.image_submodule_closed",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 85
+      "line": 83
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.linear_left_submodule",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 92
+      "line": 90
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.linear_right_submodule",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 98
+      "line": 96
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.span_empty",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 102
+      "line": 100
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.projection_zero_preimage",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 107
+      "line": 104
     },
     {
       "name": "CharacterizationsChecks.MathlibAlgebra.projection_kernel",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibAlgebra.lean",
-      "line": 115
+      "line": 110
     },
     {
       "name": "CharacterizationsChecks.MathlibCategory.ofContext",
@@ -4365,73 +4365,73 @@
       "name": "CharacterizationsChecks.MathlibTopology.topologicalHom",
       "kind": "definition",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 53
+      "line": 54
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.completable_iff_continuous",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 59
+      "line": 60
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.topologicalHom_obj",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 66
+      "line": 67
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.topologicalHom_attr",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 69
+      "line": 70
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.topological_companion_unique",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 73
+      "line": 74
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.topological_concept_diagonal",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 80
+      "line": 81
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.closedImage",
       "kind": "definition",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 85
+      "line": 86
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.closedPreimage",
       "kind": "definition",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 88
+      "line": 89
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.closed_set_adjunction",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 92
+      "line": 93
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.topologicalFunctor",
       "kind": "definition",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 103
+      "line": 104
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.topologicalFunctor_not_full",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 116
+      "line": 117
     },
     {
       "name": "CharacterizationsChecks.MathlibTopology.discrete_indiscrete_closed_image",
       "kind": "theorem",
       "file": "CharacterizationsChecks/MathlibTopology.lean",
-      "line": 137
+      "line": 139
     },
     {
       "name": "CharacterizationsChecks.sup_congr",
@@ -7097,21 +7097,22 @@
   "kernel_replay_is_independent_implementation": false,
   "source_scan_passed": true,
   "mathlib_dependency": true,
-  "mathlib_version": "v4.35.0",
+  "mathlib_version": "v4.36.0",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
   "sources_sha256": {
     "CharacterizationsChecks.lean": "b30470aa7266421b62a500acf6220219a74dca347c9b87af64caa7559fde2976",
     "CharacterizationsMathlib.lean": "b08bd1eaeff5dae2d469b2d1950bd0da24bbf6a99968d6802c5705afb74094b2",
     "CharacterizationsChecks/AdditionIncidences.lean": "b4f249b9dbb70c06f4491a92a378bc61dd64da116ea3308e97cbe706727d1620",
     "CharacterizationsChecks/Biframe.lean": "f8101085731d54eb910c4f2027dfdd35a89dd821fb4b29a392e16bafbb63213f",
-    "CharacterizationsChecks/Bispace.lean": "e9ff8e09286d7b0a8afa3fa2703965beb46d55073171338e4baa15f045963039",
-    "CharacterizationsChecks/Bitopology.lean": "ca574d67b9bda6bdddd634aba2215aceaf8efab3ab1d51c6cc30dc27e5b95426",
+    "CharacterizationsChecks/Bispace.lean": "c6149ec6aba2f806a421421e36a067c4d16dd80af0e5b3440eae1aa6e158aba9",
+    "CharacterizationsChecks/Bitopology.lean": "997385fb38751e993bc2fb6f70fc5b755ea774633475570b705a973c0488ed12",
     "CharacterizationsChecks/BitopologyMacNeille.lean": "c04b1f22b10c8688f67f8da66d006c1270180bfa67ae992ff9aad8961d945dda",
     "CharacterizationsChecks/Booleanization.lean": "3a06e5e6ffcd7dea8760459758a13c3a5a0f21535bf2c6a4eeaa8e15b045073e",
-    "CharacterizationsChecks/CantorTransposition.lean": "da9a62e340f6e4e10c9363abded383c77bac6fb9842f4aacddfcc4c3d5d813e1",
+    "CharacterizationsChecks/CantorTransposition.lean": "761f68afd9d4387f3dbbb2f7c5924698d5fcc34e5939b2fdef82e4cbd6ec6c62",
     "CharacterizationsChecks/Category.lean": "d17cc5741f4c986800dfb19070ce302aaba07b34ae00bdb4712f257c61a18a0d",
     "CharacterizationsChecks/ClosedActions.lean": "5dfccd149f23c8848fcdbffd3a3d6c8240ede00ccb234c71157b022f8b8a37cf",
     "CharacterizationsChecks/ClosedFactorization.lean": "863a98b6f0293e21ca26a0d0b1dbcf647aba655a81ef8dc5928a83363a7b5c02",
-    "CharacterizationsChecks/ClosureExamples.lean": "6631ef67f140ac80073437c2051476a1bf61d58ea388af19694d9e7c134af26a",
+    "CharacterizationsChecks/ClosureExamples.lean": "5757c7409b85b17c7bd68fb8f329b818a9484f7393ed99493a5f15bed575c0ea",
     "CharacterizationsChecks/ClosureSystems.lean": "af396bd4cb694fe5bd37dccb1444e6ba3b9d3cacaac958ed483a14c6dc9c2093",
     "CharacterizationsChecks/Comparison.lean": "6fa73c16bb54e4782437b6391d5b0c401c08f3c0db8e034fe2f85c423b7447b1",
     "CharacterizationsChecks/Completion.lean": "c31678dd7029a1b4bacf3b6b4ad9e6baa4125420565c19182d07f40909c98a9f",
@@ -7121,22 +7122,22 @@
     "CharacterizationsChecks/Examples.lean": "7f9f4e3da2a073c7ede25d5607fdada0e5289009544818fbf1757870a7e02e65",
     "CharacterizationsChecks/FiniteCompletion.lean": "df66de88e7e1d8ecb034e736b7542f55dfc9924b1f6417fa471e364e94db699f",
     "CharacterizationsChecks/Independence.lean": "6d1c057417d5a51097b6ad299ad0e16de847729c617988ef007ade56cad3314d",
-    "CharacterizationsChecks/MathlibAlgebra.lean": "202a6b10f846e9b7daad0e97a9b063faa321d0cbe7a0a9491787680a2740c7e9",
+    "CharacterizationsChecks/MathlibAlgebra.lean": "dc00e0a5812735b9d9bda9e0d86454f0c20e2f8c18a62ba1076ea29b0740a038",
     "CharacterizationsChecks/MathlibCategory.lean": "4c0b6b09a0086a759f990babfaabc104fd7c4077d49d25afc07f4664b5db1fdd",
-    "CharacterizationsChecks/MathlibTopology.lean": "245aa9f32c77f375c9486050b878ad3c8f606eca04ebbcd117ea620147e2a226",
+    "CharacterizationsChecks/MathlibTopology.lean": "3acc44fc3358647b00de3742abad1cdfb9bf0115aeb4dfb5f875094a6181c8e1",
     "CharacterizationsChecks/Order.lean": "b0430f90570fd7c8c26b2e19d7813231b3234d1a909303a44d5a4f103376aea3",
     "CharacterizationsChecks/PatternProjections.lean": "2e438736d180b8323e817c7d0bbb584ee61341a05b1006ade1840e3474d33453",
-    "CharacterizationsChecks/Powersets.lean": "76c6d98dc1bbf2282ba16e3a777b43aa9d0ec387018923835ba088e00a5f913c",
+    "CharacterizationsChecks/Powersets.lean": "170ca786135b1bb553ff6537aa834e37064e299586c1912f38272d4212a71154",
     "CharacterizationsChecks/Quotient.lean": "f2a92ca968a4fb4e212ca7b716872fbd1dbf44ca0ca07224d4e111fe741fc578",
-    "CharacterizationsChecks/SpatialAttributes.lean": "89e22b1d9d08d5f1d0ccaf77ec07b595729d75f4293c185dd6ba4b267bbd6a2a",
+    "CharacterizationsChecks/SpatialAttributes.lean": "be8dab46a34949d7034353b5cd8b15f7ec84a2926590f7466125b44b2d6f336c",
     "CharacterizationsChecks/SpatialBiframe.lean": "9167c36e96b0c3bd0ac4d201b1c7e21e97efedc96ad6747d210609f2751c16d9",
     "CharacterizationsChecks/SupLatticeComparison.lean": "18f0b2bb7575ae0be3964aface86f66f53a6fef3159e58a5e78faaf1c3d85d1d",
     "CharacterizationsChecks/ThreeChain.lean": "11544a7754e1e4aba29b1a157808feb1a51997d56e914bb228a4b846011b1c85",
     "CharacterizationsChecks/UnderlyingExtents.lean": "49ba98b55edafa3fcde7b7bbb0b945c43bfd7f4786f5166edf6bd10bee320201",
     "AxiomAudit.lean": "4bfaa7cee6f9f8c4a5ef8473ca5bd24a7e64bf4273b0db9e890437b643c9ca01",
-    "lakefile.toml": "abd65ddc30fbf19b73c5d5e528b20ceab1c04babd886671d1f8969944d1cf9ac",
-    "lake-manifest.json": "6b23abcb9ab67b8550a078a169e2e54758617fb6f50ed01f479a21249b1ce57c",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    "lakefile.toml": "d90e9e8a441b52458372d1454cfcfa6f1276894f73e0e966109ac19fc6f9ec76",
+    "lake-manifest.json": "b14d6260e24625fd81991961bfc2f846ac8aba640de6bb6f1004443182c07d6f",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
   },
   "scope_warning": "See COVERAGE.md. Theorem count includes helper lemmas; it is not the number of manuscript proofs. Successful elaboration does not mechanically certify the human correspondence between LaTeX and Lean."
 }

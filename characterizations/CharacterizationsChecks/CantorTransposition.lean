@@ -40,7 +40,7 @@ theorem puncture_dense (p : Point) : Dense (puncture p).val := by
 
 /-- The closed attributes containing the punctured space are precisely those equal to the whole. -/
 theorem closed_contains_puncture_iff (p : Point) (C : Attrs τ) :
-    (puncture p).val ⊆ C.val.val ↔ Set.ofPred C.val.val = Set.univ := by
+    (puncture p).val ⊆ Set.ofPred C.val.val ↔ Set.ofPred C.val.val = Set.univ := by
   have hc := MathlibTopology.attribute_isClosed C
   rw [← hc.closure_subset_iff, (puncture_dense p).closure_eq]
   exact Set.univ_subset_iff

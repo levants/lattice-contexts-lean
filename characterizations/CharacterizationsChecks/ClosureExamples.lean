@@ -9,6 +9,14 @@ public import Mathlib.Order.Preorder.Finite
 
 open scoped Std.Internal.Order
 
+namespace CharacterizationsChecks
+
+/-- Apply a map of sets to their membership predicates. -/
+abbrev onPredicates {X Y : Type*} (f : Set X → Set Y) (A : X → Prop) : Y → Prop :=
+  (· ∈ f (Set.ofPred A))
+
+end CharacterizationsChecks
+
 namespace CharacterizationsChecks.Pareto
 
 variable {P : Type*} [PartialOrder P]
@@ -23,13 +31,15 @@ def downSpace (P : Type*) [PartialOrder P] : ClosureSpace (P → Prop) where
       ⟨fun ⟨_, ⟨z, hz, hyz⟩, hxy⟩ ↦ ⟨z, hz, hxy.trans hyz⟩,
        fun hx ↦ ⟨x, hx, le_rfl⟩⟩ }
 
+/-- Downward closure in set notation. -/
+abbrev downSet (A : Set P) : Set P := Set.ofPred ((downSpace P).c (· ∈ A))
+
 /-- Keep precisely the maximal members of the input. -/
 def frontier (A : Set P) : Set P := {x | Maximal (· ∈ A) x}
 
 theorem down_frontier [Finite P] (A : Set P) :
-    (downSpace P).c (frontier A) = (downSpace P).c A := by
-  funext x
-  apply propext
+    downSet (frontier A) = downSet A := by
+  ext x
   constructor
   · exact fun ⟨y, hy, hxy⟩ ↦ ⟨y, hy.1, hxy⟩
   · rintro ⟨y, hy, hxy⟩
@@ -38,10 +48,10 @@ theorem down_frontier [Finite P] (A : Set P) :
 
 /-- Discarding dominated elements preserves incidence with every lower set. -/
 theorem frontier_infomorphism [Finite P] :
-    IsInfomorphism (downSpace P).theta (downSpace P).theta frontier id := by
+    IsInfomorphism (downSpace P).theta (downSpace P).theta (onPredicates frontier) id := by
   intro A D
   symm
-  change (∀ x, x ∈ frontier A → D.val.val x) ↔ (∀ x, A x → D.val.val x)
+  change (∀ x, x ∈ frontier (Set.ofPred A) → D.val.val x) ↔ (∀ x, A x → D.val.val x)
   constructor
   · intro h x hx
     obtain ⟨y, hxy, hy⟩ := (Set.ofPred A).toFinite.exists_le_maximal hx
@@ -50,8 +60,9 @@ theorem frontier_infomorphism [Finite P] :
   · exact fun h x hx ↦ h x hx.1
 
 theorem frontier_closed_action [Finite P] (D : Closed (downSpace P).c) :
-    (downSpace P).theta.c (frontier D.val) = D.val :=
-  ((downSpace P).theta_c _).trans ((down_frontier _).trans D.property)
+    (downSpace P).theta.c (onPredicates frontier D.val) = D.val :=
+  ((downSpace P).theta_c _).trans
+    ((congrArg Set.Mem (down_frontier (Set.ofPred D.val))).trans D.property)
 
 theorem frontier_not_monotone {a b : P} (hab : a < b) :
     ¬ Monotone (frontier (P := P)) := by
@@ -66,7 +77,7 @@ variable {Q : Type*} [PartialOrder Q]
 /-- Take the input frontier, apply a point map, then take the output frontier. -/
 def frontierImage (t : P → Q) (A : Set P) : Set Q := frontier (t '' frontier A)
 
-private theorem frontier_down (A : Set P) : frontier ((downSpace P).c A) = frontier A := by
+private theorem frontier_down (A : Set P) : frontier (downSet A) = frontier A := by
   ext x
   constructor
   · rintro ⟨⟨y, hy, hxy⟩, hmax⟩
@@ -103,16 +114,15 @@ theorem frontierImage_eq_iff [Finite P] [Finite Q] (t : P → Q) :
     (∀ A : Set P, frontierImage t A = frontier (t '' A)) ↔ Monotone t := by
   constructor
   · intro he a b hab
-    have h := congrArg (downSpace Q).c (he {a, b})
+    have h := congrArg downSet (he {a, b})
     simp only [frontierImage, down_frontier, frontier_pair hab, Set.image_singleton] at h
-    have hb : (downSpace Q).c (t '' ({a,b} : Set P)) (t a) := ⟨t a, ⟨a, by simp, rfl⟩, le_rfl⟩
+    have hb : t a ∈ downSet (t '' ({a,b} : Set P)) := ⟨t a, ⟨a, by simp, rfl⟩, le_rfl⟩
     rw [← h] at hb
     obtain ⟨y, rfl, hle⟩ := hb
     exact hle
   · intro ht A
-    have he : (downSpace Q).c (t '' frontier A) = (downSpace Q).c (t '' A) := by
-      funext q
-      apply propext
+    have he : downSet (t '' frontier A) = downSet (t '' A) := by
+      ext q
       constructor
       · rintro ⟨_, ⟨x, hx, rfl⟩, h⟩
         exact ⟨t x, ⟨x, hx.1, rfl⟩, h⟩
@@ -123,11 +133,11 @@ theorem frontierImage_eq_iff [Finite P] [Finite Q] (t : P → Q) :
 
 /-- Incidence on singletons forces the inverse image on every lower-set attribute. -/
 theorem frontierImage_companion_value (t : P → Q) {g}
-    (hg : IsInfomorphism (downSpace P).theta (downSpace Q).theta (frontierImage t) g)
-    (D : (downSpace Q).Attrs) : (g D).val.val = t ⁻¹' (Set.ofPred D.val.val) := by
+    (hg : IsInfomorphism (downSpace P).theta (downSpace Q).theta (onPredicates (frontierImage t)) g)
+    (D : (downSpace Q).Attrs) : (g D).val.val = (· ∈ t ⁻¹' Set.ofPred D.val.val) := by
   ext x
-  have h := hg ({x} : Set P) D
-  change ({x} : Set P) ⊆ (g D).val.val ↔ frontierImage t {x} ⊆ D.val.val at h
+  have h := hg (· ∈ ({x} : Set P)) D
+  change ({x} : Set P) ⊆ Set.ofPred (g D).val.val ↔ frontierImage t {x} ⊆ Set.ofPred D.val.val at h
   simp only [frontierImage, frontier_singleton, Set.image_singleton] at h
   constructor
   · intro hx
@@ -137,7 +147,8 @@ theorem frontierImage_companion_value (t : P → Q) {g}
 
 /-- A companion of the frontier-image map exists exactly for monotone point maps. -/
 theorem frontierImage_completion_iff [Finite P] [Finite Q] (t : P → Q) :
-    (∃ g, IsInfomorphism (downSpace P).theta (downSpace Q).theta (frontierImage t) g) ↔
+    (∃ g, IsInfomorphism (downSpace P).theta (downSpace Q).theta
+      (onPredicates (frontierImage t)) g) ↔
       Monotone t := by
   constructor
   · rintro ⟨g, hg⟩ a b hab
@@ -163,18 +174,19 @@ theorem frontierImage_completion_iff [Finite P] [Finite Q] (t : P → Q) :
     refine ⟨g, ?_⟩
     intro A D
     change (Set.ofPred A ⊆ t ⁻¹' (Set.ofPred D.val.val)) ↔
-      frontierImage t A ⊆ (Set.ofPred D.val.val)
+      frontierImage t (Set.ofPred A) ⊆ (Set.ofPred D.val.val)
     let B := t '' Set.ofPred A
     have hB : frontierImage t (Set.ofPred A) = frontier B :=
       (frontierImage_eq_iff t).mpr ht (Set.ofPred A)
     calc
       _ ↔ B ⊆ Set.ofPred D.val.val := Set.image_subset_iff.symm
-      _ ↔ frontier B ⊆ Set.ofPred D.val.val := frontier_infomorphism B D
+      _ ↔ frontier B ⊆ Set.ofPred D.val.val := frontier_infomorphism (· ∈ B) D
       _ ↔ _ := Iff.of_eq (congrArg (fun S : Set Q ↦ S ⊆ Set.ofPred D.val.val) hB.symm)
 
 /-- When it exists, the inverse-image companion on lower sets is unique. -/
 theorem frontierImage_unique_companion_iff [Finite P] [Finite Q] (t : P → Q) :
-    (∃! g, IsInfomorphism (downSpace P).theta (downSpace Q).theta (frontierImage t) g) ↔
+    (∃! g, IsInfomorphism (downSpace P).theta (downSpace Q).theta
+      (onPredicates (frontierImage t)) g) ↔
       Monotone t := by
   constructor
   · exact fun h ↦ (frontierImage_completion_iff t).mp h.exists
@@ -200,10 +212,10 @@ theorem relImage_subset_iff (R : M → N → Prop) (A : Set M) (D : Set N) :
 
 /-- Every companion, on each closed attribute, is the universal inverse of the relation. -/
 theorem rel_companion_value {R : M → N → Prop} {g} (hg : IsInfomorphism
-    (topologicalClosure M).theta (topologicalClosure N).theta (relImage R) g)
-    (D : (topologicalClosure N).Attrs) : (g D).val.val = relBox R D.val.val := by
+    (topologicalClosure M).theta (topologicalClosure N).theta (onPredicates (relImage R)) g)
+    (D : (topologicalClosure N).Attrs) : (g D).val.val = (· ∈ relBox R (Set.ofPred D.val.val)) := by
   ext x
-  have h := (hg ({x} : Set M) D).trans (relImage_subset_iff R {x} D.val.val)
+  have h := (hg (· ∈ ({x} : Set M)) D).trans (relImage_subset_iff R {x} (Set.ofPred D.val.val))
   constructor
   · intro hx
     exact h.mp (fun _ he ↦ (Set.mem_singleton_iff.mp he).symm ▸ hx) rfl
@@ -228,10 +240,11 @@ private theorem hit_compl (R : M → N → Prop) (D : Set N) :
 
 theorem relImage_completion_iff (R : M → N → Prop) :
     (∃! g, IsInfomorphism (topologicalClosure M).theta (topologicalClosure N).theta
-      (relImage R) g) ↔ LowerSemicontinuousRel R := by
+      (onPredicates (relImage R)) g) ↔ LowerSemicontinuousRel R := by
   constructor
   · rintro ⟨g, hg, -⟩ O hO
-    let D : (topologicalClosure N).Attrs := ⟨⟨Oᶜ, hO.isClosed_compl.closure_eq⟩⟩
+    let D : (topologicalClosure N).Attrs :=
+      ⟨⟨(· ∈ Oᶜ), congrArg Set.Mem hO.isClosed_compl.closure_eq⟩⟩
     have hc := attribute_isClosed (g D)
     rw [rel_companion_value hg D] at hc
     have he := hit_compl R Oᶜ
@@ -239,18 +252,18 @@ theorem relImage_completion_iff (R : M → N → Prop) :
     rw [he]
     exact hc.isOpen_compl
   · intro h
-    have hc (D : (topologicalClosure N).Attrs) : IsClosed (relBox R D.val.val) := by
+    have hc (D : (topologicalClosure N).Attrs) : IsClosed (relBox R (Set.ofPred D.val.val)) := by
       have ho := h _ (attribute_isClosed D).isOpen_compl
-      rw [hit_compl R (D.val.val : Set N)] at ho
+      rw [hit_compl R (Set.ofPred D.val.val)] at ho
       exact isOpen_compl_iff.mp ho
     let g (D : (topologicalClosure N).Attrs) : (topologicalClosure M).Attrs :=
-      ⟨⟨relBox R D.val.val, (hc D).closure_eq⟩⟩
-    exact ⟨g, fun A D ↦ (relImage_subset_iff R A D.val.val).symm,
+      ⟨⟨(· ∈ relBox R (Set.ofPred D.val.val)), congrArg Set.Mem (hc D).closure_eq⟩⟩
+    exact ⟨g, fun A D ↦ (relImage_subset_iff R (Set.ofPred A) (Set.ofPred D.val.val)).symm,
       fun _ hk ↦ funext fun D ↦ Dual.ext (Subtype.ext (rel_companion_value hk D))⟩
 
 theorem relImage_admits_companion_iff (R : M → N → Prop) :
     (∃ g, IsInfomorphism (topologicalClosure M).theta (topologicalClosure N).theta
-      (relImage R) g) ↔ LowerSemicontinuousRel R := by
+      (onPredicates (relImage R)) g) ↔ LowerSemicontinuousRel R := by
   constructor
   · rintro ⟨g, hg⟩
     exact (relImage_completion_iff R).mp

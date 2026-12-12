@@ -754,7 +754,7 @@
         "eq:subcontexts-orthogonal-diagonal"
       ],
       "file": "sections/parts/subcontext-images.tex",
-      "line": 276,
+      "line": 274,
       "statement_sha256": "2f912deae5681b27766998605c5c06118c7377b1d2e0b6c2a1cb2ebf26e764f2",
       "proofs": [
         "322e767c90259e069a530ece8715d8e9eeb05b44e679a2ff8cee1c564a47f3ab"
@@ -773,8 +773,8 @@
       ]
     }
   ],
-  "coverage_manifest_sha256": "2fccb4889c59e5244e22a598f39b42fe5e4272a15c049442659b796c91eb25d0",
-  "formalization_evidence_sha256": "f1fc79b966ee8bb92b25128ab9e72172f6c88e8fc04764dbed15550e6b087a3c",
+  "coverage_manifest_sha256": "b33a34d21a89b523b3334fe367d5e60652df4b94ea127bebf779151c2988d86b",
+  "formalization_evidence_sha256": "b5282fe3767ba5340f5d75fd7b6568662f3fa0a07bbdc47241cb2e28e9c05fb2",
   "manuscript_sources_sha256": {
     "bondcatpownorms.tex": "7a62d620b48bea5685937c3cc81fc8a2c14384cf5500e6705b1d9b26bebdfd34",
     "config/preamble.tex": "9473cbc1cac19209f6eef827dadd8fe5b3d3a1757771a703b7012547a469522d",
@@ -810,9 +810,9 @@
     "sections/subcontexts-and-images.tex": "6ace17beaea2e50d6e421d0313fb4a1e4d0fd9ec84efb7aa890351cbbd31d0a1",
     "sections/parts/subcontext-monics-epics.tex": "eabebd2bfa5ab4c77f3879157198021ac9f3eabbf035b912328d47b43849dd51",
     "sections/parts/subcontext-restrictions.tex": "276aef1efe62a9b8ac542dc7261a2bb9c576c72b3d6846cc3801842e05cf09a4",
-    "sections/parts/subcontext-images.tex": "6705f352ccd69f6f086fe59819e4703ddabcabead47e41d1305844e346f40efa",
-    "sections/discussion.tex": "b729b6964eb6ca06d17b975d8fe1663c5c6be93470111b5dfe98d3efadd1d3f8",
-    "sections/conclusion.tex": "7040f827a944c11c20fa1fa5642498cede094ffef24551aea607abb9a9d58c89",
-    "sections/ai-assistance.tex": "5c9d7c603aa53feacf8ea8e49729a6a6c10a2657ad8acce09fd9412e1e71b898"
+    "sections/parts/subcontext-images.tex": "965640cac352b1d04dc86f46f7881f7f57042409f90d959659d0e7cd4e91ae88",
+    "sections/discussion.tex": "c6119f000e1825f2f7afe5720b226e25d0415f5c900708ec96c80906d4d9a05e",
+    "sections/conclusion.tex": "673c93c8cb06bacfcc1679118ba64e01b46770b4b4bcc0ab7da308adae4b2efa",
+    "sections/ai-assistance.tex": "de376ed2d30935fbd1512aebd540c95d9fae430eb9ba587e062c6e01900d1dc7"
   }
 }

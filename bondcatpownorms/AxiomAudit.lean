@@ -102,6 +102,7 @@ import BondChecksFactorization
 #print axioms BondChecks.PolarityFactors.comparison_equations
 #print axioms BondChecks.PolarityFactors.polarityIso
 #print axioms BondChecks.ImageChecks.Regression.three_image_values
+#print axioms BondChecks.ImageChecks.Regression.three_no_object_bijection
 #print axioms BondChecks.Categorical.ofContext
 #print axioms BondChecks.Categorical.underlyingObject
 #print axioms BondChecks.Categorical.powerObject

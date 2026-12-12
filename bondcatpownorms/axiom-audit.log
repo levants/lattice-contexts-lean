@@ -100,6 +100,7 @@
 'BondChecks.PolarityFactors.comparison_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.PolarityFactors.polarityIso' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.ImageChecks.Regression.three_image_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.ImageChecks.Regression.three_no_object_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.ofContext' depends on axioms: [Classical.choice]
 'BondChecks.Categorical.underlyingObject' depends on axioms: [Classical.choice]
 'BondChecks.Categorical.powerObject' depends on axioms: [propext, Classical.choice, Quot.sound]

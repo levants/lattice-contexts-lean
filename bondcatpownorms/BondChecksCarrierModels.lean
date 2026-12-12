@@ -224,4 +224,18 @@ theorem three_image_values (b : Three) :
       rw [Three.r_F, Three.ctx_G]
       rfl
 
+/-- The comparison in Table 1 cannot come from a bijection on objects.
+Any map from the three-point polarity to the image repeats one of its two values. -/
+theorem three_no_object_bijection : ¬ Nonempty (Three ≃ Image Three.rBond) := by
+  rintro ⟨e⟩
+  have values (a : Three) := (three_image_values (e a).val).mp ⟨e a, rfl⟩
+  have distinct {a b : Three} (hne : a ≠ b) : (e a).val ≠ (e b).val :=
+    fun h ↦ hne (e.injective (Subtype.ext h))
+  have lm := distinct (show Three.lo ≠ Three.mid by decide)
+  have lh := distinct (show Three.lo ≠ Three.hi by decide)
+  have mh := distinct (show Three.mid ≠ Three.hi by decide)
+  rcases values Three.lo with l | l <;>
+    rcases values Three.mid with m | m <;>
+    rcases values Three.hi with h | h <;> simp_all
+
 end BondChecks.ImageChecks.Regression

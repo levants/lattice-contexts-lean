@@ -774,9 +774,10 @@
       ]
     },
     {
-      "topic": "The closed-extent image of the three-element chain bond in Table 1",
+      "topic": "Table 1 and the end of Section 10.3. Object carriers of the polarity and the target image admit no bijection",
       "declarations": [
-        "BondChecks.ImageChecks.Regression.three_image_values"
+        "BondChecks.ImageChecks.Regression.three_image_values",
+        "BondChecks.ImageChecks.Regression.three_no_object_bijection"
       ]
     },
     {

@@ -1,7 +1,7 @@
 # Lattice-Theoretic Bonds: Functional Normalization and Image Factorization
 
 Lean formalization accompanying the paper by Levan Tsinadze.
-Release tag `bondcatpownorms-v1.3` pins Lean 4.35.0, Mathlib v4.35.0
+Release tag `bondcatpownorms-v1.4` pins Lean 4.35.0, Mathlib v4.35.0
 and the dependency revisions in [lake-manifest.json](lake-manifest.json).
 Each paper in the containing repository is an independent Lake project.
 
@@ -46,6 +46,11 @@ different endpoints. The equality of intent closures in (10.1) is
 relations. The four equations in (10.3) are proved together in
 `comparison_equations`. The first two define `polarityIso`, and the
 other two identify it with the unique comparison in `image_comparison`.
+
+For Table 1, `three_image_values` computes the image and
+`three_no_object_bijection` shows that the object carriers cannot
+be in bijection. The category in which the comparison is invertible
+is essential here.
 
 ## Reproducing the verification
 

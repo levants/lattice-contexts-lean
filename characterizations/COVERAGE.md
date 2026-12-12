@@ -1,7 +1,7 @@
 # Manuscript-to-Lean correspondence
 
 This is the manually reviewed correspondence for the current manuscript
-(`characterizations.aux`, numbering checked on 2026-12-07). The formal declarations
+(`characterizations.aux`, numbering checked on 2026-12-12). The formal declarations
 are indexed with file/line references and exact hashes in
 [formalization-checks.json](formalization-checks.json).
 
@@ -28,7 +28,9 @@ in the paper.
 
 | Manuscript material | Formal counterpart | Scope |
 | --- | --- | --- |
-| Galois-ideal definition, (3.3), Galois identities, (3.6) | `Context`, `incidence_iff_le_F`, `incidence_iff_le_G`, `FGF`, `GFG`, `c_closure`, `d_closure`, `close_left`, `close_right` | Derived from arbitrary-join-closed lower fibers, not assumed as extra axioms. |
+| Galois-ideal definition, (3.3), Galois identities, (3.5) | `Context`, `incidence_iff_le_F`, `incidence_iff_le_G`, `FGF`, `GFG`, `c_closure`, `d_closure`, `close_left`, `close_right` | Derived from arbitrary-join-closed lower fibers, not assumed as extra axioms. |
+| Concept order (3.6) | `CharacterizationsChecks.Context.concept_order` | Extent order is reverse intent order. |
+| Definition 3.1, (3.8) | `CharacterizationsChecks.IsInfomorphism` | The backward function reverses direction between the attribute carriers. Neither component is required to be monotone. |
 | Proposition 3.2 | `infomorphism_continuous`, `infomorphism_attribute_continuous` | Both components, no monotonicity assumption. |
 | Proposition 3.3 | `residual_G`, `residual_F` | Both residual identities. |
 | Theorem 3.4 | `CompletionConditions`, `object_completion_iff`, `completion_sufficient` | Exactly the three conditions and the specified canonical companion. |
@@ -47,6 +49,10 @@ in the paper.
 | Corollary 3.17 | `concept_adjoint_properties`, `concept_right_preservesMeets` | Both monotonicity assertions, arbitrary joins and meets. |
 | Proposition 3.18 | `concept_incidence`, `Hom.map` | Closed extents and intents are separate typed carriers. |
 | Example 3.19 | `AdditionIncidences.order_no_companion`, `residual_one`, `zero_face_iff`, `minimum_no_companion`, `companionEquiv`, `companion_count`, `unique_normalized_companion`, `closed_extents`, `induced_extent` | Both incidences on the same finite lattices, exact count of 256, canonical representative, and induced extent action; `maximum_preserves_joins` and `maximum_same_companions` check the comparison with coordinate maximum. |
+| Construction before Example 3.20 | `CharacterizationsChecks.Diamond.source`, `CharacterizationsChecks.Diamond.target`, `CharacterizationsChecks.Diamond.companion_iff_section`, `CharacterizationsChecks.Diamond.identity_joins` | The common object carrier is the order dual of the codomain. For an arbitrary join map, companions of the identity are exactly its sections. The cited characterization of projectivity is background. |
+| Example 3.20 (`characterizations:ex:diamond-companions`) | `CharacterizationsChecks.Diamond.multiple`, `CharacterizationsChecks.Diamond.hull`, `CharacterizationsChecks.Diamond.hull_laws`, `CharacterizationsChecks.Diamond.project`, `CharacterizationsChecks.Diamond.project_joins`, `CharacterizationsChecks.Diamond.inclusion_companion`, `CharacterizationsChecks.Diamond.atom`, `CharacterizationsChecks.Diamond.whole`, `CharacterizationsChecks.Diamond.closed_shape` | The five-element lattice consists of the empty set, singletons and the full set on three points. The projection preserves arbitrary joins into the fixed points. |
+| Example 3.20, fibers and count | `CharacterizationsChecks.Diamond.forced`, `CharacterizationsChecks.Diamond.top_fiber`, `CharacterizationsChecks.Diamond.section_with_top`, `CharacterizationsChecks.Diamond.companionEquiv`, `CharacterizationsChecks.Diamond.companion_count` | Every proper closed set has a unique lift. A bijection with Boolean subsets containing at least two points counts all four companions. |
+| Example 3.20, obstruction | `CharacterizationsChecks.Diamond.pair_join`, `CharacterizationsChecks.Diamond.fixes_atom`, `CharacterizationsChecks.Diamond.no_binary`, `CharacterizationsChecks.Diamond.no_join_companion` | Two pairs force incompatible binary joins. No companion preserves arbitrary joins. |
 | Section 4.1, category construction | `Hom.id`, `Hom.comp`, `id_comp`, `comp_id`, `assoc` | Actual typed morphism laws. The original relation-only smoke tests remain as well. |
 | Section 4.1, identity preservation and composition; Theorem 4.1 | `Hom.map_id`, `Hom.map_comp`, `Context.concept` | The functor laws and Galois-ideal structure on concept contexts. |
 | Example 4.2 | `concept_functor_not_faithful`; `MathlibCategory.conceptFunctor_not_faithful` | The printed witness on the three-element chain is checked by `ThreeChain.incidence`, `closure_table`, and `distinct_arrows_same_closed_action`. The alternative witness also excludes the bundled functor’s `Faithful` instance. |

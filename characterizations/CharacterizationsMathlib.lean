@@ -3,6 +3,7 @@ module
 public import CharacterizationsChecks
 public import CharacterizationsChecks.MathlibAlgebra
 public import CharacterizationsChecks.AdditionIncidences
+public import CharacterizationsChecks.DiamondCount
 public import CharacterizationsChecks.Bispace
 public import CharacterizationsChecks.BitopologyMacNeille
 public import CharacterizationsChecks.CantorTransposition

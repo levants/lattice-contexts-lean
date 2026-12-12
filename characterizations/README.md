@@ -2,7 +2,7 @@
 
 Lean formalization accompanying the paper by Levan Tsinadze. The project uses
 Lean 4.36.0 and Mathlib v4.36.0. The release tag for the paper is
-`characterizations-v1.1`.
+`characterizations-v1.2`.
 
 ## Reading the formalization
 
@@ -14,6 +14,13 @@ the two closure operators. In [Completion.lean](CharacterizationsChecks/Completi
 function and `object_completion_iff` proves the equivalence. The definition
 `companion` constructs the normalized attribute map, and
 `companions_iff_same_normalization` describes all its alternatives.
+
+[Diamond.lean](CharacterizationsChecks/Diamond.lean) identifies companions
+of the identity with sections of a join map. In Example 3.20 the map
+from the powerset of three points onto the five-element diamond has
+sections, but none preserves binary joins.
+[DiamondCount.lean](CharacterizationsChecks/DiamondCount.lean) proves
+that there are exactly four companions.
 
 [COVERAGE.md](COVERAGE.md) maps the manuscript's numbered results and examples
 to their Lean declarations and explains the scope of the formalization.

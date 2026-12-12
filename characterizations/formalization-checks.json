@@ -1,7 +1,7 @@
 {
   "lean_version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
-  "theorem_count": 328,
-  "audited_declaration_count": 507,
+  "theorem_count": 342,
+  "audited_declaration_count": 529,
   "theorems": [
     {
       "name": "CharacterizationsChecks.infomorphism_identity",
@@ -1070,6 +1070,90 @@
       "kind": "theorem",
       "file": "CharacterizationsChecks/DFrameConsistency.lean",
       "line": 84
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.companion_iff_section",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 34
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.identity_joins",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 44
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.hull_laws",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 58
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.project_joins",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 86
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.inclusion_companion",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 91
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.forced",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 107
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.top_fiber",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 115
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.closed_shape",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 128
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.section_with_top",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 142
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.pair_join",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 154
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.fixes_atom",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 163
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.no_binary",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 171
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.no_join_companion",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 182
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.companion_count",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/DiamondCount.lean",
+      "line": 49
     },
     {
       "name": "CharacterizationsChecks.Five.forall_iff",
@@ -3514,6 +3598,138 @@
       "kind": "theorem",
       "file": "CharacterizationsChecks/DFrameConsistency.lean",
       "line": 84
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.source",
+      "kind": "definition",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 25
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.target",
+      "kind": "definition",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 30
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.companion_iff_section",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 34
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.identity_joins",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 44
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.multiple",
+      "kind": "definition",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 52
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.hull",
+      "kind": "definition",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 55
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.hull_laws",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 58
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.project",
+      "kind": "definition",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 83
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.project_joins",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 86
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.inclusion_companion",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 91
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.atom",
+      "kind": "definition",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 96
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.whole",
+      "kind": "definition",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 104
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.forced",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 107
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.top_fiber",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 115
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.closed_shape",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 128
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.section_with_top",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 142
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.pair_join",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 154
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.fixes_atom",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 163
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.no_binary",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 171
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.no_join_companion",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/Diamond.lean",
+      "line": 182
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.companionEquiv",
+      "kind": "definition",
+      "file": "CharacterizationsChecks/DiamondCount.lean",
+      "line": 22
+    },
+    {
+      "name": "CharacterizationsChecks.Diamond.companion_count",
+      "kind": "theorem",
+      "file": "CharacterizationsChecks/DiamondCount.lean",
+      "line": 49
     },
     {
       "name": "CharacterizationsChecks.Five.le",
@@ -6037,6 +6253,94 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "CharacterizationsChecks.Diamond.source": [
+      "Classical.choice"
+    ],
+    "CharacterizationsChecks.Diamond.target": [
+      "Classical.choice"
+    ],
+    "CharacterizationsChecks.Diamond.companion_iff_section": [
+      "Classical.choice"
+    ],
+    "CharacterizationsChecks.Diamond.identity_joins": [
+      "Classical.choice"
+    ],
+    "CharacterizationsChecks.Diamond.multiple": [],
+    "CharacterizationsChecks.Diamond.hull": [],
+    "CharacterizationsChecks.Diamond.hull_laws": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CharacterizationsChecks.Diamond.project": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CharacterizationsChecks.Diamond.project_joins": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CharacterizationsChecks.Diamond.inclusion_companion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CharacterizationsChecks.Diamond.atom": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CharacterizationsChecks.Diamond.whole": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CharacterizationsChecks.Diamond.forced": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CharacterizationsChecks.Diamond.top_fiber": [
+      "propext",
+      "Quot.sound"
+    ],
+    "CharacterizationsChecks.Diamond.closed_shape": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CharacterizationsChecks.Diamond.section_with_top": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CharacterizationsChecks.Diamond.pair_join": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CharacterizationsChecks.Diamond.fixes_atom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CharacterizationsChecks.Diamond.no_binary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CharacterizationsChecks.Diamond.no_join_companion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CharacterizationsChecks.Diamond.companionEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CharacterizationsChecks.Diamond.companion_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "CharacterizationsChecks.Five.le": [
       "propext"
     ],
@@ -7101,7 +7405,7 @@
   "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
   "sources_sha256": {
     "CharacterizationsChecks.lean": "b30470aa7266421b62a500acf6220219a74dca347c9b87af64caa7559fde2976",
-    "CharacterizationsMathlib.lean": "b08bd1eaeff5dae2d469b2d1950bd0da24bbf6a99968d6802c5705afb74094b2",
+    "CharacterizationsMathlib.lean": "bcce71e5ad0f925f9516f14d95903e36c616d593bff3b7a0d1c46c440860dd80",
     "CharacterizationsChecks/AdditionIncidences.lean": "b4f249b9dbb70c06f4491a92a378bc61dd64da116ea3308e97cbe706727d1620",
     "CharacterizationsChecks/Biframe.lean": "f8101085731d54eb910c4f2027dfdd35a89dd821fb4b29a392e16bafbb63213f",
     "CharacterizationsChecks/Bispace.lean": "c6149ec6aba2f806a421421e36a067c4d16dd80af0e5b3440eae1aa6e158aba9",
@@ -7119,6 +7423,8 @@
     "CharacterizationsChecks/Concepts.lean": "6a5028bf85b5abef37546611c312c0e1d6e655523c084dda7f397ae4d05d199b",
     "CharacterizationsChecks/Context.lean": "47d9d0ada9a68d6e1951e314b61c8339d350d401d2341d3cfe636c1934684e58",
     "CharacterizationsChecks/DFrameConsistency.lean": "45540c6388f313527f8a22d152b5af09b542cf32d6ff485a1d318e356b9333d4",
+    "CharacterizationsChecks/Diamond.lean": "88ea5499dddb84a3aef94e08bccc2205d24f02575dea00f67a2e50d065b9ece6",
+    "CharacterizationsChecks/DiamondCount.lean": "ff5012306fd1df5bd646edbb4c4b634dee486d5649b898e356ddbdd2bea6fc9d",
     "CharacterizationsChecks/Examples.lean": "7f9f4e3da2a073c7ede25d5607fdada0e5289009544818fbf1757870a7e02e65",
     "CharacterizationsChecks/FiniteCompletion.lean": "df66de88e7e1d8ecb034e736b7542f55dfc9924b1f6417fa471e364e94db699f",
     "CharacterizationsChecks/Independence.lean": "6d1c057417d5a51097b6ad299ad0e16de847729c617988ef007ade56cad3314d",
@@ -7134,7 +7440,7 @@
     "CharacterizationsChecks/SupLatticeComparison.lean": "18f0b2bb7575ae0be3964aface86f66f53a6fef3159e58a5e78faaf1c3d85d1d",
     "CharacterizationsChecks/ThreeChain.lean": "11544a7754e1e4aba29b1a157808feb1a51997d56e914bb228a4b846011b1c85",
     "CharacterizationsChecks/UnderlyingExtents.lean": "49ba98b55edafa3fcde7b7bbb0b945c43bfd7f4786f5166edf6bd10bee320201",
-    "AxiomAudit.lean": "4bfaa7cee6f9f8c4a5ef8473ca5bd24a7e64bf4273b0db9e890437b643c9ca01",
+    "AxiomAudit.lean": "5a7dc1c03a309c0ac17ae0d8e4e80316bafe18f209b72d3072fa4ed76dc9759c",
     "lakefile.toml": "d90e9e8a441b52458372d1454cfcfa6f1276894f73e0e966109ac19fc6f9ec76",
     "lake-manifest.json": "b14d6260e24625fd81991961bfc2f846ac8aba640de6bb6f1004443182c07d6f",
     "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"

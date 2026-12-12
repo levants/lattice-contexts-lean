@@ -96,6 +96,11 @@ import BondChecksFactorization
 #print axioms BondChecks.PolarityFactors.second
 #print axioms BondChecks.PolarityFactors.through_polarity
 #print axioms BondChecks.PolarityFactors.image_comparison
+#print axioms BondChecks.PolarityFactors.toPolarity
+#print axioms BondChecks.PolarityFactors.toImage
+#print axioms BondChecks.PolarityFactors.left_unit_incidence
+#print axioms BondChecks.PolarityFactors.comparison_equations
+#print axioms BondChecks.PolarityFactors.polarityIso
 #print axioms BondChecks.ImageChecks.Regression.three_image_values
 #print axioms BondChecks.Categorical.ofContext
 #print axioms BondChecks.Categorical.underlyingObject

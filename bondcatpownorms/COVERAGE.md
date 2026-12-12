@@ -70,6 +70,13 @@ Its `diagonal_unique` states existence and uniqueness for every epic/monic
 square. The Mathlib weak factorization system instance packages existence;
 the separate uniqueness theorem supplies orthogonality.
 
+In the paragraph after Theorem 10.13, the two middle contexts share the
+attribute carrier. In [BondChecksCarrierModels.lean](BondChecksCarrierModels.lean)
+the definitions `toPolarity` and `toImage` specify the relations in (10.2).
+The four equalities in `comparison_equations` are equalities of typed bonds.
+In particular, they do not require a bijection of the two object carriers.
+See the supplementary claims in [RESULTS.md](RESULTS.md) for the links.
+
 ## Reading the evidence
 
 The source scan and kernel replay apply to the formal declarations under

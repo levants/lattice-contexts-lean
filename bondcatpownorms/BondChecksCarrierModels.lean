@@ -161,6 +161,46 @@ theorem image_comparison (R : Bond I J) :
   · exact (monic_iff_source_closure _).mpr (fun _ ↦ rfl)
   · exact through_polarity R
 
+/-- The restricted target incidence is also a bond to the polarity of R.
+The two middle contexts have the same closure on their common attribute lattice. -/
+noncomputable def toPolarity (R : Bond I J) : Bond (imageContext R) R.rel where
+  rel := imageContext R
+  row_closed b := (factor_target_closure R _).trans ((imageContext R).FGF b)
+  col_closed := (imageContext R).GFG
+
+/-- In the reverse direction the original relation starts at its own polarity. -/
+noncomputable def toImage (R : Bond I J) : Bond R.rel (imageContext R) :=
+  ⟨R.rel, (factor R).row_closed, R.rel.GFG⟩
+
+/-- The left unit law on incidences, for use when the endpoints of a bond change. -/
+theorem left_unit_incidence (P : Bond I J) (a : X) (t : V) :
+    J.incidence (J.G (P.rel.F a)) t ↔ P.rel.incidence a t :=
+  (Bond.comp_incidence (Bond.id J) P a t).symm.trans (by rw [Bond.id_comp])
+
+/-- Both inverse equations and both triangles in the comparison after Theorem 10.13. -/
+theorem comparison_equations (R : Bond I J) :
+    Bond.comp (toImage R) (toPolarity R) = Bond.id (imageContext R) ∧
+    Bond.comp (toPolarity R) (toImage R) = Bond.id R.rel ∧
+    Bond.comp (toPolarity R) (factor R) = first R ∧
+    Bond.comp (second R) (toPolarity R) = inclusion R := by
+  -- In each composite the second leg has the incidence of the middle context.
+  refine ⟨?_, ?_, ?_, ?_⟩
+  all_goals
+    apply Bond.ext
+    intro a t
+    rw [Bond.comp_incidence]
+  · exact left_unit_incidence (toPolarity R) a t
+  · exact left_unit_incidence (toImage R) a t
+  · exact left_unit_incidence (factor R) a t
+  · exact left_unit_incidence (toPolarity R) a t
+
+/-- The explicit isomorphism characterized by the two triangles in `image_comparison`. -/
+noncomputable def polarityIso (R : Bond I J) : ofContext (imageContext R) ≅ ofContext R.rel where
+  hom := toPolarity R
+  inv := toImage R
+  hom_inv_id := (comparison_equations R).1
+  inv_hom_id := (comparison_equations R).2.1
+
 end BondChecks.PolarityFactors
 
 namespace BondChecks.ImageChecks.Regression

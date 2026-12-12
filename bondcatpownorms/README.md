@@ -1,7 +1,7 @@
-# Lattice-Theoretic Bonds: Composition, Equivalences, and Functional Normalization
+# Lattice-Theoretic Bonds: Functional Normalization and Image Factorization
 
 Lean formalization accompanying the paper by Levan Tsinadze.
-Release tag `bondcatpownorms-v1.2` pins Lean 4.35.0, Mathlib v4.35.0
+Release tag `bondcatpownorms-v1.3` pins Lean 4.35.0, Mathlib v4.35.0
 and the dependency revisions in [lake-manifest.json](lake-manifest.json).
 Each paper in the containing repository is an independent Lake project.
 
@@ -34,6 +34,18 @@ explains carriers, universes, examples and the scope of the audit.
 | [BondChecksFactorization.lean](BondChecksFactorization.lean) | Strong bond uniqueness, restriction criterion, unique diagonals, Mathlib factorization and lifting classes |
 | [BondChecksCarrierModels.lean](BondChecksCarrierModels.lean) | Recognition of direct images, comparison with the polarity factorization, and the three-point image |
 | [CharacterizationsChecks/](CharacterizationsChecks/) | Six copied and rebuilt companion foundation modules |
+
+## Comparing the middle contexts
+
+The paragraph following Theorem 10.13 uses the two bonds in (10.2).
+In `BondChecks.PolarityFactors`, `toPolarity` uses the restricted
+target incidence and `toImage` uses the original relation. They have
+different endpoints. The equality of intent closures in (10.1) is
+`BondChecks.ImageChecks.factor_target_closure`. The lemma
+`left_unit_incidence` applies the left identity law to the underlying
+relations. The four equations in (10.3) are proved together in
+`comparison_equations`. The first two define `polarityIso`, and the
+other two identify it with the unique comparison in `image_comparison`.
 
 ## Reproducing the verification
 

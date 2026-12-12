@@ -678,7 +678,7 @@
       ]
     },
     {
-      "topic": "Deferred subcontext lattice foundations and a strict empty-join regression",
+      "topic": "Subcontext lattice foundations and a strict empty-join regression",
       "declarations": [
         "BondChecks.Subcontexts.FixedSublattice.lattice",
         "BondChecks.Subcontexts.FixedSublattice.sup_val",
@@ -751,29 +751,36 @@
       "topic": "Composition equivalences in equation categories:eq:equiv-notions-composition"
     },
     {
-      "topic": "Recognition of a specified functional pair as a direct-image lift.",
+      "topic": "Recognition of a specified functional pair as a direct-image lift",
       "declarations": [
         "BondChecks.DirectImages.pointGenerated_iff",
         "BondChecks.DirectImages.lift_iff"
       ]
     },
     {
-      "topic": "Comparison of the target-image context with the polarity of the bond, including both triangles.",
+      "label": "eq:subcontexts-polarity-comparison",
+      "topic": "Section 10.3, equations (10.2) and (10.3) after Theorem 10.13. The two incidence bonds are inverses and commute with both factors",
       "declarations": [
         "BondChecks.PolarityFactors.first",
         "BondChecks.PolarityFactors.second",
         "BondChecks.PolarityFactors.through_polarity",
-        "BondChecks.PolarityFactors.image_comparison"
+        "BondChecks.PolarityFactors.image_comparison",
+        "BondChecks.ImageChecks.factor_target_closure",
+        "BondChecks.PolarityFactors.toPolarity",
+        "BondChecks.PolarityFactors.toImage",
+        "BondChecks.PolarityFactors.left_unit_incidence",
+        "BondChecks.PolarityFactors.comparison_equations",
+        "BondChecks.PolarityFactors.polarityIso"
       ]
     },
     {
-      "topic": "The closed-extent image of the three-element chain bond in Table 1.",
+      "topic": "The closed-extent image of the three-element chain bond in Table 1",
       "declarations": [
         "BondChecks.ImageChecks.Regression.three_image_values"
       ]
     },
     {
-      "topic": "The closed relational components in Section 11.1 are the principal ideals of the two representative values.",
+      "topic": "The closed relational components in Section 11.1 are the principal ideals of the two representative values",
       "declarations": [
         "BondChecks.Bond.closed_object_fiber",
         "BondChecks.Bond.closed_attribute_fiber"

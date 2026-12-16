@@ -1,11 +1,11 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.37.0",
-  "active_manuscript_statements": 48,
+  "active_manuscript_statements": 49,
   "coverage_status_counts": {
-    "checked": 48
+    "checked": 49
   },
-  "new_named_declarations_audited": 348,
-  "total_declarations_audited": 353,
+  "new_named_declarations_audited": 384,
+  "total_declarations_audited": 389,
   "dependency_lock_sha256": "b8aa52583f447392d605cff54442df84411612db0b99e121956ff543215ab67f",
   "axioms": [
     "Classical.choice",
@@ -37,7 +37,9 @@
     "LimitsChecks/RowSeparation.lean": "97b051950c4a7bb5a653f125272730f3070d1934cbf0e77f253738d1f615625c",
     "LimitsChecks/SupCorrespondence.lean": "de66695530de7b60f398e54d6070b4a234031b25c726876e29285cb04479266e",
     "LimitsChecks/UnrestrictedEqualizers.lean": "fd4d7c2d8343eaaa2da50a705483c3c18c0b787dc3b95311d9e7a1e5f0ab1aeb",
-    "LimitsChecks/WideEqualizers.lean": "78cabc56adb60ecfbfdfe39b73e5b8417da1cc734060b1b0772e79d223da3460",
+    "LimitsChecks/WideEqualizers.lean": "1440a1a9e8ff6dff80816a73b1e371379ce16759e4501e4205e46e762dd8bd0a",
+    "LimitsChecks/WidePreservation.lean": "72d061b491c99d90c955a8aafdbb140935b56326f1ea913f5cb9c38844697243",
+    "LimitsChecks/WideProducts.lean": "b55dcb70f7fd958dd79131002b540f3cca2febfb23ef1f9307809d3eea6a3d65",
     "BondChecksCategory.lean": "6b41ce0f0b4b3f3501d65b4ee433bf1a28a1881e217aa887c7f629ad8295bf4d",
     "BondChecksRevision.lean": "318785946def62ed65f5f822c83a2adb1233b99a509694efaf5562bad713b810",
     "BondChecksComplete.lean": "8d3c2c9d9495b6c6a2a79b8fd0f43be817744bb036293bf384b5499c3e52e00a",
@@ -51,7 +53,7 @@
     "CharacterizationsChecks/Order.lean": "b0430f90570fd7c8c26b2e19d7813231b3234d1a909303a44d5a4f103376aea3",
     "CharacterizationsChecks/Quotient.lean": "c88fd2422fb0ae7b9ac06c43b3b6583a392376abe4374024e9e5c89fc62d5857",
     "CharacterizationsChecks/Concepts.lean": "6a5028bf85b5abef37546611c312c0e1d6e655523c084dda7f397ae4d05d199b",
-    "LimitsChecks.lean": "695a6c6f5c653a3e78edd98bcc861de0ba39ec1265331920ccfe9f83560c68b3"
+    "LimitsChecks.lean": "15b88dc8afa2831dc59f7c33cb55a3bf4e2a159f8380ede6a8ffe2e34126face"
   },
   "errors": [
 

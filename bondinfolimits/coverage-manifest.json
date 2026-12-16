@@ -204,9 +204,11 @@
     "status": "checked",
     "declarations": [
       "LimitsChecks.functional_product",
-      "LimitsChecks.functional_projection_joins"
+      "LimitsChecks.functional_projection_joins",
+      "LimitsChecks.Boundary.ProductIn",
+      "LimitsChecks.Boundary.attrProduct"
     ],
-    "note": "Both mediator components, projections, factorization, and uniqueness."
+    "note": "The same coordinate fan for attribute joins alone and for both components. Uniqueness only uses the attribute condition."
   },
   {
     "label": "coprods:lem:info-coprojection",
@@ -220,9 +222,12 @@
     "label": "coprods:thm:info-coproduct",
     "status": "checked",
     "declarations": [
-      "LimitsChecks.functional_coproduct"
+      "LimitsChecks.functional_coproduct",
+      "LimitsChecks.Boundary.CoproductIn",
+      "LimitsChecks.Boundary.dualProduct",
+      "LimitsChecks.Boundary.objCoproduct"
     ],
-    "note": "Both mediator components, factorization, and uniqueness."
+    "note": "Transposing the one-sided fan gives a coproduct for object joins alone. The two-sided mediator is also checked directly."
   },
   {
     "label": "cor:functional-zero",
@@ -258,7 +263,11 @@
       "LimitsChecks.attributeAdj",
       "LimitsChecks.attributeFactor_comp",
       "LimitsChecks.Categorical.joinEqualizerFork",
-      "LimitsChecks.Categorical.joinEqualizerIsLimit"
+      "LimitsChecks.Categorical.joinEqualizerIsLimit",
+      "LimitsChecks.attributeFactor_joins",
+      "LimitsChecks.attributeFactor_unique",
+      "LimitsChecks.residualFactor_mem",
+      "LimitsChecks.attributeEqualizes"
     ],
     "note": "The inclusion and attribute quotient form a limiting fork in the join-preserving category."
   },
@@ -382,9 +391,18 @@
       "LimitsChecks.Boundary.allObj",
       "LimitsChecks.Boundary.freeRange",
       "LimitsChecks.Boundary.freeTest",
-      "LimitsChecks.Boundary.greatest"
+      "LimitsChecks.Boundary.greatest",
+      "LimitsChecks.Boundary.point",
+      "LimitsChecks.Boundary.pointTest",
+      "LimitsChecks.Boundary.ontoFree",
+      "LimitsChecks.Boundary.joinsOfTests",
+      "LimitsChecks.Boundary.Powers",
+      "LimitsChecks.Boundary.coproductTest",
+      "LimitsChecks.Boundary.bottomTest",
+      "LimitsChecks.Boundary.greatestCoproduct",
+      "LimitsChecks.Boundary.objCoproduct"
     ],
-    "note": "Internal equalizers force object joins in every intermediate class. Singletons and the empty union are tested."
+    "note": "Internal equalizers or copowers of the canonical chain including the empty one force all object joins. Both constructions exist on the object side."
   },
   {
     "label": "cor:greatest-coequalizer-subcategory",
@@ -394,9 +412,37 @@
       "LimitsChecks.Boundary.AllCoeq",
       "LimitsChecks.Boundary.dualEq",
       "LimitsChecks.Boundary.greatestDual",
-      "LimitsChecks.Boundary.rigidity"
+      "LimitsChecks.Boundary.rigidity",
+      "LimitsChecks.Boundary.dualProduct",
+      "LimitsChecks.Boundary.attrProduct",
+      "LimitsChecks.Boundary.greatestProduct",
+      "LimitsChecks.Boundary.Wide",
+      "LimitsChecks.Boundary.wideCategory",
+      "LimitsChecks.Boundary.wideProducts",
+      "LimitsChecks.Boundary.wideCoproducts",
+      "LimitsChecks.Boundary.wideEqualizers",
+      "LimitsChecks.Boundary.wideCoequalizers",
+      "LimitsChecks.Boundary.completeRigidity",
+      "LimitsChecks.Boundary.cocompleteRigidity",
+      "LimitsChecks.Boundary.ofComplete",
+      "LimitsChecks.Boundary.ofCocomplete",
+      "LimitsChecks.Categorical.joinComplete",
+      "LimitsChecks.Categorical.joinCocomplete"
     ],
-    "note": "Transposition transports the internal universal property, giving both the dual greatest class and rigidity."
+    "note": "Transpose gives the product and coequalizer bounds. Mathlib completeness or cocompleteness separately forces the two-sided arrow class. The base has both instances."
+  },
+  {
+    "label": "prop:one-sided-obstructions",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.Boundary.total",
+      "LimitsChecks.Boundary.alter",
+      "LimitsChecks.Boundary.proper",
+      "LimitsChecks.Boundary.noInitial",
+      "LimitsChecks.Boundary.noBinary",
+      "LimitsChecks.Boundary.noPowers"
+    ],
+    "note": "Total two-chain target and the lifted Boolean square. No initial object or binary copower on the attribute side. No terminal object or dual binary power on the object side."
   },
   {
     "label": "thm:equalizers-at-target",
@@ -447,9 +493,16 @@
       "LimitsChecks.product_induced",
       "LimitsChecks.projection_induced",
       "LimitsChecks.coproduct_induced",
-      "LimitsChecks.coprojection_induced"
+      "LimitsChecks.coprojection_induced",
+      "LimitsChecks.Boundary.inducedOn",
+      "LimitsChecks.Boundary.attrFan",
+      "LimitsChecks.Boundary.attrFanLimit",
+      "LimitsChecks.Boundary.objCofan",
+      "LimitsChecks.Boundary.objCofanColimit",
+      "LimitsChecks.Boundary.preserveAttr",
+      "LimitsChecks.Boundary.preserveObj"
     ],
-    "note": "The functor preserves every small product and coproduct, including their coordinate legs and mediators."
+    "note": "PreservesLimit for attribute joins and PreservesColimit for object joins for each discrete family, including the empty one. Both hold for two-sided arrows."
   },
   {
     "label": "ex:induced-bonds-fail-to-preserve-equalizers",

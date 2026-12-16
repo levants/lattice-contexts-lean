@@ -39,6 +39,7 @@
   "lem:free-context-family",
   "thm:greatest-equalizer-subcategory",
   "cor:greatest-coequalizer-subcategory",
+  "prop:one-sided-obstructions",
   "thm:equalizers-at-target",
   "cor:separated-equalizers",
   "infoquotents:prop:quotient-products",

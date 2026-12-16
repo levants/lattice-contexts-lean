@@ -88,22 +88,15 @@ theorem freeRange {T : Type u} (m : K ⟶ free T) (S : (T → Prop) → Prop)
     obtain ⟨a, rfl⟩ := hs x hx
     exact ⟨a, hx, rfl⟩
 
-/-- Agreement on the atoms forces agreement everywhere for an internal equalizer. -/
-theorem freeTest {D : ClassOf.{u}} (d : Intermediate D) (all : AllEq D)
-    {T : Type u} (f h : free T ⟶ L) (df : D f) (dh : D h)
+/-- The comparison arrow at a singleton. -/
+def point {T : Type u} (i : T) : free PUnit.{u+1} ⟶ free T :=
+  extend (K := free T) (fun _ j ↦ j = i)
+
+/-- The two values of the comparison arrow test bottom and the given singleton. -/
+theorem pointTest {T : Type u} (f h : free T ⟶ L)
     (attr : f.attr = h.attr) (atoms : ∀ i : T, f.obj (fun j ↦ j = i) = h.obj (fun j ↦ j = i))
-    (B : T → Prop) : f.obj B = h.obj B := by
-  obtain ⟨E, m, _, eq, lifts⟩ := all f h df dh
-  have agree (x) (hx : x ∈ Set.range m.obj) : f.obj x = h.obj x := by
-    obtain ⟨z, rfl⟩ := hx
-    exact congrArg (fun k : E ⟶ L ↦ k.obj z) eq
-  have bot : f.obj (fun _ ↦ False) = h.obj (fun _ ↦ False) := by
-    have hb := freeRange m (fun _ ↦ False) (fun _ e ↦ e.elim)
-    have e : Sup (fun _ : T → Prop ↦ False) = (fun _ ↦ False) :=
-      funext fun i ↦ propext ((sup_predicate _ i).trans
-        ⟨fun ⟨_, hf, _⟩ ↦ hf, False.elim⟩)
-    exact agree _ (e ▸ hb)
-  have hit (i : T) : (fun j ↦ j = i) ∈ Set.range m.obj := by
+    (bot : f.obj (fun _ ↦ False) = h.obj (fun _ ↦ False)) (i : T) :
+    point i ≫ f = point i ≫ h := by
     let a : PUnit.{u+1} → (free T).original.objects := fun _ j ↦ j = i
     let k := extend (K := free T) a
     have he : k ≫ f = k ≫ h := by
@@ -128,10 +121,12 @@ theorem freeTest {D : ClassOf.{u}} (d : Intermediate D) (all : AllEq D)
           rw [empty]
           exact bot
       · exact congrArg (fun r ↦ k.attr ∘ r) attr
-    obtain ⟨n, hn, _⟩ := lifts k (d.base _ (baseExtend (K := free T) a)) he
-    let z : PUnit.{u+1} → Prop := fun j ↦ j = PUnit.unit
-    exact ⟨n.obj z, (congrArg (fun l : free PUnit.{u+1} ⟶ free T ↦ l.obj z) hn.2).trans
-      (extendOne (K := free T) a PUnit.unit)⟩
+    exact he
+
+/-- An arrow into a power set hitting the singletons hits every subset. -/
+theorem ontoFree {T : Type u} (m : K ⟶ free T)
+    (hit : ∀ i : T, (fun j ↦ j = i) ∈ Set.range m.obj) (B : T → Prop) :
+    B ∈ Set.range m.obj := by
   let S := fun x : T → Prop ↦ ∃ i, B i ∧ (fun j ↦ j = i) = x
   have union : Sup S = B := by
     funext j
@@ -141,10 +136,38 @@ theorem freeTest {D : ClassOf.{u}} (d : Intermediate D) (all : AllEq D)
     · rintro ⟨_, ⟨i, hi, rfl⟩, rfl⟩
       exact hi
     · exact fun hj ↦ ⟨_, ⟨j, hj, rfl⟩, rfl⟩
-  exact agree B (union ▸ freeRange m S (fun _ ⟨i, _, e⟩ ↦ e ▸ hit i))
+  exact union ▸ freeRange m S (fun _ ⟨i, _, e⟩ ↦ e ▸ hit i)
 
-/-- Greatest, relative to the two-sided base. Test the whole object type at any subset. -/
-theorem greatest {D : ClassOf.{u}} (d : Intermediate D) (all : AllEq D)
+/-- Agreement on the atoms forces agreement everywhere for an internal equalizer. -/
+theorem freeTest {D : ClassOf.{u}} (d : Intermediate D) (all : AllEq D)
+    {T : Type u} (f h : free T ⟶ L) (df : D f) (dh : D h)
+    (attr : f.attr = h.attr) (atoms : ∀ i : T, f.obj (fun j ↦ j = i) = h.obj (fun j ↦ j = i))
+    (B : T → Prop) : f.obj B = h.obj B := by
+  obtain ⟨E, m, _, eq, lifts⟩ := all f h df dh
+  have agree (x) (hx : x ∈ Set.range m.obj) : f.obj x = h.obj x := by
+    obtain ⟨z, rfl⟩ := hx
+    exact congrArg (fun k : E ⟶ L ↦ k.obj z) eq
+  have bot : f.obj (fun _ ↦ False) = h.obj (fun _ ↦ False) := by
+    have hb := freeRange m (fun _ ↦ False) (fun _ e ↦ e.elim)
+    have e : Sup (fun _ : T → Prop ↦ False) = (fun _ ↦ False) :=
+      funext fun i ↦ propext ((sup_predicate _ i).trans
+        ⟨fun ⟨_, hf, _⟩ ↦ hf, False.elim⟩)
+    exact agree _ (e ▸ hb)
+  apply agree B
+  apply ontoFree m
+  intro i
+  let a : PUnit.{u+1} → (free T).original.objects := fun _ j ↦ j = i
+  obtain ⟨n, hn, _⟩ := lifts (point i) (d.base _ (baseExtend (K := free T) a))
+    (pointTest f h attr atoms bot i)
+  let z : PUnit.{u+1} → Prop := fun j ↦ j = PUnit.unit
+  exact ⟨n.obj z, (congrArg (fun l : free PUnit.{u+1} ⟶ free T ↦ l.obj z) hn.2).trans
+    (extendOne (K := free T) a PUnit.unit)⟩
+
+/-- The common test for coproducts and equalizers. -/
+theorem joinsOfTests {D : ClassOf.{u}} (d : Intermediate D)
+    (test : ∀ {Y : FunctionalContext.{u}} {T : Type u} (a b : free T ⟶ Y), D a → D b →
+      a.attr = b.attr → (∀ i : T, a.obj (fun j ↦ j = i) = b.obj (fun j ↦ j = i)) →
+      ∀ B, a.obj B = b.obj B)
     (f : K ⟶ L) (df : D f) : PreservesJoins f.obj := by
   let a := extend (K := K) (id : K.original.objects → K.original.objects)
   let b := extend (K := L) f.obj
@@ -154,9 +177,14 @@ theorem greatest {D : ClassOf.{u}} (d : Intermediate D) (all : AllEq D)
   have atom (i) : (a ≫ f).obj (fun j ↦ j = i) = b.obj (fun j ↦ j = i) :=
     (congrArg f.obj (extendOne (K := K) id i)).trans (extendOne (K := L) f.obj i).symm
   intro S
-  have eq := freeTest d all (a ≫ f) b (d.comp a f (d.base _ (baseExtend (K := K) id)) df)
+  have eq := test (a ≫ f) b (d.comp a f (d.base _ (baseExtend (K := K) id)) df)
     (d.base b (baseExtend (K := L) f.obj)) attr atom S
   exact (congrArg f.obj (Revision.preservesJoins_id S)).trans eq
+
+/-- Greatest, relative to the two-sided base. Test the whole object type at any subset. -/
+theorem greatest {D : ClassOf.{u}} (d : Intermediate D) (all : AllEq D)
+    (f : K ⟶ L) (df : D f) : PreservesJoins f.obj := by
+  exact joinsOfTests d (freeTest d all) f df
 
 /-- Transport an arrow class along the involutive transpose. -/
 def opposite (D : ClassOf.{u}) : ClassOf.{u} :=

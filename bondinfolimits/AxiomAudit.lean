@@ -46,8 +46,13 @@ import LimitsChecks
 #check LimitsChecks.combinedInfo
 #check LimitsChecks.functional_product
 #check LimitsChecks.functional_projection_joins
+#check LimitsChecks.Boundary.ProductIn
+#check LimitsChecks.Boundary.attrProduct
 #check LimitsChecks.functional_coprojection_joins
 #check LimitsChecks.functional_coproduct
+#check LimitsChecks.Boundary.CoproductIn
+#check LimitsChecks.Boundary.dualProduct
+#check LimitsChecks.Boundary.objCoproduct
 #check LimitsChecks.Categorical.joinProducts
 #check LimitsChecks.Categorical.joinCoproducts
 #check LimitsChecks.Categorical.zeroObject_isZero
@@ -58,6 +63,10 @@ import LimitsChecks
 #check LimitsChecks.attributeFactor_comp
 #check LimitsChecks.Categorical.joinEqualizerFork
 #check LimitsChecks.Categorical.joinEqualizerIsLimit
+#check LimitsChecks.attributeFactor_joins
+#check LimitsChecks.attributeFactor_unique
+#check LimitsChecks.residualFactor_mem
+#check LimitsChecks.attributeEqualizes
 #check LimitsChecks.Categorical.joinComplete
 #check LimitsChecks.Categorical.joinSelfDuality
 #check LimitsChecks.Categorical.joinCoequalizerCofork
@@ -109,15 +118,38 @@ import LimitsChecks
 #check LimitsChecks.Boundary.freeRange
 #check LimitsChecks.Boundary.freeTest
 #check LimitsChecks.Boundary.greatest
+#check LimitsChecks.Boundary.point
+#check LimitsChecks.Boundary.pointTest
+#check LimitsChecks.Boundary.ontoFree
+#check LimitsChecks.Boundary.joinsOfTests
+#check LimitsChecks.Boundary.Powers
+#check LimitsChecks.Boundary.coproductTest
+#check LimitsChecks.Boundary.bottomTest
+#check LimitsChecks.Boundary.greatestCoproduct
 #check LimitsChecks.Boundary.dualBase
 #check LimitsChecks.Boundary.AllCoeq
 #check LimitsChecks.Boundary.dualEq
 #check LimitsChecks.Boundary.greatestDual
 #check LimitsChecks.Boundary.rigidity
-#check LimitsChecks.Boundary.sameRow
-#check LimitsChecks.Boundary.forced
+#check LimitsChecks.Boundary.greatestProduct
+#check LimitsChecks.Boundary.Wide
+#check LimitsChecks.Boundary.wideCategory
+#check LimitsChecks.Boundary.wideProducts
+#check LimitsChecks.Boundary.wideCoproducts
+#check LimitsChecks.Boundary.wideEqualizers
+#check LimitsChecks.Boundary.wideCoequalizers
+#check LimitsChecks.Boundary.completeRigidity
+#check LimitsChecks.Boundary.cocompleteRigidity
+#check LimitsChecks.Boundary.ofComplete
+#check LimitsChecks.Boundary.ofCocomplete
+#check LimitsChecks.Boundary.total
 #check LimitsChecks.Boundary.alter
 #check LimitsChecks.Boundary.proper
+#check LimitsChecks.Boundary.noInitial
+#check LimitsChecks.Boundary.noBinary
+#check LimitsChecks.Boundary.noPowers
+#check LimitsChecks.Boundary.sameRow
+#check LimitsChecks.Boundary.forced
 #check LimitsChecks.Boundary.obstruction
 #check LimitsChecks.Boundary.existsIff
 #check LimitsChecks.Boundary.joinsIff
@@ -131,6 +163,13 @@ import LimitsChecks
 #check LimitsChecks.product_induced
 #check LimitsChecks.coproduct_induced
 #check LimitsChecks.coprojection_induced
+#check LimitsChecks.Boundary.inducedOn
+#check LimitsChecks.Boundary.attrFan
+#check LimitsChecks.Boundary.attrFanLimit
+#check LimitsChecks.Boundary.objCofan
+#check LimitsChecks.Boundary.objCofanColimit
+#check LimitsChecks.Boundary.preserveAttr
+#check LimitsChecks.Boundary.preserveObj
 #check LimitsChecks.EqualizerChain.induced_equal
 #check LimitsChecks.EqualizerChain.equalizing_iff
 #check LimitsChecks.Categorical.inducedBond_notPreservesChainEqualizer
@@ -486,7 +525,11 @@ import LimitsChecks
 #print axioms LimitsChecks.Boundary.baseExtend
 #print axioms LimitsChecks.Boundary.extendEmpty
 #print axioms LimitsChecks.Boundary.freeRange
+#print axioms LimitsChecks.Boundary.point
+#print axioms LimitsChecks.Boundary.pointTest
+#print axioms LimitsChecks.Boundary.ontoFree
 #print axioms LimitsChecks.Boundary.freeTest
+#print axioms LimitsChecks.Boundary.joinsOfTests
 #print axioms LimitsChecks.Boundary.greatest
 #print axioms LimitsChecks.Boundary.opposite
 #print axioms LimitsChecks.Boundary.dualBase
@@ -496,6 +539,38 @@ import LimitsChecks
 #print axioms LimitsChecks.Boundary.rigidity
 #print axioms LimitsChecks.Boundary.total
 #print axioms LimitsChecks.Boundary.strictSides
+#print axioms LimitsChecks.Boundary.inducedOn
+#print axioms LimitsChecks.Boundary.attrFan
+#print axioms LimitsChecks.Boundary.attrFanLimit
+#print axioms LimitsChecks.Boundary.objCofan
+#print axioms LimitsChecks.Boundary.objCofanColimit
+#print axioms LimitsChecks.Boundary.preserveAttr
+#print axioms LimitsChecks.Boundary.preserveObj
+#print axioms LimitsChecks.Boundary.CoproductIn
+#print axioms LimitsChecks.Boundary.ProductIn
+#print axioms LimitsChecks.Boundary.dualProduct
+#print axioms LimitsChecks.Boundary.attrProduct
+#print axioms LimitsChecks.Boundary.objCoproduct
+#print axioms LimitsChecks.Boundary.Powers
+#print axioms LimitsChecks.Boundary.coproductTest
+#print axioms LimitsChecks.Boundary.bottomTest
+#print axioms LimitsChecks.Boundary.greatestCoproduct
+#print axioms LimitsChecks.Boundary.greatestProduct
+#print axioms LimitsChecks.Boundary.ProductsIn
+#print axioms LimitsChecks.Boundary.CoproductsIn
+#print axioms LimitsChecks.Boundary.completeRigidity
+#print axioms LimitsChecks.Boundary.cocompleteRigidity
+#print axioms LimitsChecks.Boundary.noInitial
+#print axioms LimitsChecks.Boundary.noBinary
+#print axioms LimitsChecks.Boundary.noPowers
+#print axioms LimitsChecks.Boundary.Wide
+#print axioms LimitsChecks.Boundary.wideCategory
+#print axioms LimitsChecks.Boundary.wideProducts
+#print axioms LimitsChecks.Boundary.wideCoproducts
+#print axioms LimitsChecks.Boundary.wideEqualizers
+#print axioms LimitsChecks.Boundary.wideCoequalizers
+#print axioms LimitsChecks.Boundary.ofComplete
+#print axioms LimitsChecks.Boundary.ofCocomplete
 #print axioms CharacterizationsChecks.Context
 #print axioms BondChecks.Bond
 #print axioms LimitsChecks.QuotientColumns.fiberLattice

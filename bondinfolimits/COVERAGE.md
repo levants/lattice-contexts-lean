@@ -1,6 +1,6 @@
 # Scope of the Lean verification
 
-All **48 active formal statements** have `checked` entries in
+All **49 active formal statements** have `checked` entries in
 `coverage-manifest.json`. The manifest is checked against the active
 LaTeX input tree and against the actual Lean declarations.
 
@@ -117,12 +117,38 @@ of each label and the full declaration names are in `coverage-manifest.json`.
   of the family proof. `dualEq` transports both factorizations, and
   `rigidity` identifies the intersection. `strictSides` uses truth values
   for the two-element lattice.
+- Sections 9 and 10 use `attrProduct` and `objCoproduct` for the two
+  one-sided universal properties. The same formulas in the two-sided
+  category retain their original proofs. Section 11 uses the coequalizer
+  in complete sup-lattices, including `attributeFactor_joins` and
+  `attributeFactor_unique`. Section 13 instead uses a quotient of sets.
+- For Theorem 13.3, `pointTest`, `ontoFree` and `joinsOfTests` are shared
+  by the equalizer and coproduct arguments. `bottomTest` uses the empty
+  copower. `coproductTest` works for an arbitrary internal coproduct of
+  copies of the canonical context of a singleton powerset. It requires
+  agreement after the point tests, with no assumption on the vertex.
+  `greatestCoproduct` and `greatestProduct` prove the two bounds.
+- For Corollary 13.4, `Wide d` bundles the original contexts with hom
+  subtypes. The four constructions from Mathlib's universal properties
+  give the predicates used by the maximality tests. `ofComplete` and
+  `ofCocomplete` assume respectively `HasLimitsOfSize.{u,u}` and
+  `HasColimitsOfSize.{u,u}`. Each proves equality of the arrow classes
+  pointwise. The positive direction uses the existing instances for
+  `JoinContext`.
+- Proposition 13.5 uses concrete small contexts in universe zero.
+  `noInitial` uses a total two-chain target. `noBinary` changes only
+  the value at the full Boolean square, and `noPowers` transposes the
+  obstructions. These tests rule out arbitrary competing constructions.
 - `existsIff` and `joinsIff` use the powerset of a lifted Boolean type
   as the four-element square. `proper` computes the exact agreement set.
   `fullSubcategory` supplies an ambient Mathlib limiting fork with a
   separated vertex for separated endpoints. All morphisms and lifts
   between such objects are admitted by definition of a full subcategory.
-- In Section 15, `preservationIff` uses Mathlib's `PreservesLimit`. The
+- In Section 15.1, `attrFanLimit` and `objCofanColimit` give the chosen
+  coordinate cones in the bundled categories. For every small family,
+  `preserveAttr` proves `PreservesLimit` and `preserveObj` proves
+  `PreservesColimit` for the corresponding functor `inducedOn`.
+- In Section 15.3, `preservationIff` uses Mathlib's `PreservesLimit`. The
   positive direction restricts the canonical representative of the bond,
   then recovers the factor by testing its attributes. The negative test
   uses the canonical context on a singleton powerset. Its opposite

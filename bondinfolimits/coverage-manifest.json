@@ -1,0 +1,491 @@
+[
+  {
+    "label": "prods:def:lattice-theoretic-context",
+    "status": "checked",
+    "declarations": [
+      "CharacterizationsChecks.Context"
+    ],
+    "note": "Same complete-lattice and arbitrary-join incidence axioms."
+  },
+  {
+    "label": "prods:def:canonical-lattice-context",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.canonical"
+    ],
+    "note": "Explicit opposite attribute carrier."
+  },
+  {
+    "label": "prods:lem:lattice-to-context",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.canonical_F",
+      "LimitsChecks.canonical_G",
+      "LimitsChecks.canonical_c",
+      "LimitsChecks.canonical_d",
+      "LimitsChecks.Categorical.canonicalConceptEquiv",
+      "LimitsChecks.Categorical.canonicalConcept_order",
+      "LimitsChecks.Categorical.canonicalConcept_joins"
+    ],
+    "note": "Canonical derivations, closures, concept-pair equivalence, inherited order, and all joins."
+  },
+  {
+    "label": "prods:def:bond",
+    "status": "checked",
+    "declarations": [
+      "BondChecks.Bond"
+    ],
+    "note": "Same closed-generator axioms."
+  },
+  {
+    "label": "prods:prop:coordinatewise-galois-product",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.coordinate",
+      "LimitsChecks.coordinate_F",
+      "LimitsChecks.coordinate_G"
+    ],
+    "note": "Context and both derivations."
+  },
+  {
+    "label": "prods:prop:synchronized-galois-product",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.synchronized",
+      "LimitsChecks.synchronized_F",
+      "LimitsChecks.synchronized_G"
+    ],
+    "note": "Actual synchronized relation and arbitrary-index meet."
+  },
+  {
+    "label": "prods:lem:projection-product-bond-factorization",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.product_factorization"
+    ],
+    "note": "Equality of actual composite bonds."
+  },
+  {
+    "label": "prods:lem:projection-product-bond-uniqueness",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.product_unique"
+    ],
+    "note": "Uniqueness among all bonds."
+  },
+  {
+    "label": "prods:thm:bond-product",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.bond_product"
+    ],
+    "note": "Explicit universal property; index may be empty."
+  },
+  {
+    "label": "prop:equalizing-bond",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.equalizer_equalizes"
+    ],
+    "note": "Actual restriction inclusion equalizes."
+  },
+  {
+    "label": "prop:subcontext-and-left-closure",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.restricted_G_le",
+      "LimitsChecks.restricted_G_eq_iff"
+    ],
+    "note": "Full bound and equality equivalence."
+  },
+  {
+    "label": "prop:decomposition-of-equalizer",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.equalizerLift",
+      "LimitsChecks.equalizer_factorization",
+      "LimitsChecks.inclusion_cancel"
+    ],
+    "note": "Same incoming relation and unique bond factorization."
+  },
+  {
+    "label": "trm:equalizer-for-any-pair-of-bonds",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.bond_equalizer",
+      "LimitsChecks.equalizer_equalizes"
+    ],
+    "note": "Explicit equalizer universal data for arbitrary bonds."
+  },
+  {
+    "label": "prods:thm:bond-category-complete",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.Categorical.productIsLimit",
+      "LimitsChecks.Categorical.equalizerIsLimit",
+      "LimitsChecks.Categorical.bondComplete"
+    ],
+    "note": "The direct product and restricted equalizer give Mathlib HasLimitsOfSize.{u,u}."
+  },
+  {
+    "label": "prods:prop:I-M-is-closed-in-M",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.restricted_c"
+    ],
+    "note": "Identity object closure for every join-closed restricted context."
+  },
+  {
+    "label": "prods:lem:M-M-op-le-M-sio-to-M-U-I-M",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.restricted_canonical_iso"
+    ],
+    "note": "The two actual mutually inverse comparison bonds."
+  },
+  {
+    "label": "prods:prop:bond-induced-sup-map",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.bondLeft_joins",
+      "LimitsChecks.bond_adjunction"
+    ],
+    "note": "Closed-extent adjunction and all joins."
+  },
+  {
+    "label": "prods:prop:sup-map-induced-bond",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.bondOfSup",
+      "LimitsChecks.bondOfSup_F",
+      "LimitsChecks.bondOfSup_G",
+      "LimitsChecks.sup_roundtrip",
+      "LimitsChecks.bond_roundtrip",
+      "LimitsChecks.bondLeft_comp"
+    ],
+    "note": "Inverse hom-set constructions, generators, and composition."
+  },
+  {
+    "label": "prods:thm:bond-sup-lattice-equivalence",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.Categorical.supEquivalence",
+      "LimitsChecks.Categorical.supEquivalence_map"
+    ],
+    "note": "Bundled Mathlib equivalence with units, counits, and essential surjectivity; map is the paper's closed-extent formula."
+  },
+  {
+    "label": "coprods:thm:bond-coproduct",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.bond_coproduct"
+    ],
+    "note": "Explicit dual product construction and universal property."
+  },
+  {
+    "label": "coprods:thm:bond-cocomplete",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.Categorical.bondComplete",
+      "LimitsChecks.Categorical.bondCocomplete"
+    ],
+    "note": "Mathlib HasLimitsOfSize and HasColimitsOfSize, using the proved transpose self-duality."
+  },
+  {
+    "label": "infoquotents:prop:combined-infomorphism",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.combinedInfo"
+    ],
+    "note": "Incidence law without join assumptions."
+  },
+  {
+    "label": "infoquotents:prop:join-preserving-infomorphism-product",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.functional_product",
+      "LimitsChecks.functional_projection_joins"
+    ],
+    "note": "Both mediator components, projections, factorization, and uniqueness."
+  },
+  {
+    "label": "coprods:lem:info-coprojection",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.functional_coprojection_joins"
+    ],
+    "note": "Both components preserve arbitrary joins."
+  },
+  {
+    "label": "coprods:thm:info-coproduct",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.functional_coproduct"
+    ],
+    "note": "Both mediator components, factorization, and uniqueness."
+  },
+  {
+    "label": "cor:functional-zero",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.Categorical.joinProducts",
+      "LimitsChecks.Categorical.joinCoproducts",
+      "LimitsChecks.Categorical.zeroObject_isZero",
+      "LimitsChecks.Categorical.joinZero"
+    ],
+    "note": "Actual join-preserving functional category, all small products/coproducts, and explicit universal one-point zero context."
+  },
+  {
+    "label": "lem:equalizer-row",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.Categorical.joinEqualizer_row"
+    ],
+    "note": "The row generator of an equalizing object equalizes the two attribute residuals."
+  },
+  {
+    "label": "prop:restricted-context",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.Categorical.joinEqualizerContext"
+    ],
+    "note": "Restricted incidence defines a context on the object and attribute equalizer carriers."
+  },
+  {
+    "label": "prop:join-equalizer",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.attributeAdj",
+      "LimitsChecks.attributeFactor_comp",
+      "LimitsChecks.Categorical.joinEqualizerFork",
+      "LimitsChecks.Categorical.joinEqualizerIsLimit"
+    ],
+    "note": "The inclusion and attribute quotient form a limiting fork in the join-preserving category."
+  },
+  {
+    "label": "thm:join-completeness",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.Categorical.joinComplete",
+      "LimitsChecks.Categorical.joinSelfDuality",
+      "LimitsChecks.Categorical.joinCoequalizerCofork",
+      "LimitsChecks.Categorical.joinCoequalizerIsColimit",
+      "LimitsChecks.Categorical.joinCocomplete"
+    ],
+    "note": "All small limits from the constructed products and equalizers, and colimits by transpose duality."
+  },
+  {
+    "label": "thm:monic-infomorphism-object-injective",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.MonicInjection.obj_injective",
+      "LimitsChecks.MonicInjection.image_order",
+      "LimitsChecks.MonicInjection.image_incidence",
+      "LimitsChecks.MonicInjection.image_factorization",
+      "LimitsChecks.MonicInjection.atomMap_mono",
+      "LimitsChecks.MonicInjection.atom_join_outside"
+    ],
+    "note": "Two-point probe, transport to the image and the Boolean example."
+  },
+  {
+    "label": "lem:equalizer-quotients:object-image",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.UnrestrictedEqualizers.object_image",
+      "LimitsChecks.UnrestrictedEqualizers.arrow_rows",
+      "LimitsChecks.UnrestrictedEqualizers.rowLaw_iff"
+    ],
+    "note": "Every limiting fork is injective onto the agreement set. Row generators take joins to meets."
+  },
+  {
+    "label": "prop:equalizer-quotients:complete-lattice",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.QuotientColumns.fiberLattice",
+      "LimitsChecks.QuotientColumns.columnOrder",
+      "LimitsChecks.QuotientColumns.completeLattice",
+      "LimitsChecks.QuotientColumns.sup_eq_classJoin",
+      "LimitsChecks.QuotientColumns.sup_column"
+    ],
+    "note": "The image of the set-valued map is the base family. The join uses exactly the selected elements above the intersection."
+  },
+  {
+    "label": "lem:equalizer-quotients:incidence",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.UnrestrictedEqualizers.quotient_incidence",
+      "LimitsChecks.UnrestrictedEqualizers.intersections",
+      "LimitsChecks.UnrestrictedEqualizers.attributeLattice",
+      "LimitsChecks.UnrestrictedEqualizers.pulled"
+    ],
+    "note": "Descent along the set coequalizer, intersections, and inverse images along the object bijection."
+  },
+  {
+    "label": "lem:equalizer-quotients:galois-ideal",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.UnrestrictedEqualizers.galois_iff",
+      "LimitsChecks.UnrestrictedEqualizers.rowLaw_iff"
+    ],
+    "note": "Both implications for any complete object order and the fixed quotient order."
+  },
+  {
+    "label": "thm:equalizer-quotients:equalizer",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.UnrestrictedEqualizers.hasEqualizer_iff_meets",
+      "LimitsChecks.UnrestrictedEqualizers.hasEqualizer_iff_extents",
+      "LimitsChecks.UnrestrictedEqualizers.hasEqualizer_iff_realizable",
+      "LimitsChecks.UnrestrictedEqualizers.meet_iff_intersections",
+      "LimitsChecks.UnrestrictedEqualizers.realizedIsLimit",
+      "LimitsChecks.UnrestrictedEqualizers.isLimit",
+      "LimitsChecks.UnrestrictedEqualizers.hasEqualizerOfInjective",
+      "LimitsChecks.UnrestrictedEqualizers.atomEquiv",
+      "LimitsChecks.UnrestrictedEqualizers.atomIsLimit"
+    ],
+    "note": "All four conditions, universal property for every realization, inherited joins, injective target and the two-atom example."
+  },
+  {
+    "label": "prop:object-join-equalizers",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.Boundary.objSide",
+      "LimitsChecks.Boundary.attrSide",
+      "LimitsChecks.Boundary.both",
+      "LimitsChecks.Boundary.identities",
+      "LimitsChecks.Boundary.intermediateObj",
+      "LimitsChecks.Boundary.strictSides",
+      "LimitsChecks.Boundary.allObj",
+      "LimitsChecks.UnrestrictedEqualizers.isLimit"
+    ],
+    "note": "Object joins only. AllEq includes the lift and uniqueness. UnrestrictedEqualizers.isLimit gives the ambient fork. The two total-chain maps witness strictness."
+  },
+  {
+    "label": "lem:free-context-family",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.Boundary.free",
+      "LimitsChecks.Boundary.separated",
+      "LimitsChecks.Boundary.extend",
+      "LimitsChecks.Boundary.extendJoins",
+      "LimitsChecks.Boundary.extendOne",
+      "LimitsChecks.Boundary.baseExtend"
+    ],
+    "note": "Free extension from predicates, with opposite attribute order. Both maps preserve arbitrary joins."
+  },
+  {
+    "label": "thm:greatest-equalizer-subcategory",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.Boundary.Intermediate",
+      "LimitsChecks.Boundary.AllEq",
+      "LimitsChecks.Boundary.allObj",
+      "LimitsChecks.Boundary.freeRange",
+      "LimitsChecks.Boundary.freeTest",
+      "LimitsChecks.Boundary.greatest"
+    ],
+    "note": "Internal equalizers force object joins in every intermediate class. Singletons and the empty union are tested."
+  },
+  {
+    "label": "cor:greatest-coequalizer-subcategory",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.Boundary.dualBase",
+      "LimitsChecks.Boundary.AllCoeq",
+      "LimitsChecks.Boundary.dualEq",
+      "LimitsChecks.Boundary.greatestDual",
+      "LimitsChecks.Boundary.rigidity"
+    ],
+    "note": "Transposition transports the internal universal property, giving both the dual greatest class and rigidity."
+  },
+  {
+    "label": "thm:equalizers-at-target",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.Boundary.sameRow",
+      "LimitsChecks.Boundary.forced",
+      "LimitsChecks.Boundary.alter",
+      "LimitsChecks.Boundary.proper",
+      "LimitsChecks.Boundary.obstruction",
+      "LimitsChecks.Boundary.existsIff",
+      "LimitsChecks.Boundary.joinsIff"
+    ],
+    "note": "Equivalent tests via injectivity. Two is a lifted two-element index, whose powerset is the Boolean square."
+  },
+  {
+    "label": "cor:separated-equalizers",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.Boundary.fullSubcategory"
+    ],
+    "note": "The limiting fork in the ambient category has a separated vertex. Fullness restricts the same lifts."
+  },
+  {
+    "label": "infoquotents:prop:quotient-products",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.quotient_product",
+      "LimitsChecks.projection_induced"
+    ],
+    "note": "Unique quotient mediator and the correct projection classes."
+  },
+  {
+    "label": "infolimits:cor:quotient-bicomplete",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.Categorical.quotientComplete",
+      "LimitsChecks.Categorical.quotientCocomplete"
+    ],
+    "note": "Mathlib completeness and cocompleteness transported through the proved quotient equivalence."
+  },
+  {
+    "label": "cor:bond-preserves-products",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.Categorical.inducedBond_preservesProduct",
+      "LimitsChecks.Categorical.inducedBond_preservesCoproduct",
+      "LimitsChecks.product_induced",
+      "LimitsChecks.projection_induced",
+      "LimitsChecks.coproduct_induced",
+      "LimitsChecks.coprojection_induced"
+    ],
+    "note": "The functor preserves every small product and coproduct, including their coordinate legs and mediators."
+  },
+  {
+    "label": "ex:induced-bonds-fail-to-preserve-equalizers",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.EqualizerChain.induced_equal",
+      "LimitsChecks.EqualizerChain.equalizing_iff",
+      "LimitsChecks.Categorical.inducedBond_notPreservesChainEqualizer",
+      "LimitsChecks.induced_transpose",
+      "LimitsChecks.Categorical.inducedBond_notPreservesChainCoequalizer"
+    ],
+    "note": "The finite-chain equalizer is not preserved, and the coequalizer of the transposed pair is not preserved either."
+  },
+  {
+    "label": "thm:equalizer-preservation:target",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.Boundary.recover",
+      "LimitsChecks.Boundary.objectEq",
+      "LimitsChecks.Boundary.bondLift",
+      "LimitsChecks.Boundary.bondFac",
+      "LimitsChecks.Boundary.preserves",
+      "LimitsChecks.Boundary.preservationIff"
+    ],
+    "note": "PreservesLimit for all join-preserving pairs into the target iff its rows separate. The one-generator test uses the opposite attribute chain."
+  },
+  {
+    "label": "prop:canonical-joins",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.Boundary.normalizedJoin",
+      "LimitsChecks.Boundary.rangeTest",
+      "LimitsChecks.Boundary.rangeSubsets",
+      "LimitsChecks.Boundary.canonicalTest",
+      "LimitsChecks.Boundary.emptyDifference"
+    ],
+    "note": "Both range criteria. Also the empty-product discrepancy immediately before the discussion."
+  }
+]

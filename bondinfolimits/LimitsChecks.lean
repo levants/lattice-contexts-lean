@@ -1,0 +1,6 @@
+module
+public import LimitsChecks.FunctionalCompleteness
+public import LimitsChecks.EqualizerNonpreservation
+public import LimitsChecks.ProductPreservation
+public import LimitsChecks.EqualizerCriterion
+public import LimitsChecks.FixedTarget

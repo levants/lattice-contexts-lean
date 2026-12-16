@@ -16,14 +16,21 @@ import subprocess
 
 
 def declarations(source: Path) -> list[dict[str, str | int]]:
-    """Index named theorems, definitions, and instances in this layout."""
+    """Index explicitly named declarations in this project's Lean files.
+
+    The source uses one declaration per header and named namespaces.
+    Anonymous instances and generated names are outside this index.
+    """
     namespaces: list[str] = []
     found: list[dict[str, str | int]] = []
     for line_number, line in enumerate(source.read_text().splitlines(), 1):
         opened = re.fullmatch(r"namespace (\S+)", line)
         closed = re.fullmatch(r"end (\S+)", line)
         declaration = re.match(
-            r"(theorem|(?:noncomputable )?(?:def|instance)) ([\w.]+)", line
+            r"(?:@\[[^\]]+\]\s+)*(?:noncomputable\s+)?"
+            r"(theorem|lemma|abbrev|def|instance|structure|inductive)"
+            r"\s+([\w.]+)",
+            line,
         )
         if opened:
             namespaces.append(opened.group(1))
@@ -33,7 +40,7 @@ def declarations(source: Path) -> list[dict[str, str | int]]:
             found.append({
                 "name": ".".join(namespaces + [declaration.group(2)]),
                 "kind": (
-                    "theorem" if declaration.group(1) == "theorem"
+                    "theorem" if declaration.group(1) in {"theorem", "lemma"}
                     else "definition"
                 ),
                 "file": str(source),
@@ -57,6 +64,8 @@ def run_check(project: Path, args: list[str], log_name: str) -> str:
 
 def main() -> None:
     """Verify all indexed proofs and write reproducible, hashed evidence."""
+    if not __debug__:
+        raise RuntimeError("Run without -O so the audit checks are active.")
     project = Path(__file__).resolve().parent
     sources = sorted(project.glob("BondChecks*.lean"))
     sources += sorted((project / "CharacterizationsChecks").glob("*.lean"))
@@ -113,6 +122,18 @@ def main() -> None:
     ), "Source changed while the audit was running"
     for entry in inventory:
         entry["file"] = str(Path(str(entry["file"])).relative_to(project))
+    manifest = json.loads((project / "lake-manifest.json").read_text())
+    mathlib, = (p for p in manifest["packages"] if p["name"] == "mathlib")
+    pin = (project / "lean-toolchain").read_text().strip()
+    expected = pin.split(":")[-1].removeprefix("v")
+    if not version.startswith(f"Lean (version {expected},"):
+        raise RuntimeError(f"Expected {pin}, got {version}")
+    mathlib_dir = project / manifest["packagesDir"] / "mathlib"
+    revision = subprocess.check_output(
+        ["git", "-C", str(mathlib_dir), "rev-parse", "HEAD"], text=True
+    ).strip()
+    if revision != mathlib["rev"]:
+        raise RuntimeError("Mathlib checkout differs from lake-manifest.json")
     evidence = {
         "root_module": "BondChecksFactorization",
         "lean_version": version,
@@ -128,12 +149,8 @@ def main() -> None:
         "kernel_replay_is_independent_implementation": False,
         "source_scan_passed": True,
         "mathlib_dependency": True,
-        "mathlib_version": "v4.35.0",
-        "mathlib_revision": next(
-            item["rev"] for item in json.loads(
-                (project / "lake-manifest.json").read_text()
-            )["packages"] if item["name"] == "mathlib"
-        ),
+        "mathlib_version": mathlib["inputRev"],
+        "mathlib_revision": revision,
         "sources_sha256": {
             str(path.relative_to(project)):
                 hashlib.sha256(path.read_bytes()).hexdigest()

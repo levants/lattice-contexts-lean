@@ -754,7 +754,7 @@
         "eq:subcontexts-orthogonal-diagonal"
       ],
       "file": "sections/parts/subcontext-images.tex",
-      "line": 274,
+      "line": 301,
       "statement_sha256": "2f912deae5681b27766998605c5c06118c7377b1d2e0b6c2a1cb2ebf26e764f2",
       "proofs": [
         "322e767c90259e069a530ece8715d8e9eeb05b44e679a2ff8cee1c564a47f3ab"
@@ -773,8 +773,8 @@
       ]
     }
   ],
-  "coverage_manifest_sha256": "b33a34d21a89b523b3334fe367d5e60652df4b94ea127bebf779151c2988d86b",
-  "formalization_evidence_sha256": "b5282fe3767ba5340f5d75fd7b6568662f3fa0a07bbdc47241cb2e28e9c05fb2",
+  "coverage_manifest_sha256": "16cfc5e467fafe3135714f2bf81a6a5ebdfdf16a88231ca485e1fe345815f448",
+  "formalization_evidence_sha256": "c524427524121415103b2eebc42cd2d61e350002e82af539209d11f61f8d5bb8",
   "manuscript_sources_sha256": {
     "bondcatpownorms.tex": "7a62d620b48bea5685937c3cc81fc8a2c14384cf5500e6705b1d9b26bebdfd34",
     "config/preamble.tex": "9473cbc1cac19209f6eef827dadd8fe5b3d3a1757771a703b7012547a469522d",
@@ -787,7 +787,7 @@
     "sections/contexts-and-bonds.tex": "a5643b97663fc09df2d979cc3675f9a542ce3aeb0c768ac529e54f8d668cf563",
     "sections/composition.tex": "2fa495d70984a9149eff61aa9e4d036f9168923737201b6b5b8614775b97e236",
     "sections/parts/composition-introduction.tex": "ef9ad35981cec3fc9c275f5c715f2b2aa0e418ea3b80e2b2962479716abd4308",
-    "sections/parts/composition-formulas.tex": "6853823142cf7f6a0ba0cd18b870ebdc59310e84b75b6e284a2d4af627b26266",
+    "sections/parts/composition-formulas.tex": "8168811a62a2b6450a19ad27fdf6915f5a5e0cb97225d3cfa5e9e367bd1cdeaf",
     "sections/parts/classical-composition.tex": "174ba7bc797c4db91f832a828d54fa3c952b10a5d72c31b3a3a8c1f1b84db91f",
     "sections/parts/composition-closure.tex": "f7b8cc5a0cb0f607c005bb057b8029934628bb504d849859b25f52013acea71d",
     "sections/parts/composition-laws.tex": "517de90a7eeb9b31436d5128571d2c3bdf1634eb539558f8b1123aff90008a3a",
@@ -810,9 +810,9 @@
     "sections/subcontexts-and-images.tex": "6ace17beaea2e50d6e421d0313fb4a1e4d0fd9ec84efb7aa890351cbbd31d0a1",
     "sections/parts/subcontext-monics-epics.tex": "eabebd2bfa5ab4c77f3879157198021ac9f3eabbf035b912328d47b43849dd51",
     "sections/parts/subcontext-restrictions.tex": "276aef1efe62a9b8ac542dc7261a2bb9c576c72b3d6846cc3801842e05cf09a4",
-    "sections/parts/subcontext-images.tex": "965640cac352b1d04dc86f46f7881f7f57042409f90d959659d0e7cd4e91ae88",
+    "sections/parts/subcontext-images.tex": "a1fc3ecfcd65e2c88ed5dab661a78c0b74f038d35b80e9bbd2db28f31571f452",
     "sections/discussion.tex": "c6119f000e1825f2f7afe5720b226e25d0415f5c900708ec96c80906d4d9a05e",
     "sections/conclusion.tex": "673c93c8cb06bacfcc1679118ba64e01b46770b4b4bcc0ab7da308adae4b2efa",
-    "sections/ai-assistance.tex": "de376ed2d30935fbd1512aebd540c95d9fae430eb9ba587e062c6e01900d1dc7"
+    "sections/ai-assistance.tex": "250e8040eee591c256a3a4f149a132592c8032f14615bbd8d61ffc567001d50b"
   }
 }

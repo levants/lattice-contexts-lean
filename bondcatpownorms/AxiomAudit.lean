@@ -1,5 +1,6 @@
 import BondChecksFactorization
 
+#print axioms BondChecks.Bond
 #print axioms BondChecks.Bond.ext
 #print axioms BondChecks.Bond.absorb_left
 #print axioms BondChecks.Bond.absorb_right
@@ -20,6 +21,7 @@ import BondChecksFactorization
 #print axioms BondChecks.Bond.transpose
 #print axioms BondChecks.Bond.transpose_twice
 #print axioms BondChecks.Bond.transpose_comp
+#print axioms BondChecks.Info
 #print axioms BondChecks.Info.ext
 #print axioms BondChecks.Info.id
 #print axioms BondChecks.Info.comp
@@ -50,6 +52,7 @@ import BondChecksFactorization
 #print axioms BondChecks.Info.induced_injective_on_normalized
 #print axioms BondChecks.Info.kernel_comp
 #print axioms BondChecks.Info.bondSetoid
+#print axioms BondChecks.Info.QHom
 #print axioms BondChecks.Info.quotientToBond
 #print axioms BondChecks.Info.bondToQuotient
 #print axioms BondChecks.Info.quotient_bond_roundtrip
@@ -87,6 +90,8 @@ import BondChecksFactorization
 #print axioms BondChecks.BalancedChecks.bondCategoryBalanced
 #print axioms BondChecks.DirectImages.PointGenerated
 #print axioms BondChecks.DirectImages.pointGenerated_iff
+#print axioms BondChecks.DirectImages.onSets
+#print axioms BondChecks.DirectImages.onSets_eq_image_iff
 #print axioms BondChecks.DirectImages.lift_iff
 #print axioms BondChecks.DirectImages.recovered_lift
 #print axioms BondChecks.DirectImages.represented_iff
@@ -103,7 +108,9 @@ import BondChecksFactorization
 #print axioms BondChecks.PolarityFactors.polarityIso
 #print axioms BondChecks.ImageChecks.Regression.three_image_values
 #print axioms BondChecks.ImageChecks.Regression.three_no_object_bijection
+#print axioms BondChecks.Categorical.LatticeContext
 #print axioms BondChecks.Categorical.ofContext
+#print axioms BondChecks.Categorical.ClassicalContext
 #print axioms BondChecks.Categorical.underlyingObject
 #print axioms BondChecks.Categorical.powerObject
 #print axioms BondChecks.Categorical.restore
@@ -116,6 +123,7 @@ import BondChecksFactorization
 #print axioms BondChecks.Categorical.classicalPowerFullyFaithful
 #print axioms BondChecks.Categorical.powerEndofunctor
 #print axioms BondChecks.Categorical.powerProperty
+#print axioms BondChecks.Categorical.PowerContext
 #print axioms BondChecks.Categorical.powerInclusion
 #print axioms BondChecks.Categorical.powerFunctor
 #print axioms BondChecks.Categorical.classicalToPower
@@ -136,17 +144,21 @@ import BondChecksFactorization
 #print axioms BondChecks.Categorical.classicalLeftAdjunction
 #print axioms BondChecks.Categorical.classicalRightAdjunction
 #print axioms BondChecks.Categorical.power_unit_epi
+#print axioms BondChecks.Categorical.FunctionalContext
+#print axioms BondChecks.Categorical.ClassicalInfoContext
 #print axioms BondChecks.Categorical.underlyingInfo
 #print axioms BondChecks.Categorical.underlyingInfoFullyFaithful
 #print axioms BondChecks.Categorical.classicalInfoPower
 #print axioms BondChecks.Categorical.powerInfoEndofunctor
 #print axioms BondChecks.Categorical.powerInfoProperty
+#print axioms BondChecks.Categorical.PowerInfoContext
 #print axioms BondChecks.Categorical.powerInfo
 #print axioms BondChecks.Categorical.infoIso
 #print axioms BondChecks.Categorical.bijective_from_inverse
 #print axioms BondChecks.Categorical.info_isIso_iff
 #print axioms BondChecks.Categorical.underlyingInfo_isIso_iff
 #print axioms BondChecks.Categorical.inducedBond
+#print axioms BondChecks.Categorical.QuotientContext
 #print axioms BondChecks.Categorical.quotientToBond_injective
 #print axioms BondChecks.Categorical.quotientFunctor
 #print axioms BondChecks.Categorical.quotientBonds
@@ -158,6 +170,7 @@ import BondChecksFactorization
 #print axioms BondChecks.Categorical.quotientBondEquivalence
 #print axioms BondChecks.Categorical.powerFullyFaithful
 #print axioms BondChecks.Categorical.classicalToPowerFullyFaithful
+#print axioms BondChecks.ClassicalBond
 #print axioms BondChecks.ClassicalBond.ext
 #print axioms BondChecks.ClassicalBond.lift
 #print axioms BondChecks.ClassicalBond.lift_singleton
@@ -176,6 +189,7 @@ import BondChecksFactorization
 #print axioms BondChecks.ClassicalBond.id_comp
 #print axioms BondChecks.ClassicalBond.comp_id
 #print axioms BondChecks.ClassicalBond.assoc
+#print axioms BondChecks.PointInfo
 #print axioms BondChecks.PointInfo.ext
 #print axioms BondChecks.PointInfo.id
 #print axioms BondChecks.PointInfo.comp
@@ -267,6 +281,7 @@ import BondChecksFactorization
 #print axioms BondChecks.Categorical.toCompanionQ_injective
 #print axioms BondChecks.Categorical.toCompanionQ_comp
 #print axioms BondChecks.Categorical.conceptClosed
+#print axioms BondChecks.Categorical.ConceptContext
 #print axioms BondChecks.Categorical.conceptInfoInclusion
 #print axioms BondChecks.Categorical.quotientConceptEndofunctor
 #print axioms BondChecks.Categorical.quotientConcept
@@ -279,6 +294,7 @@ import BondChecksFactorization
 #print axioms BondChecks.Categorical.bondConcept_object_component
 #print axioms BondChecks.Categorical.bondConcept_attribute_component
 #print axioms BondChecks.Categorical.closedBondProperty
+#print axioms BondChecks.Categorical.ConceptBondContext
 #print axioms BondChecks.Categorical.conceptInfoToBond
 #print axioms BondChecks.Categorical.conceptBondToInfo
 #print axioms BondChecks.Categorical.concept_bond_info_strict_inverse
@@ -299,6 +315,7 @@ import BondChecksFactorization
 #print axioms BondChecks.Categorical.infoSelfDuality
 #print axioms BondChecks.Categorical.powerSelfDuality
 #print axioms BondChecks.Categorical.classicalSelfDuality
+#print axioms BondChecks.Categorical.NormalContext
 #print axioms BondChecks.Categorical.normalBonds
 #print axioms BondChecks.Categorical.bondsNormal
 #print axioms BondChecks.Categorical.normal_bond_inverse
@@ -315,6 +332,7 @@ import BondChecksFactorization
 #print axioms BondChecks.Categorical.transposed_c
 #print axioms BondChecks.Categorical.transposed_d
 #print axioms BondChecks.Categorical.context_ext
+#print axioms BondChecks.Categorical.DualRelations
 #print axioms BondChecks.Categorical.dualTransposeOrderIso
 #print axioms BondChecks.Categorical.powerInfo_faithful
 #print axioms BondChecks.Categorical.inducedBond_full
@@ -323,6 +341,7 @@ import BondChecksFactorization
 #print axioms BondChecks.conceptPairLeft_formula
 #print axioms BondChecks.conceptPairRight_formula
 #print axioms BondChecks.conceptPair_adjunction
+#print axioms BondChecks.Three
 #print axioms BondChecks.Three.le
 #print axioms BondChecks.Three.joinSet
 #print axioms BondChecks.Three.joinSet_spec
@@ -396,6 +415,7 @@ import BondChecksFactorization
 #print axioms BondChecks.Monics.kernel_cancel
 #print axioms BondChecks.Monics.incidence_bottom
 #print axioms BondChecks.Monics.F_bottom
+#print axioms BondChecks.Monics.Two
 #print axioms BondChecks.Monics.Two.le
 #print axioms BondChecks.Monics.Two.bot_le
 #print axioms BondChecks.Monics.Two.le_top
@@ -436,9 +456,11 @@ import BondChecksFactorization
 #print axioms BondChecks.Categorical.monotone_terminal_obstruction
 #print axioms BondChecks.Revision.preservesJoins_id
 #print axioms BondChecks.Revision.preservesJoins_comp
+#print axioms BondChecks.Revision.SupObject
 #print axioms BondChecks.Categorical.conceptSup
 #print axioms BondChecks.Categorical.conceptSupPreimage
 #print axioms BondChecks.Categorical.conceptSupFullyFaithful
+#print axioms BondChecks.Categorical.Reversed
 #print axioms BondChecks.Categorical.orderConcept
 #print axioms BondChecks.Categorical.orderConcept_c
 #print axioms BondChecks.Categorical.orderConcept_d
@@ -448,6 +470,7 @@ import BondChecksFactorization
 #print axioms BondChecks.Categorical.classicalSupEquivalence
 #print axioms BondChecks.Categorical.powerSupEquivalence
 #print axioms BondChecks.Categorical.classicalTerminalIsTerminal
+#print axioms BondChecks.Categorical.JoinContext
 #print axioms BondChecks.Categorical.joinTerminal
 #print axioms BondChecks.Categorical.joinTerminalArrow
 #print axioms BondChecks.Categorical.joinTerminal_unique
@@ -455,6 +478,7 @@ import BondChecksFactorization
 #print axioms BondChecks.Subcontexts.Inf
 #print axioms BondChecks.Subcontexts.inf_le
 #print axioms BondChecks.Subcontexts.le_inf
+#print axioms BondChecks.Subcontexts.FixedSublattice
 #print axioms BondChecks.Subcontexts.FixedSublattice.Carrier
 #print axioms BondChecks.Subcontexts.FixedSublattice.lattice
 #print axioms BondChecks.Subcontexts.FixedSublattice.sup_val
@@ -525,6 +549,7 @@ import BondChecksFactorization
 #print axioms CharacterizationsChecks.Context.closeIntent
 #print axioms CharacterizationsChecks.Context.closeExtent_closed
 #print axioms CharacterizationsChecks.Context.closeIntent_closed
+#print axioms CharacterizationsChecks.Hom
 #print axioms CharacterizationsChecks.Hom.ext
 #print axioms CharacterizationsChecks.Hom.id
 #print axioms CharacterizationsChecks.Hom.comp
@@ -548,6 +573,7 @@ import BondChecksFactorization
 #print axioms CharacterizationsChecks.residual_G
 #print axioms CharacterizationsChecks.residual_F
 #print axioms CharacterizationsChecks.companion
+#print axioms CharacterizationsChecks.CompletionConditions
 #print axioms CharacterizationsChecks.completion_necessary
 #print axioms CharacterizationsChecks.completion_sufficient
 #print axioms CharacterizationsChecks.object_completion_iff
@@ -572,6 +598,7 @@ import BondChecksFactorization
 #print axioms CharacterizationsChecks.set_continuity_completion_iff
 #print axioms CharacterizationsChecks.Context.Extent
 #print axioms CharacterizationsChecks.Context.Intent
+#print axioms CharacterizationsChecks.Context.Concept
 #print axioms CharacterizationsChecks.Context.toConcept
 #print axioms CharacterizationsChecks.Context.toExtent
 #print axioms CharacterizationsChecks.Context.toExtent_toConcept
@@ -584,6 +611,7 @@ import BondChecksFactorization
 #print axioms CharacterizationsChecks.adjunction_preservesMeets
 #print axioms CharacterizationsChecks.concept_right_preservesMeets
 #print axioms CharacterizationsChecks.concept_incidence
+#print axioms CharacterizationsChecks.Context
 #print axioms CharacterizationsChecks.Context.F
 #print axioms CharacterizationsChecks.Context.G
 #print axioms CharacterizationsChecks.Context.c
@@ -608,9 +636,13 @@ import BondChecksFactorization
 #print axioms CharacterizationsChecks.infomorphism_attribute_continuous
 #print axioms CharacterizationsChecks.normalized_mono
 #print axioms CharacterizationsChecks.normalized_invariant
+#print axioms CharacterizationsChecks.Sup
 #print axioms CharacterizationsChecks.sup_congr
 #print axioms CharacterizationsChecks.sup_principal
+#print axioms CharacterizationsChecks.Closure
 #print axioms CharacterizationsChecks.Closure.le_closed_iff
+#print axioms CharacterizationsChecks.Closed
+#print axioms CharacterizationsChecks.closedCompleteLattice
 #print axioms CharacterizationsChecks.image
 #print axioms CharacterizationsChecks.PreservesJoins
 #print axioms CharacterizationsChecks.Adjunction
@@ -627,6 +659,7 @@ import BondChecksFactorization
 #print axioms CharacterizationsChecks.Context.concept_c
 #print axioms CharacterizationsChecks.Context.concept_d
 #print axioms CharacterizationsChecks.Hom.kernelSetoid
+#print axioms CharacterizationsChecks.Hom.QHom
 #print axioms CharacterizationsChecks.Hom.quotient
 #print axioms CharacterizationsChecks.Hom.quotientMap
 #print axioms CharacterizationsChecks.Hom.quotientLift

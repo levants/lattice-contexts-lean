@@ -1,3 +1,4 @@
+'BondChecks.Bond' depends on axioms: [Classical.choice]
 'BondChecks.Bond.ext' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Bond.absorb_left' depends on axioms: [propext, Classical.choice]
 'BondChecks.Bond.absorb_right' depends on axioms: [propext, Classical.choice]
@@ -18,6 +19,7 @@
 'BondChecks.Bond.transpose' depends on axioms: [Classical.choice]
 'BondChecks.Bond.transpose_twice' depends on axioms: [Classical.choice]
 'BondChecks.Bond.transpose_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.Info' depends on axioms: [Classical.choice]
 'BondChecks.Info.ext' depends on axioms: [Classical.choice]
 'BondChecks.Info.id' depends on axioms: [Classical.choice]
 'BondChecks.Info.comp' depends on axioms: [Classical.choice]
@@ -48,6 +50,7 @@
 'BondChecks.Info.induced_injective_on_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Info.kernel_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Info.bondSetoid' depends on axioms: [Classical.choice]
+'BondChecks.Info.QHom' depends on axioms: [Classical.choice]
 'BondChecks.Info.quotientToBond' depends on axioms: [Classical.choice]
 'BondChecks.Info.bondToQuotient' depends on axioms: [propext, Classical.choice]
 'BondChecks.Info.quotient_bond_roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -85,6 +88,8 @@
 'BondChecks.BalancedChecks.bondCategoryBalanced' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.DirectImages.PointGenerated' does not depend on any axioms
 'BondChecks.DirectImages.pointGenerated_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.DirectImages.onSets' does not depend on any axioms
+'BondChecks.DirectImages.onSets_eq_image_iff' depends on axioms: [propext, Quot.sound]
 'BondChecks.DirectImages.lift_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.DirectImages.recovered_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.DirectImages.represented_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -101,7 +106,9 @@
 'BondChecks.PolarityFactors.polarityIso' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.ImageChecks.Regression.three_image_values' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.ImageChecks.Regression.three_no_object_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.Categorical.LatticeContext' depends on axioms: [Classical.choice]
 'BondChecks.Categorical.ofContext' depends on axioms: [Classical.choice]
+'BondChecks.Categorical.ClassicalContext' does not depend on any axioms
 'BondChecks.Categorical.underlyingObject' depends on axioms: [Classical.choice]
 'BondChecks.Categorical.powerObject' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -114,6 +121,7 @@
 'BondChecks.Categorical.classicalPowerFullyFaithful' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.powerEndofunctor' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.powerProperty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.Categorical.PowerContext' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.powerInclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.powerFunctor' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.classicalToPower' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -134,17 +142,21 @@
 'BondChecks.Categorical.classicalLeftAdjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.classicalRightAdjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.power_unit_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.Categorical.FunctionalContext' depends on axioms: [Classical.choice]
+'BondChecks.Categorical.ClassicalInfoContext' does not depend on any axioms
 'BondChecks.Categorical.underlyingInfo' depends on axioms: [Classical.choice]
 'BondChecks.Categorical.underlyingInfoFullyFaithful' depends on axioms: [Classical.choice]
 'BondChecks.Categorical.classicalInfoPower' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.powerInfoEndofunctor' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.powerInfoProperty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.Categorical.PowerInfoContext' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.powerInfo' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.infoIso' depends on axioms: [Classical.choice, Quot.sound]
 'BondChecks.Categorical.bijective_from_inverse' does not depend on any axioms
 'BondChecks.Categorical.info_isIso_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.underlyingInfo_isIso_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.inducedBond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.Categorical.QuotientContext' depends on axioms: [Classical.choice]
 'BondChecks.Categorical.quotientToBond_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.quotientFunctor' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.quotientBonds' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -156,6 +168,7 @@
 'BondChecks.Categorical.quotientBondEquivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.powerFullyFaithful' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.classicalToPowerFullyFaithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.ClassicalBond' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.ClassicalBond.ext' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.ClassicalBond.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.ClassicalBond.lift_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -174,6 +187,7 @@
 'BondChecks.ClassicalBond.id_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.ClassicalBond.comp_id' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.ClassicalBond.assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.PointInfo' does not depend on any axioms
 'BondChecks.PointInfo.ext' does not depend on any axioms
 'BondChecks.PointInfo.id' does not depend on any axioms
 'BondChecks.PointInfo.comp' does not depend on any axioms
@@ -265,6 +279,7 @@
 'BondChecks.Categorical.toCompanionQ_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.toCompanionQ_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.conceptClosed' depends on axioms: [Classical.choice]
+'BondChecks.Categorical.ConceptContext' depends on axioms: [Classical.choice]
 'BondChecks.Categorical.conceptInfoInclusion' depends on axioms: [propext, Classical.choice]
 'BondChecks.Categorical.quotientConceptEndofunctor' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.quotientConcept' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -277,6 +292,7 @@
 'BondChecks.Categorical.bondConcept_object_component' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.bondConcept_attribute_component' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.closedBondProperty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.Categorical.ConceptBondContext' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.conceptInfoToBond' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.conceptBondToInfo' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.concept_bond_info_strict_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -297,6 +313,7 @@
 'BondChecks.Categorical.infoSelfDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.powerSelfDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.classicalSelfDuality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.Categorical.NormalContext' depends on axioms: [Classical.choice]
 'BondChecks.Categorical.normalBonds' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.bondsNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.normal_bond_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -313,6 +330,7 @@
 'BondChecks.Categorical.transposed_c' depends on axioms: [Classical.choice]
 'BondChecks.Categorical.transposed_d' depends on axioms: [Classical.choice]
 'BondChecks.Categorical.context_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.Categorical.DualRelations' depends on axioms: [Classical.choice]
 'BondChecks.Categorical.dualTransposeOrderIso' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.powerInfo_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.inducedBond_full' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -321,7 +339,8 @@
 'BondChecks.conceptPairLeft_formula' depends on axioms: [Classical.choice]
 'BondChecks.conceptPairRight_formula' depends on axioms: [Classical.choice]
 'BondChecks.conceptPair_adjunction' depends on axioms: [propext, Classical.choice]
-'BondChecks.Three.le' depends on axioms: [propext]
+'BondChecks.Three' does not depend on any axioms
+'BondChecks.Three.le' depends on axioms: [propext, Classical.choice]
 'BondChecks.Three.joinSet' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Three.joinSet_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Three.flip' does not depend on any axioms
@@ -396,6 +415,7 @@
 'BondChecks.Monics.kernel_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Monics.incidence_bottom' depends on axioms: [Classical.choice]
 'BondChecks.Monics.F_bottom' depends on axioms: [Classical.choice]
+'BondChecks.Monics.Two' does not depend on any axioms
 'BondChecks.Monics.Two.le' does not depend on any axioms
 'BondChecks.Monics.Two.bot_le' depends on axioms: [propext]
 'BondChecks.Monics.Two.le_top' depends on axioms: [propext]
@@ -436,9 +456,11 @@
 'BondChecks.Categorical.monotone_terminal_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Revision.preservesJoins_id' depends on axioms: [Classical.choice]
 'BondChecks.Revision.preservesJoins_comp' depends on axioms: [Classical.choice]
+'BondChecks.Revision.SupObject' does not depend on any axioms
 'BondChecks.Categorical.conceptSup' depends on axioms: [propext, Classical.choice]
 'BondChecks.Categorical.conceptSupPreimage' depends on axioms: [propext, Classical.choice]
 'BondChecks.Categorical.conceptSupFullyFaithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.Categorical.Reversed' does not depend on any axioms
 'BondChecks.Categorical.orderConcept' depends on axioms: [propext, Classical.choice]
 'BondChecks.Categorical.orderConcept_c' depends on axioms: [propext, Classical.choice]
 'BondChecks.Categorical.orderConcept_d' depends on axioms: [propext, Classical.choice]
@@ -448,6 +470,7 @@
 'BondChecks.Categorical.classicalSupEquivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.powerSupEquivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.classicalTerminalIsTerminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.Categorical.JoinContext' depends on axioms: [Classical.choice]
 'BondChecks.Categorical.joinTerminal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.joinTerminalArrow' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.joinTerminal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -455,6 +478,7 @@
 'BondChecks.Subcontexts.Inf' depends on axioms: [Classical.choice]
 'BondChecks.Subcontexts.inf_le' depends on axioms: [Classical.choice]
 'BondChecks.Subcontexts.le_inf' depends on axioms: [Classical.choice]
+'BondChecks.Subcontexts.FixedSublattice' depends on axioms: [Classical.choice]
 'BondChecks.Subcontexts.FixedSublattice.Carrier' depends on axioms: [Classical.choice]
 'BondChecks.Subcontexts.FixedSublattice.lattice' depends on axioms: [Classical.choice]
 'BondChecks.Subcontexts.FixedSublattice.sup_val' depends on axioms: [Classical.choice]
@@ -525,6 +549,7 @@
 'CharacterizationsChecks.Context.closeIntent' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.Context.closeExtent_closed' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.Context.closeIntent_closed' depends on axioms: [Classical.choice]
+'CharacterizationsChecks.Hom' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.Hom.ext' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.Hom.id' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.Hom.comp' depends on axioms: [Classical.choice]
@@ -548,6 +573,7 @@
 'CharacterizationsChecks.residual_G' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CharacterizationsChecks.residual_F' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CharacterizationsChecks.companion' depends on axioms: [Classical.choice]
+'CharacterizationsChecks.CompletionConditions' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.completion_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CharacterizationsChecks.completion_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CharacterizationsChecks.object_completion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -572,6 +598,7 @@
 'CharacterizationsChecks.set_continuity_completion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CharacterizationsChecks.Context.Extent' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.Context.Intent' depends on axioms: [Classical.choice]
+'CharacterizationsChecks.Context.Concept' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.Context.toConcept' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.Context.toExtent' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.Context.toExtent_toConcept' depends on axioms: [Classical.choice]
@@ -584,6 +611,7 @@
 'CharacterizationsChecks.adjunction_preservesMeets' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.concept_right_preservesMeets' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CharacterizationsChecks.concept_incidence' depends on axioms: [propext, Classical.choice]
+'CharacterizationsChecks.Context' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.Context.F' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.Context.G' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.Context.c' depends on axioms: [Classical.choice]
@@ -608,9 +636,13 @@
 'CharacterizationsChecks.infomorphism_attribute_continuous' depends on axioms: [propext, Classical.choice]
 'CharacterizationsChecks.normalized_mono' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.normalized_invariant' depends on axioms: [propext, Classical.choice]
+'CharacterizationsChecks.Sup' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.sup_congr' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.sup_principal' depends on axioms: [Classical.choice]
+'CharacterizationsChecks.Closure' does not depend on any axioms
 'CharacterizationsChecks.Closure.le_closed_iff' does not depend on any axioms
+'CharacterizationsChecks.Closed' does not depend on any axioms
+'CharacterizationsChecks.closedCompleteLattice' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.image' does not depend on any axioms
 'CharacterizationsChecks.PreservesJoins' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.Adjunction' does not depend on any axioms
@@ -627,6 +659,7 @@
 'CharacterizationsChecks.Context.concept_c' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.Context.concept_d' depends on axioms: [Classical.choice]
 'CharacterizationsChecks.Hom.kernelSetoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CharacterizationsChecks.Hom.QHom' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CharacterizationsChecks.Hom.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CharacterizationsChecks.Hom.quotientMap' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CharacterizationsChecks.Hom.quotientLift' depends on axioms: [propext, Classical.choice, Quot.sound]

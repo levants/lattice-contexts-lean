@@ -41,6 +41,8 @@ def digest(text: str) -> str:
 
 def main() -> None:
     """Check all coverage contracts and generate the linked result table."""
+    if not __debug__:
+        raise RuntimeError("Run without -O so the coverage checks are active.")
     project = Path(__file__).resolve().parent
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -141,6 +143,14 @@ def main() -> None:
     if not aux_path.exists():
         parser.error("Compile the selected manuscript to generate its .aux.")
     aux = aux_path.read_text()
+    # A stale or incomplete auxiliary file must not silently drop a number.
+    compiled = dict(re.findall(r"\\newlabel\{([^}]+)\}\{\{([^}]+)\}", aux))
+    required = {i["label"] for i in units if i["scope"] == "active"}
+    required.update(i["label"] for i in manifest["supplementary"]
+                    if "label" in i)
+    missing = required - compiled.keys()
+    if missing:
+        parser.error(f"Missing compiled labels: {sorted(missing)}")
     lines = [
         "# Complete result correspondence", "",
         f"Active manuscript: {len(active_results)} results, "
@@ -163,15 +173,12 @@ def main() -> None:
                 "| --- | --- | --- |",
             ]
         entry = entries[item["label"]]
-        number = re.search(
-            r"\\newlabel\{" + re.escape(item["label"])
-            + r"\}\{\{([^}]+)\}", aux
-        )
+        number = compiled.get(item["label"])
         title = item["kind"].capitalize()
         if item["scope"] == "deferred":
             title += " `" + item["label"] + "`"
         if number:
-            title += " " + number.group(1)
+            title += " " + number
         elif entry.get("number"):
             title += " " + entry["number"]
         location = f"{item['file']}:{item['line']}"

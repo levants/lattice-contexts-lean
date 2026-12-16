@@ -1,8 +1,8 @@
 {
   "root_module": "BondChecksFactorization",
-  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
-  "theorem_count": 415,
-  "audited_declaration_count": 646,
+  "lean_version": "Lean (version 4.37.0, arm64-apple-darwin24.6.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)",
+  "theorem_count": 416,
+  "audited_declaration_count": 679,
   "theorems": [
     {
       "name": "BondChecks.Bond.ext",
@@ -407,70 +407,76 @@
       "line": 29
     },
     {
+      "name": "BondChecks.DirectImages.onSets_eq_image_iff",
+      "kind": "theorem",
+      "file": "BondChecksCarrierModels.lean",
+      "line": 54
+    },
+    {
       "name": "BondChecks.DirectImages.lift_iff",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 50
+      "line": 67
     },
     {
       "name": "BondChecks.DirectImages.recovered_lift",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 69
+      "line": 88
     },
     {
       "name": "BondChecks.DirectImages.represented_iff",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 84
+      "line": 103
     },
     {
       "name": "BondChecks.Bond.closed_object_fiber",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 114
+      "line": 133
     },
     {
       "name": "BondChecks.Bond.closed_attribute_fiber",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 124
+      "line": 143
     },
     {
       "name": "BondChecks.PolarityFactors.through_polarity",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 149
+      "line": 168
     },
     {
       "name": "BondChecks.PolarityFactors.image_comparison",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 156
+      "line": 175
     },
     {
       "name": "BondChecks.PolarityFactors.left_unit_incidence",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 176
+      "line": 195
     },
     {
       "name": "BondChecks.PolarityFactors.comparison_equations",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 181
+      "line": 200
     },
     {
       "name": "BondChecks.ImageChecks.Regression.three_image_values",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 209
+      "line": 228
     },
     {
       "name": "BondChecks.ImageChecks.Regression.three_no_object_bijection",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 229
+      "line": 248
     },
     {
       "name": "BondChecks.Categorical.restore_incidence",
@@ -2497,6 +2503,12 @@
   ],
   "declarations": [
     {
+      "name": "BondChecks.Bond",
+      "kind": "definition",
+      "file": "BondChecks.lean",
+      "line": 27
+    },
+    {
       "name": "BondChecks.Bond.ext",
       "kind": "theorem",
       "file": "BondChecks.lean",
@@ -2615,6 +2627,12 @@
       "kind": "theorem",
       "file": "BondChecks.lean",
       "line": 155
+    },
+    {
+      "name": "BondChecks.Info",
+      "kind": "definition",
+      "file": "BondChecks.lean",
+      "line": 176
     },
     {
       "name": "BondChecks.Info.ext",
@@ -2795,6 +2813,12 @@
       "kind": "definition",
       "file": "BondChecks.lean",
       "line": 359
+    },
+    {
+      "name": "BondChecks.Info.QHom",
+      "kind": "definition",
+      "file": "BondChecks.lean",
+      "line": 363
     },
     {
       "name": "BondChecks.Info.quotientToBond",
@@ -3019,106 +3043,130 @@
       "line": 29
     },
     {
+      "name": "BondChecks.DirectImages.onSets",
+      "kind": "definition",
+      "file": "BondChecksCarrierModels.lean",
+      "line": 50
+    },
+    {
+      "name": "BondChecks.DirectImages.onSets_eq_image_iff",
+      "kind": "theorem",
+      "file": "BondChecksCarrierModels.lean",
+      "line": 54
+    },
+    {
       "name": "BondChecks.DirectImages.lift_iff",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 50
+      "line": 67
     },
     {
       "name": "BondChecks.DirectImages.recovered_lift",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 69
+      "line": 88
     },
     {
       "name": "BondChecks.DirectImages.represented_iff",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 84
+      "line": 103
     },
     {
       "name": "BondChecks.Bond.closed_object_fiber",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 114
+      "line": 133
     },
     {
       "name": "BondChecks.Bond.closed_attribute_fiber",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 124
+      "line": 143
     },
     {
       "name": "BondChecks.PolarityFactors.first",
       "kind": "definition",
       "file": "BondChecksCarrierModels.lean",
-      "line": 144
+      "line": 163
     },
     {
       "name": "BondChecks.PolarityFactors.second",
       "kind": "definition",
       "file": "BondChecksCarrierModels.lean",
-      "line": 147
+      "line": 166
     },
     {
       "name": "BondChecks.PolarityFactors.through_polarity",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 149
+      "line": 168
     },
     {
       "name": "BondChecks.PolarityFactors.image_comparison",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 156
+      "line": 175
     },
     {
       "name": "BondChecks.PolarityFactors.toPolarity",
       "kind": "definition",
       "file": "BondChecksCarrierModels.lean",
-      "line": 166
+      "line": 185
     },
     {
       "name": "BondChecks.PolarityFactors.toImage",
       "kind": "definition",
       "file": "BondChecksCarrierModels.lean",
-      "line": 172
+      "line": 191
     },
     {
       "name": "BondChecks.PolarityFactors.left_unit_incidence",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 176
+      "line": 195
     },
     {
       "name": "BondChecks.PolarityFactors.comparison_equations",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 181
+      "line": 200
     },
     {
       "name": "BondChecks.PolarityFactors.polarityIso",
       "kind": "definition",
       "file": "BondChecksCarrierModels.lean",
-      "line": 198
+      "line": 217
     },
     {
       "name": "BondChecks.ImageChecks.Regression.three_image_values",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 209
+      "line": 228
     },
     {
       "name": "BondChecks.ImageChecks.Regression.three_no_object_bijection",
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
-      "line": 229
+      "line": 248
+    },
+    {
+      "name": "BondChecks.Categorical.LatticeContext",
+      "kind": "definition",
+      "file": "BondChecksCategory.lean",
+      "line": 22
     },
     {
       "name": "BondChecks.Categorical.ofContext",
       "kind": "definition",
       "file": "BondChecksCategory.lean",
       "line": 39
+    },
+    {
+      "name": "BondChecks.Categorical.ClassicalContext",
+      "kind": "definition",
+      "file": "BondChecksCategory.lean",
+      "line": 43
     },
     {
       "name": "BondChecks.Categorical.underlyingObject",
@@ -3191,6 +3239,12 @@
       "kind": "definition",
       "file": "BondChecksCategory.lean",
       "line": 125
+    },
+    {
+      "name": "BondChecks.Categorical.PowerContext",
+      "kind": "definition",
+      "file": "BondChecksCategory.lean",
+      "line": 126
     },
     {
       "name": "BondChecks.Categorical.powerInclusion",
@@ -3313,6 +3367,18 @@
       "line": 265
     },
     {
+      "name": "BondChecks.Categorical.FunctionalContext",
+      "kind": "definition",
+      "file": "BondChecksCategory.lean",
+      "line": 275
+    },
+    {
+      "name": "BondChecks.Categorical.ClassicalInfoContext",
+      "kind": "definition",
+      "file": "BondChecksCategory.lean",
+      "line": 286
+    },
+    {
       "name": "BondChecks.Categorical.underlyingInfo",
       "kind": "definition",
       "file": "BondChecksCategory.lean",
@@ -3341,6 +3407,12 @@
       "kind": "definition",
       "file": "BondChecksCategory.lean",
       "line": 324
+    },
+    {
+      "name": "BondChecks.Categorical.PowerInfoContext",
+      "kind": "definition",
+      "file": "BondChecksCategory.lean",
+      "line": 326
     },
     {
       "name": "BondChecks.Categorical.powerInfo",
@@ -3377,6 +3449,12 @@
       "kind": "definition",
       "file": "BondChecksCategory.lean",
       "line": 387
+    },
+    {
+      "name": "BondChecks.Categorical.QuotientContext",
+      "kind": "definition",
+      "file": "BondChecksCategory.lean",
+      "line": 394
     },
     {
       "name": "BondChecks.Categorical.quotientToBond_injective",
@@ -3443,6 +3521,12 @@
       "kind": "definition",
       "file": "BondChecksCategory.lean",
       "line": 508
+    },
+    {
+      "name": "BondChecks.ClassicalBond",
+      "kind": "definition",
+      "file": "BondChecksClassical.lean",
+      "line": 21
     },
     {
       "name": "BondChecks.ClassicalBond.ext",
@@ -3551,6 +3635,12 @@
       "kind": "theorem",
       "file": "BondChecksClassical.lean",
       "line": 140
+    },
+    {
+      "name": "BondChecks.PointInfo",
+      "kind": "definition",
+      "file": "BondChecksClassical.lean",
+      "line": 149
     },
     {
       "name": "BondChecks.PointInfo.ext",
@@ -4099,6 +4189,12 @@
       "line": 149
     },
     {
+      "name": "BondChecks.Categorical.ConceptContext",
+      "kind": "definition",
+      "file": "BondChecksComplete.lean",
+      "line": 151
+    },
+    {
       "name": "BondChecks.Categorical.conceptInfoInclusion",
       "kind": "definition",
       "file": "BondChecksComplete.lean",
@@ -4169,6 +4265,12 @@
       "kind": "definition",
       "file": "BondChecksComplete.lean",
       "line": 228
+    },
+    {
+      "name": "BondChecks.Categorical.ConceptBondContext",
+      "kind": "definition",
+      "file": "BondChecksComplete.lean",
+      "line": 230
     },
     {
       "name": "BondChecks.Categorical.conceptInfoToBond",
@@ -4291,6 +4393,12 @@
       "line": 354
     },
     {
+      "name": "BondChecks.Categorical.NormalContext",
+      "kind": "definition",
+      "file": "BondChecksComplete.lean",
+      "line": 358
+    },
+    {
       "name": "BondChecks.Categorical.normalBonds",
       "kind": "definition",
       "file": "BondChecksComplete.lean",
@@ -4387,6 +4495,12 @@
       "line": 476
     },
     {
+      "name": "BondChecks.Categorical.DualRelations",
+      "kind": "definition",
+      "file": "BondChecksComplete.lean",
+      "line": 481
+    },
+    {
       "name": "BondChecks.Categorical.dualTransposeOrderIso",
       "kind": "definition",
       "file": "BondChecksComplete.lean",
@@ -4433,6 +4547,12 @@
       "kind": "theorem",
       "file": "BondChecksComplete.lean",
       "line": 538
+    },
+    {
+      "name": "BondChecks.Three",
+      "kind": "definition",
+      "file": "BondChecksExamples.lean",
+      "line": 21
     },
     {
       "name": "BondChecks.Three.le",
@@ -4873,6 +4993,12 @@
       "line": 92
     },
     {
+      "name": "BondChecks.Monics.Two",
+      "kind": "definition",
+      "file": "BondChecksMonics.lean",
+      "line": 99
+    },
+    {
       "name": "BondChecks.Monics.Two.le",
       "kind": "definition",
       "file": "BondChecksMonics.lean",
@@ -5113,6 +5239,12 @@
       "line": 142
     },
     {
+      "name": "BondChecks.Revision.SupObject",
+      "kind": "definition",
+      "file": "BondChecksRevision.lean",
+      "line": 159
+    },
+    {
       "name": "BondChecks.Categorical.conceptSup",
       "kind": "definition",
       "file": "BondChecksRevision.lean",
@@ -5129,6 +5261,12 @@
       "kind": "definition",
       "file": "BondChecksRevision.lean",
       "line": 197
+    },
+    {
+      "name": "BondChecks.Categorical.Reversed",
+      "kind": "definition",
+      "file": "BondChecksRevision.lean",
+      "line": 214
     },
     {
       "name": "BondChecks.Categorical.orderConcept",
@@ -5185,6 +5323,12 @@
       "line": 261
     },
     {
+      "name": "BondChecks.Categorical.JoinContext",
+      "kind": "definition",
+      "file": "BondChecksRevision.lean",
+      "line": 266
+    },
+    {
       "name": "BondChecks.Categorical.joinTerminal",
       "kind": "definition",
       "file": "BondChecksRevision.lean",
@@ -5225,6 +5369,12 @@
       "kind": "theorem",
       "file": "BondChecksSubcontexts.lean",
       "line": 30
+    },
+    {
+      "name": "BondChecks.Subcontexts.FixedSublattice",
+      "kind": "definition",
+      "file": "BondChecksSubcontexts.lean",
+      "line": 36
     },
     {
       "name": "BondChecks.Subcontexts.FixedSublattice.Carrier",
@@ -5647,6 +5797,12 @@
       "line": 60
     },
     {
+      "name": "CharacterizationsChecks.Hom",
+      "kind": "definition",
+      "file": "CharacterizationsChecks/Category.lean",
+      "line": 66
+    },
+    {
       "name": "CharacterizationsChecks.Hom.ext",
       "kind": "theorem",
       "file": "CharacterizationsChecks/Category.lean",
@@ -5783,6 +5939,12 @@
       "kind": "definition",
       "file": "CharacterizationsChecks/Completion.lean",
       "line": 33
+    },
+    {
+      "name": "CharacterizationsChecks.CompletionConditions",
+      "kind": "definition",
+      "file": "CharacterizationsChecks/Completion.lean",
+      "line": 37
     },
     {
       "name": "CharacterizationsChecks.completion_necessary",
@@ -5929,6 +6091,12 @@
       "line": 29
     },
     {
+      "name": "CharacterizationsChecks.Context.Concept",
+      "kind": "definition",
+      "file": "CharacterizationsChecks/Concepts.lean",
+      "line": 38
+    },
+    {
       "name": "CharacterizationsChecks.Context.toConcept",
       "kind": "definition",
       "file": "CharacterizationsChecks/Concepts.lean",
@@ -5999,6 +6167,12 @@
       "kind": "theorem",
       "file": "CharacterizationsChecks/Concepts.lean",
       "line": 120
+    },
+    {
+      "name": "CharacterizationsChecks.Context",
+      "kind": "definition",
+      "file": "CharacterizationsChecks/Context.lean",
+      "line": 21
     },
     {
       "name": "CharacterizationsChecks.Context.F",
@@ -6145,6 +6319,12 @@
       "line": 146
     },
     {
+      "name": "CharacterizationsChecks.Sup",
+      "kind": "definition",
+      "file": "CharacterizationsChecks/Order.lean",
+      "line": 21
+    },
+    {
       "name": "CharacterizationsChecks.sup_congr",
       "kind": "theorem",
       "file": "CharacterizationsChecks/Order.lean",
@@ -6157,10 +6337,28 @@
       "line": 29
     },
     {
+      "name": "CharacterizationsChecks.Closure",
+      "kind": "definition",
+      "file": "CharacterizationsChecks/Order.lean",
+      "line": 34
+    },
+    {
       "name": "CharacterizationsChecks.Closure.le_closed_iff",
       "kind": "theorem",
       "file": "CharacterizationsChecks/Order.lean",
       "line": 39
+    },
+    {
+      "name": "CharacterizationsChecks.Closed",
+      "kind": "definition",
+      "file": "CharacterizationsChecks/Order.lean",
+      "line": 49
+    },
+    {
+      "name": "CharacterizationsChecks.closedCompleteLattice",
+      "kind": "definition",
+      "file": "CharacterizationsChecks/Order.lean",
+      "line": 58
     },
     {
       "name": "CharacterizationsChecks.image",
@@ -6257,6 +6455,12 @@
       "kind": "definition",
       "file": "CharacterizationsChecks/Quotient.lean",
       "line": 51
+    },
+    {
+      "name": "CharacterizationsChecks.Hom.QHom",
+      "kind": "definition",
+      "file": "CharacterizationsChecks/Quotient.lean",
+      "line": 59
     },
     {
       "name": "CharacterizationsChecks.Hom.quotient",
@@ -6374,6 +6578,9 @@
     }
   ],
   "axioms": {
+    "BondChecks.Bond": [
+      "Classical.choice"
+    ],
     "BondChecks.Bond.ext": [
       "propext",
       "Classical.choice",
@@ -6448,6 +6655,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "BondChecks.Info": [
+      "Classical.choice"
     ],
     "BondChecks.Info.ext": [
       "Classical.choice"
@@ -6566,6 +6776,9 @@
       "Quot.sound"
     ],
     "BondChecks.Info.bondSetoid": [
+      "Classical.choice"
+    ],
+    "BondChecks.Info.QHom": [
       "Classical.choice"
     ],
     "BondChecks.Info.quotientToBond": [
@@ -6740,6 +6953,11 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BondChecks.DirectImages.onSets": [],
+    "BondChecks.DirectImages.onSets_eq_image_iff": [
+      "propext",
+      "Quot.sound"
+    ],
     "BondChecks.DirectImages.lift_iff": [
       "propext",
       "Classical.choice",
@@ -6812,9 +7030,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BondChecks.Categorical.LatticeContext": [
+      "Classical.choice"
+    ],
     "BondChecks.Categorical.ofContext": [
       "Classical.choice"
     ],
+    "BondChecks.Categorical.ClassicalContext": [],
     "BondChecks.Categorical.underlyingObject": [
       "Classical.choice"
     ],
@@ -6869,6 +7091,11 @@
       "Quot.sound"
     ],
     "BondChecks.Categorical.powerProperty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.Categorical.PowerContext": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -6973,6 +7200,10 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BondChecks.Categorical.FunctionalContext": [
+      "Classical.choice"
+    ],
+    "BondChecks.Categorical.ClassicalInfoContext": [],
     "BondChecks.Categorical.underlyingInfo": [
       "Classical.choice"
     ],
@@ -6990,6 +7221,11 @@
       "Quot.sound"
     ],
     "BondChecks.Categorical.powerInfoProperty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.Categorical.PowerInfoContext": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -7018,6 +7254,9 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "BondChecks.Categorical.QuotientContext": [
+      "Classical.choice"
     ],
     "BondChecks.Categorical.quotientToBond_injective": [
       "propext",
@@ -7070,6 +7309,11 @@
       "Quot.sound"
     ],
     "BondChecks.Categorical.classicalToPowerFullyFaithful": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.ClassicalBond": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -7164,6 +7408,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BondChecks.PointInfo": [],
     "BondChecks.PointInfo.ext": [],
     "BondChecks.PointInfo.id": [],
     "BondChecks.PointInfo.comp": [],
@@ -7558,6 +7803,9 @@
     "BondChecks.Categorical.conceptClosed": [
       "Classical.choice"
     ],
+    "BondChecks.Categorical.ConceptContext": [
+      "Classical.choice"
+    ],
     "BondChecks.Categorical.conceptInfoInclusion": [
       "propext",
       "Classical.choice"
@@ -7613,6 +7861,11 @@
       "Quot.sound"
     ],
     "BondChecks.Categorical.closedBondProperty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.Categorical.ConceptBondContext": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -7712,6 +7965,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BondChecks.Categorical.NormalContext": [
+      "Classical.choice"
+    ],
     "BondChecks.Categorical.normalBonds": [
       "propext",
       "Classical.choice",
@@ -7775,6 +8031,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BondChecks.Categorical.DualRelations": [
+      "Classical.choice"
+    ],
     "BondChecks.Categorical.dualTransposeOrderIso": [
       "propext",
       "Classical.choice",
@@ -7806,8 +8065,10 @@
       "propext",
       "Classical.choice"
     ],
+    "BondChecks.Three": [],
     "BondChecks.Three.le": [
-      "propext"
+      "propext",
+      "Classical.choice"
     ],
     "BondChecks.Three.joinSet": [
       "propext",
@@ -8102,6 +8363,7 @@
     "BondChecks.Monics.F_bottom": [
       "Classical.choice"
     ],
+    "BondChecks.Monics.Two": [],
     "BondChecks.Monics.Two.le": [],
     "BondChecks.Monics.Two.bot_le": [
       "propext"
@@ -8277,6 +8539,7 @@
     "BondChecks.Revision.preservesJoins_comp": [
       "Classical.choice"
     ],
+    "BondChecks.Revision.SupObject": [],
     "BondChecks.Categorical.conceptSup": [
       "propext",
       "Classical.choice"
@@ -8290,6 +8553,7 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BondChecks.Categorical.Reversed": [],
     "BondChecks.Categorical.orderConcept": [
       "propext",
       "Classical.choice"
@@ -8331,6 +8595,9 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BondChecks.Categorical.JoinContext": [
+      "Classical.choice"
+    ],
     "BondChecks.Categorical.joinTerminal": [
       "propext",
       "Classical.choice",
@@ -8358,6 +8625,9 @@
       "Classical.choice"
     ],
     "BondChecks.Subcontexts.le_inf": [
+      "Classical.choice"
+    ],
+    "BondChecks.Subcontexts.FixedSublattice": [
       "Classical.choice"
     ],
     "BondChecks.Subcontexts.FixedSublattice.Carrier": [
@@ -8631,6 +8901,9 @@
     "CharacterizationsChecks.Context.closeIntent_closed": [
       "Classical.choice"
     ],
+    "CharacterizationsChecks.Hom": [
+      "Classical.choice"
+    ],
     "CharacterizationsChecks.Hom.ext": [
       "Classical.choice"
     ],
@@ -8723,6 +8996,9 @@
       "Quot.sound"
     ],
     "CharacterizationsChecks.companion": [
+      "Classical.choice"
+    ],
+    "CharacterizationsChecks.CompletionConditions": [
       "Classical.choice"
     ],
     "CharacterizationsChecks.completion_necessary": [
@@ -8828,6 +9104,9 @@
     "CharacterizationsChecks.Context.Intent": [
       "Classical.choice"
     ],
+    "CharacterizationsChecks.Context.Concept": [
+      "Classical.choice"
+    ],
     "CharacterizationsChecks.Context.toConcept": [
       "Classical.choice"
     ],
@@ -8869,6 +9148,9 @@
     ],
     "CharacterizationsChecks.concept_incidence": [
       "propext",
+      "Classical.choice"
+    ],
+    "CharacterizationsChecks.Context": [
       "Classical.choice"
     ],
     "CharacterizationsChecks.Context.F": [
@@ -8950,13 +9232,21 @@
       "propext",
       "Classical.choice"
     ],
+    "CharacterizationsChecks.Sup": [
+      "Classical.choice"
+    ],
     "CharacterizationsChecks.sup_congr": [
       "Classical.choice"
     ],
     "CharacterizationsChecks.sup_principal": [
       "Classical.choice"
     ],
+    "CharacterizationsChecks.Closure": [],
     "CharacterizationsChecks.Closure.le_closed_iff": [],
+    "CharacterizationsChecks.Closed": [],
+    "CharacterizationsChecks.closedCompleteLattice": [
+      "Classical.choice"
+    ],
     "CharacterizationsChecks.image": [],
     "CharacterizationsChecks.PreservesJoins": [
       "Classical.choice"
@@ -8997,6 +9287,11 @@
       "Classical.choice"
     ],
     "CharacterizationsChecks.Hom.kernelSetoid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CharacterizationsChecks.Hom.QHom": [
       "propext",
       "Classical.choice",
       "Quot.sound"
@@ -9107,15 +9402,15 @@
   "kernel_replay_is_independent_implementation": false,
   "source_scan_passed": true,
   "mathlib_dependency": true,
-  "mathlib_version": "v4.35.0",
-  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "mathlib_version": "v4.37.0",
+  "mathlib_revision": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
   "sources_sha256": {
     "BondChecks.lean": "9cec08ee9cc8f1180d31ea3665de71260264833ec1105cd618cbcc0b646f3f72",
     "BondChecksBalanced.lean": "832e1e257a7d720aae592378f486d0aac36d7dae131b82bc9307b502228d741b",
-    "BondChecksCarrierModels.lean": "80739f8323165f06deefd69a98d86b855a3523b7af7d0d5447b5712a28290d3b",
+    "BondChecksCarrierModels.lean": "9238d794492cc9ac9234b6586cb31a499c4e8b724f6bef5da5de8a07bc909136",
     "BondChecksCategory.lean": "6b41ce0f0b4b3f3501d65b4ee433bf1a28a1881e217aa887c7f629ad8295bf4d",
     "BondChecksClassical.lean": "fb4011bba6bc5a3f49ac06ccceed7ff05f16bf6db83e81f0f0a6f54641570959",
-    "BondChecksComparison.lean": "8b2ab0871507a919a84b31630bea146b1e6f21c5dd09e3a71a19f51fe0e22a8c",
+    "BondChecksComparison.lean": "a6662a3812d43c291e730f1438b812c17b19fda2c398813a7a25092c7f08113d",
     "BondChecksComplete.lean": "8d3c2c9d9495b6c6a2a79b8fd0f43be817744bb036293bf384b5499c3e52e00a",
     "BondChecksExamples.lean": "8126b720404e0e20258cd1e6ec930a7f6a545841c2f212f73d5cf2ef8df269da",
     "BondChecksFactorization.lean": "ff80886de0f07bf69ba7b1c759f4d134d501fb398d2d576770a9828ae8ab27ec",
@@ -9130,10 +9425,10 @@
     "CharacterizationsChecks/Context.lean": "c4dff59344c49e2f9fa64f6932130d619168d11c4650f8c609398d25b1859688",
     "CharacterizationsChecks/Order.lean": "b0430f90570fd7c8c26b2e19d7813231b3234d1a909303a44d5a4f103376aea3",
     "CharacterizationsChecks/Quotient.lean": "c88fd2422fb0ae7b9ac06c43b3b6583a392376abe4374024e9e5c89fc62d5857",
-    "AxiomAudit.lean": "4f80fceb1ff66bb9de34a785536eacd3c83640255859e316a11972d05d5db105",
-    "lakefile.toml": "0905b11e569533393ea1828c8dc34a7c4b040662e971694be2b4c89ae91b3427",
-    "lake-manifest.json": "823baa6abe4e531ad15bbc334db5be27d781d4146bfd124aea207446000514e5",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    "AxiomAudit.lean": "af783899543b8f84fba7889161d69a16c153520abb334e396b51177d472a9f0e",
+    "lakefile.toml": "b74e6d4687cc5b00a4c8085861a590110eb145637f1b402af7a63813a874447a",
+    "lake-manifest.json": "1b34dd39b032e0a66a06a0baa38eaa3dd6ae6bf045199f7ded253bebd426fcae",
+    "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"
   },
   "scope_warning": "See COVERAGE.md. Theorem count includes helper lemmas; it is not the number of manuscript proofs. Successful elaboration does not mechanically certify the human correspondence between LaTeX and Lean."
 }

@@ -751,9 +751,13 @@
       "topic": "Composition equivalences in equation categories:eq:equiv-notions-composition"
     },
     {
-      "topic": "Recognition of a specified functional pair as a direct-image lift",
+      "label": "powerfunctors:subsec:power-context-infomorphisms",
+      "topic": "Section 6.2, final paragraph. Recognition of a specified functional pair as a direct-image lift",
       "declarations": [
+        "BondChecks.DirectImages.PointGenerated",
         "BondChecks.DirectImages.pointGenerated_iff",
+        "BondChecks.DirectImages.onSets",
+        "BondChecks.DirectImages.onSets_eq_image_iff",
         "BondChecks.DirectImages.lift_iff"
       ]
     },

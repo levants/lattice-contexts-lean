@@ -46,24 +46,43 @@ theorem pointGenerated_iff {A : Type u} {B : Type v} (H : Set A → Set B) :
     · intro a
       exact ⟨f a, Set.image_singleton⟩
 
+/-- Lift a predicate-level powerset map to Mathlib sets. -/
+abbrev onSets {A : Type u} {B : Type v} (H : (A → Prop) → B → Prop) (S : Set A) : Set B :=
+  Set.ofPred (H (· ∈ S))
+
+/-- In §6 the direct image on sets and the predicate image describe the same map. -/
+theorem onSets_eq_image_iff {A : Type u} {B : Type v} (H : (A → Prop) → B → Prop) (f : A → B) :
+    onSets H = Set.image f ↔ H = image f := by
+  constructor
+  · intro h
+    funext P b
+    change (b ∈ onSets H (Set.ofPred P)) = _
+    rw [h]
+    rfl
+  · rintro rfl
+    ext S b
+    rfl
+
 /-- The incidence law on singleton rectangles supplies the point infomorphism. -/
 theorem lift_iff {X : Type u} {U : Type v} {Y : Type w} {V : Type z}
     {M : X → U → Prop} {N : Y → V → Prop} (h : Info (power M) (power N)) :
-    (∃ a : PointInfo M N, a.lift = h) ↔ PointGenerated h.obj ∧ PointGenerated h.attr := by
+    (∃ a : PointInfo M N, a.lift = h) ↔
+      PointGenerated (onSets h.obj) ∧ PointGenerated (onSets h.attr) := by
   constructor
   · rintro ⟨a, rfl⟩
-    exact ⟨(pointGenerated_iff _).mpr ⟨a.obj, rfl⟩, (pointGenerated_iff _).mpr ⟨a.attr, rfl⟩⟩
+    exact ⟨(pointGenerated_iff _).mpr ⟨a.obj, (onSets_eq_image_iff _ _).mpr rfl⟩,
+      (pointGenerated_iff _).mpr ⟨a.attr, (onSets_eq_image_iff _ _).mpr rfl⟩⟩
   · rintro ⟨ho, ha⟩
     obtain ⟨f, hf⟩ := (pointGenerated_iff _).mp ho
     obtain ⟨g, hg⟩ := (pointGenerated_iff _).mp ha
+    have hfo := (onSets_eq_image_iff h.obj f).mp hf
+    have hga := (onSets_eq_image_iff h.attr g).mp hg
+    -- Restrict the power-context incidence law to the rectangle {x} × {t}.
     have law (x : X) (t : V) : M x (g t) ↔ N (f x) t := by
-      have singletonLaw := h.law ({x} : Set X) ({t} : Set V)
-      rw [hf, hg] at singletonLaw
-      rw [Set.image_singleton, Set.image_singleton] at singletonLaw
-      change (∀ a, a = x → ∀ b, b = g t → M a b) ↔
-        (∀ a, a = f x → ∀ b, b = t → N a b) at singletonLaw
-      simpa using singletonLaw
-    exact ⟨⟨f, g, law⟩, Info.ext hf.symm hg.symm⟩
+      have singletonLaw := h.law (fun a ↦ a = x) (fun b ↦ b = t)
+      rw [hfo, hga] at singletonLaw
+      simpa [power, image, eq_comm] using singletonLaw
+    exact ⟨⟨f, g, law⟩, Info.ext hfo.symm hga.symm⟩
 
 /-- Singleton recovery reads the incidence of the underlying point map. -/
 theorem recovered_lift {X : Type u} {U : Type v} {Y : Type w} {V : Type z}

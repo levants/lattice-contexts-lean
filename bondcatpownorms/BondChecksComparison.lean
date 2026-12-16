@@ -1,7 +1,7 @@
 module
 
 public import BondChecks
-public import Std.Internal.Order.PropLattice
+public import Std.Internal.Order.Prop
 
 /-!
 # Principal ideals, rectangle lifts, and power comparison bonds

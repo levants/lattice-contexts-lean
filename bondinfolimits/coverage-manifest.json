@@ -85,7 +85,13 @@
     "label": "prop:equalizing-bond",
     "status": "checked",
     "declarations": [
-      "LimitsChecks.equalizer_equalizes"
+      "LimitsChecks.equalizer_equalizes",
+      "LimitsChecks.restricted",
+      "LimitsChecks.restricted_F",
+      "LimitsChecks.restricted_c",
+      "LimitsChecks.inclusion",
+      "LimitsChecks.inclusion_postcompose",
+      "LimitsChecks.inclusion_cancel"
     ],
     "note": "Actual restriction inclusion equalizes."
   },
@@ -170,7 +176,11 @@
     "status": "checked",
     "declarations": [
       "LimitsChecks.Categorical.supEquivalence",
-      "LimitsChecks.Categorical.supEquivalence_map"
+      "LimitsChecks.Categorical.supEquivalence_map",
+      "LimitsChecks.bondLeft_id",
+      "LimitsChecks.bondLeft_comp",
+      "LimitsChecks.sup_roundtrip",
+      "LimitsChecks.bond_roundtrip"
     ],
     "note": "Bundled Mathlib equivalence with units, counits, and essential surjectivity; map is the paper's closed-extent formula."
   },
@@ -353,6 +363,29 @@
       "LimitsChecks.UnrestrictedEqualizers.atomIsLimit"
     ],
     "note": "All four conditions, universal property for every realization, inherited joins, injective target and the two-atom example."
+  },
+  {
+    "label": "prop:chu-equalizer",
+    "status": "checked",
+    "declarations": [
+      "LimitsChecks.Chu.ClosedSections",
+      "LimitsChecks.Chu.realization",
+      "LimitsChecks.Chu.rowIntersections",
+      "LimitsChecks.Chu.image_iff",
+      "LimitsChecks.Chu.sections",
+      "LimitsChecks.Chu.forgetOrders",
+      "LimitsChecks.Chu.fullyFaithful",
+      "LimitsChecks.Chu.equivalence",
+      "LimitsChecks.Chu.space",
+      "LimitsChecks.Chu.arrow",
+      "LimitsChecks.Chu.chuFork",
+      "LimitsChecks.Chu.chuLift",
+      "LimitsChecks.Chu.chuLimit",
+      "LimitsChecks.Chu.rows_iff",
+      "LimitsChecks.Chu.exists_iff",
+      "LimitsChecks.Chu.preserves"
+    ],
+    "note": "Equivalence onto the full subcategory defined by intersections, the ambient Chu limit, its realizability criterion and preservation of every existing equalizer."
   },
   {
     "label": "prop:object-join-equalizers",

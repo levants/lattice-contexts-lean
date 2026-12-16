@@ -6,3 +6,4 @@ public import LimitsChecks.EqualizerCriterion
 public import LimitsChecks.FixedTarget
 public import LimitsChecks.WideProducts
 public import LimitsChecks.WidePreservation
+public import LimitsChecks.ChuEqualizer

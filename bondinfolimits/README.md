@@ -1,7 +1,7 @@
 # Limits and Colimits of Lattice-Theoretic Contexts: Bonds and Infomorphisms
 
 Lean supplement for Levan Tsinadze's manuscript. Release
-[bondinfolimits-v1.1](https://github.com/levants/lattice-contexts-lean/tree/bondinfolimits-v1.1/bondinfolimits).
+[bondinfolimits-v1.2](https://github.com/levants/lattice-contexts-lean/tree/bondinfolimits-v1.2/bondinfolimits).
 
 Use the project directory, Lean and Mathlib 4.37.0, and Ruby with its
 standard library. Lake retrieves the pinned dependencies on first use.
@@ -13,7 +13,7 @@ ruby audit.rb
 ```
 
 The first command fetches the Mathlib cache and is optional. The audit
-builds the root, checks all 49 formal units in `coverage-manifest.json`,
+builds the root, checks all 50 formal units in `coverage-manifest.json`,
 regenerates `AxiomAudit.lean`, prints transitive axiom dependencies, and
 runs `lake env leanchecker --fresh --verbose LimitsChecks`. It regenerates
 `formalization-checks.json` and three local logs. No LaTeX tree is needed.
@@ -55,6 +55,7 @@ See `provenance.json` for individual GitHub paths and checked SHA-256 hashes.
 | `QuotientColumns` | Complete orders on fibers |
 | `UnrestrictedEqualizers` | Set quotient and inherited object joins |
 | `EqualizerCriterion` | Arbitrary realizations, equivalent criteria and atoms |
+| `ChuEqualizer` | Full subcategory, ambient equalizer, realization and preservation |
 | `RowSeparation` | Forced joins and free power-set tests |
 | `WideEqualizers` | Internal equalizers, maximality and dual rigidity |
 | `WideProducts` | One-sided products and coproducts, maximality, binary obstructions and completeness rigidity |

@@ -1,6 +1,6 @@
 # Scope of the Lean verification
 
-All **49 active formal statements** have `checked` entries in
+All **50 active formal statements** have `checked` entries in
 `coverage-manifest.json`. The manifest is checked against the active
 LaTeX input tree and against the actual Lean declarations.
 
@@ -102,6 +102,11 @@ conditions are indexed by agreement points, allowing repetitions
 and the empty family. The closed join is the closure of the ambient
 join. The `realizedIsLimit` construction applies to every such order.
 
+For Proposition 12.7, `ChuEqualizer` proves the equivalence with the full
+subcategory of spaces with intersection-closed rows and columns. The fork
+`chuFork` is limiting against all Chu spaces. Theorems `exists_iff` and
+`preserves` compare this limit with the internal universal property.
+
 ## Intermediate subcategories and separated targets
 
 The new results use the namespace `LimitsChecks.Boundary`. The status
@@ -154,7 +159,7 @@ of each label and the full declaration names are in `coverage-manifest.json`.
   uses the canonical context on a singleton powerset. Its opposite
   attribute chain gives the same incidence as the two-point test.
   `emptyDifference` checks the discrepancy before normalization.
-- In Section 16, `normalizedJoin`, `rangeSubsets` and `canonicalTest`
+- In Section 15.4, `normalizedJoin`, `rangeSubsets` and `canonicalTest`
   test both images in their ambient orders.
 
 ## Trust and interpretation

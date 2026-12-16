@@ -20,16 +20,20 @@ import LimitsChecks
 #check LimitsChecks.product_unique
 #check LimitsChecks.bond_product
 #check LimitsChecks.equalizer_equalizes
+#check LimitsChecks.restricted
+#check LimitsChecks.restricted_F
+#check LimitsChecks.restricted_c
+#check LimitsChecks.inclusion
+#check LimitsChecks.inclusion_postcompose
+#check LimitsChecks.inclusion_cancel
 #check LimitsChecks.restricted_G_le
 #check LimitsChecks.restricted_G_eq_iff
 #check LimitsChecks.equalizerLift
 #check LimitsChecks.equalizer_factorization
-#check LimitsChecks.inclusion_cancel
 #check LimitsChecks.bond_equalizer
 #check LimitsChecks.Categorical.productIsLimit
 #check LimitsChecks.Categorical.equalizerIsLimit
 #check LimitsChecks.Categorical.bondComplete
-#check LimitsChecks.restricted_c
 #check LimitsChecks.restricted_canonical_iso
 #check LimitsChecks.bondLeft_joins
 #check LimitsChecks.bond_adjunction
@@ -41,6 +45,7 @@ import LimitsChecks
 #check LimitsChecks.bondLeft_comp
 #check LimitsChecks.Categorical.supEquivalence
 #check LimitsChecks.Categorical.supEquivalence_map
+#check LimitsChecks.bondLeft_id
 #check LimitsChecks.bond_coproduct
 #check LimitsChecks.Categorical.bondCocomplete
 #check LimitsChecks.combinedInfo
@@ -100,6 +105,22 @@ import LimitsChecks
 #check LimitsChecks.UnrestrictedEqualizers.hasEqualizerOfInjective
 #check LimitsChecks.UnrestrictedEqualizers.atomEquiv
 #check LimitsChecks.UnrestrictedEqualizers.atomIsLimit
+#check LimitsChecks.Chu.ClosedSections
+#check LimitsChecks.Chu.realization
+#check LimitsChecks.Chu.rowIntersections
+#check LimitsChecks.Chu.image_iff
+#check LimitsChecks.Chu.sections
+#check LimitsChecks.Chu.forgetOrders
+#check LimitsChecks.Chu.fullyFaithful
+#check LimitsChecks.Chu.equivalence
+#check LimitsChecks.Chu.space
+#check LimitsChecks.Chu.arrow
+#check LimitsChecks.Chu.chuFork
+#check LimitsChecks.Chu.chuLift
+#check LimitsChecks.Chu.chuLimit
+#check LimitsChecks.Chu.rows_iff
+#check LimitsChecks.Chu.exists_iff
+#check LimitsChecks.Chu.preserves
 #check LimitsChecks.Boundary.objSide
 #check LimitsChecks.Boundary.attrSide
 #check LimitsChecks.Boundary.both
@@ -219,6 +240,22 @@ import LimitsChecks
 #print axioms LimitsChecks.Categorical.quotientCocomplete
 #print axioms LimitsChecks.Categorical.supEquivalence
 #print axioms LimitsChecks.Categorical.supEquivalence_map
+#print axioms LimitsChecks.Chu.ClosedSections
+#print axioms LimitsChecks.Chu.realization
+#print axioms LimitsChecks.Chu.rowIntersections
+#print axioms LimitsChecks.Chu.image_iff
+#print axioms LimitsChecks.Chu.sections
+#print axioms LimitsChecks.Chu.forgetOrders
+#print axioms LimitsChecks.Chu.fullyFaithful
+#print axioms LimitsChecks.Chu.equivalence
+#print axioms LimitsChecks.Chu.space
+#print axioms LimitsChecks.Chu.arrow
+#print axioms LimitsChecks.Chu.chuFork
+#print axioms LimitsChecks.Chu.chuLift
+#print axioms LimitsChecks.Chu.chuLimit
+#print axioms LimitsChecks.Chu.rows_iff
+#print axioms LimitsChecks.Chu.exists_iff
+#print axioms LimitsChecks.Chu.preserves
 #print axioms LimitsChecks.evaluation_joins
 #print axioms LimitsChecks.combinedInfo_joins
 #print axioms LimitsChecks.functional_product

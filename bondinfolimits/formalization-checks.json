@@ -1,11 +1,11 @@
 {
   "lean_toolchain": "leanprover/lean4:v4.37.0",
-  "active_manuscript_statements": 49,
+  "active_manuscript_statements": 50,
   "coverage_status_counts": {
-    "checked": 49
+    "checked": 50
   },
-  "new_named_declarations_audited": 384,
-  "total_declarations_audited": 389,
+  "new_named_declarations_audited": 400,
+  "total_declarations_audited": 405,
   "dependency_lock_sha256": "b8aa52583f447392d605cff54442df84411612db0b99e121956ff543215ab67f",
   "axioms": [
     "Classical.choice",
@@ -16,6 +16,7 @@
     "LimitsChecks/BondPreservation.lean": "3da048704194e980b3dce3c5f838a79529a2b0c3149921d88359f20918c9f755",
     "LimitsChecks/Canonical.lean": "d15d0fa9ea450391c7fb39df6ee7c509a50c889cfb42097fa7fd6760846dbfc8",
     "LimitsChecks/Categorical.lean": "7a758220e775e77ba456b6ec9735bb861381c31996ae56da8d104ce8916b4e45",
+    "LimitsChecks/ChuEqualizer.lean": "1c5ce28a7c87bbb862bef7d52e53963b15e2283538d206edc5d893f966739bdb",
     "LimitsChecks/Compatibility.lean": "4963585a684ed4e8a9713ddd320b6a31968df21c555af4f4574449608e919436",
     "LimitsChecks/ConceptsAndZero.lean": "c64e8bbb62a8af1f2f5724cdd8dea48cbe6f3c0b72696b8b89c9920e35a67f18",
     "LimitsChecks/EqualizerChain.lean": "6a16cb19a583f5476659927faee8276003b2c1438253db321d5682774a089eb8",
@@ -53,7 +54,7 @@
     "CharacterizationsChecks/Order.lean": "b0430f90570fd7c8c26b2e19d7813231b3234d1a909303a44d5a4f103376aea3",
     "CharacterizationsChecks/Quotient.lean": "c88fd2422fb0ae7b9ac06c43b3b6583a392376abe4374024e9e5c89fc62d5857",
     "CharacterizationsChecks/Concepts.lean": "6a5028bf85b5abef37546611c312c0e1d6e655523c084dda7f397ae4d05d199b",
-    "LimitsChecks.lean": "15b88dc8afa2831dc59f7c33cb55a3bf4e2a159f8380ede6a8ffe2e34126face"
+    "LimitsChecks.lean": "45de801ecfca75e6539a3238b25da3733f3c1901e10801a3a931be027819d631"
   },
   "errors": [
 

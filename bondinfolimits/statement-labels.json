@@ -35,6 +35,7 @@
   "lem:equalizer-quotients:incidence",
   "lem:equalizer-quotients:galois-ideal",
   "thm:equalizer-quotients:equalizer",
+  "prop:chu-equalizer",
   "prop:object-join-equalizers",
   "lem:free-context-family",
   "thm:greatest-equalizer-subcategory",

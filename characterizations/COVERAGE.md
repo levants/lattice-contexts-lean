@@ -1,7 +1,7 @@
 # Manuscript-to-Lean correspondence
 
 This is the manually reviewed correspondence for the current manuscript
-(`characterizations.aux`, numbering checked on 2026-12-12). The formal declarations
+(`characterizations.aux`, numbering checked on 2026-12-16). The formal declarations
 are indexed with file/line references and exact hashes in
 [formalization-checks.json](formalization-checks.json).
 

@@ -1,5 +1,5 @@
 {
-  "lean_version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "lean_version": "Lean (version 4.37.0, arm64-apple-darwin24.6.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)",
   "theorem_count": 342,
   "audited_declaration_count": 529,
   "theorems": [
@@ -5238,6 +5238,7 @@
     "CharacterizationsChecks.infomorphism_composition": [],
     "CharacterizationsChecks.AdditionIncidences.add": [
       "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "CharacterizationsChecks.AdditionIncidences.orderContext": [
@@ -5291,6 +5292,7 @@
     ],
     "CharacterizationsChecks.AdditionIncidences.minimum": [
       "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "CharacterizationsChecks.AdditionIncidences.minimum_no_companion": [
@@ -5361,6 +5363,7 @@
     ],
     "CharacterizationsChecks.AdditionIncidences.maximum": [
       "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "CharacterizationsChecks.AdditionIncidences.maximum_preserves_joins": [
@@ -6342,7 +6345,8 @@
       "Quot.sound"
     ],
     "CharacterizationsChecks.Five.le": [
-      "propext"
+      "propext",
+      "Classical.choice"
     ],
     "CharacterizationsChecks.Five.forall_iff": [],
     "CharacterizationsChecks.Five.joinSet": [
@@ -6361,10 +6365,12 @@
       "Quot.sound"
     ],
     "CharacterizationsChecks.Five.closure": [
-      "propext"
+      "propext",
+      "Classical.choice"
     ],
     "CharacterizationsChecks.Five.closure_laws": [
-      "propext"
+      "propext",
+      "Classical.choice"
     ],
     "CharacterizationsChecks.Five.space": [
       "propext",
@@ -6388,13 +6394,16 @@
       "Quot.sound"
     ],
     "CharacterizationsChecks.Five.f_not_monotone": [
-      "propext"
+      "propext",
+      "Classical.choice"
     ],
     "CharacterizationsChecks.Five.inverse_fiber_p": [
-      "propext"
+      "propext",
+      "Classical.choice"
     ],
     "CharacterizationsChecks.Five.p_not_closed": [
-      "propext"
+      "propext",
+      "Classical.choice"
     ],
     "CharacterizationsChecks.Five.f_not_preservesJoins": [
       "propext",
@@ -6417,7 +6426,8 @@
       "Quot.sound"
     ],
     "CharacterizationsChecks.Five.three_distinct_companions": [
-      "propext"
+      "propext",
+      "Classical.choice"
     ],
     "CharacterizationsChecks.concept_functor_not_faithful": [
       "propext",
@@ -6544,10 +6554,12 @@
       "Quot.sound"
     ],
     "CharacterizationsChecks.FiniteCompletion.ColumnResult.passed": [
-      "propext"
+      "propext",
+      "Classical.choice"
     ],
     "CharacterizationsChecks.FiniteCompletion.passed_iff": [
       "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "CharacterizationsChecks.FiniteCompletion.empty_column_rejected": [
@@ -6579,6 +6591,7 @@
     "CharacterizationsChecks.FiniteCompletion.rowVisits": [],
     "CharacterizationsChecks.FiniteCompletion.rowVisits_bound": [
       "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "CharacterizationsChecks.FiniteCompletion.table_size": [
@@ -6586,7 +6599,8 @@
       "Quot.sound"
     ],
     "CharacterizationsChecks.Independence.Two.le": [
-      "propext"
+      "propext",
+      "Classical.choice"
     ],
     "CharacterizationsChecks.Independence.Two.joinSet": [
       "propext",
@@ -6619,7 +6633,8 @@
       "Quot.sound"
     ],
     "CharacterizationsChecks.Independence.Three.le": [
-      "propext"
+      "propext",
+      "Classical.choice"
     ],
     "CharacterizationsChecks.Independence.Three.joinSet": [
       "propext",
@@ -6637,7 +6652,8 @@
       "Quot.sound"
     ],
     "CharacterizationsChecks.Independence.Three.f": [
-      "propext"
+      "propext",
+      "Classical.choice"
     ],
     "CharacterizationsChecks.Independence.Three.residual_table": [
       "propext",
@@ -6705,6 +6721,7 @@
     ],
     "CharacterizationsChecks.MathlibAlgebra.submodule_adjunction": [
       "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "CharacterizationsChecks.MathlibAlgebra.image_submodule_closed": [
@@ -6729,10 +6746,12 @@
     ],
     "CharacterizationsChecks.MathlibAlgebra.projection_zero_preimage": [
       "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "CharacterizationsChecks.MathlibAlgebra.projection_kernel": [
       "propext",
+      "Classical.choice",
       "Quot.sound"
     ],
     "CharacterizationsChecks.MathlibCategory.ofContext": [
@@ -7401,8 +7420,8 @@
   "kernel_replay_is_independent_implementation": false,
   "source_scan_passed": true,
   "mathlib_dependency": true,
-  "mathlib_version": "v4.36.0",
-  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "mathlib_version": "v4.37.0",
+  "mathlib_revision": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
   "sources_sha256": {
     "CharacterizationsChecks.lean": "b30470aa7266421b62a500acf6220219a74dca347c9b87af64caa7559fde2976",
     "CharacterizationsMathlib.lean": "bcce71e5ad0f925f9516f14d95903e36c616d593bff3b7a0d1c46c440860dd80",
@@ -7441,9 +7460,9 @@
     "CharacterizationsChecks/ThreeChain.lean": "11544a7754e1e4aba29b1a157808feb1a51997d56e914bb228a4b846011b1c85",
     "CharacterizationsChecks/UnderlyingExtents.lean": "49ba98b55edafa3fcde7b7bbb0b945c43bfd7f4786f5166edf6bd10bee320201",
     "AxiomAudit.lean": "5a7dc1c03a309c0ac17ae0d8e4e80316bafe18f209b72d3072fa4ed76dc9759c",
-    "lakefile.toml": "d90e9e8a441b52458372d1454cfcfa6f1276894f73e0e966109ac19fc6f9ec76",
-    "lake-manifest.json": "b14d6260e24625fd81991961bfc2f846ac8aba640de6bb6f1004443182c07d6f",
-    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+    "lakefile.toml": "59dfa1cc57929193ea6adc3cccdee5dc3590d385ef651a7ef1de15404ededc69",
+    "lake-manifest.json": "ffc61907768884a19ca30d93cbef686a3b239439505caa321641c0b76e63f975",
+    "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"
   },
   "scope_warning": "See COVERAGE.md. Theorem count includes helper lemmas; it is not the number of manuscript proofs. Successful elaboration does not mechanically certify the human correspondence between LaTeX and Lean."
 }

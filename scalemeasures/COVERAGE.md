@@ -6,6 +6,12 @@ of one result. Equations sharing a proof are grouped. See also the maps for
 and topology](ScaleChecks/Classical.md) and [products and coproducts](ScaleChecks/Products.md).
 The JSON manifest is the union of all four tables.
 
+In version 1.1 the proof of Theorem 5.3 incorporates the three former
+composition propositions. Equations (5.1)–(5.4) retain their labels.
+The proof uses the same closed residual and the same equivalence on all
+source elements. The identity comparison for two topologies is now
+equation (7.12) in Section 7.4.
+
 | Manuscript locator | Checked declarations |
 | --- | --- |
 | `eq:derivations`, `eq:incidence` | `CharacterizationsChecks.Context`, `CharacterizationsChecks.Context.F`, `CharacterizationsChecks.Context.G`, `CharacterizationsChecks.Context.incidence_iff_le_F`, `CharacterizationsChecks.Context.incidence_iff_le_G`, `CharacterizationsChecks.Context.FGF`, `CharacterizationsChecks.Context.GFG` |
@@ -23,8 +29,8 @@ The JSON manifest is the union of all four tables.
 | `cor:infomorphism-transposed-scale-measure`, `eq:infomorphism-intent-adjunction`, `eq:infomorphism-intent-counit` | `ScaleChecks.both`, `ScaleChecks.three` |
 | `prop:scale-measure-companion`, `eq:canonical-scale-companion` | `ScaleChecks.canonical`, `ScaleChecks.scale_iff_info`, `CharacterizationsChecks.companion_eq_normalization` |
 | `cor:identity-scale-measure`, `eq:identity-scale-closure` | `ScaleChecks.identity_test`, `CharacterizationsChecks.identity_object_completion` |
-| `cat:scale-measure-composition-adjoints`, `eq:composed-closed-equivalence`, `cat:prop:scale-measure-composition-closures`, `eq:composed-residual-closedness` | `ScaleChecks.chain` |
-| `cat:prop:composition-of-adjunctions`, `eq:composite-residual-identity`, `eq:composite-residual-equivalence` | `ScaleChecks.chain_residual`, `ScaleChecks.chain` |
+| Composition proof, `eq:composed-closed-equivalence`, `eq:composed-residual-closedness` | `ScaleChecks.chain` |
+| Composition proof, `eq:composite-residual-identity`, `eq:composite-residual-equivalence` | `ScaleChecks.chain_residual`, `ScaleChecks.chain` |
 | `cat:thm:composition-of-scale-measures`, `cat:prop:identity-mapping`, `eq:extent-preserving-scale-measure` | `ScaleChecks.Scale.comp`, `ScaleChecks.scale_id`, `ScaleChecks.restrict_comp` |
 | `lem:scale-closed-factorization`, `eq:scale-closed-factorization` | `ScaleChecks.factorization`, `ScaleChecks.Scale.norm` |
 | `lem:scale-fiber-realization`, `eq:scale-fiber-context` and independence of fiber orders | `LimitsChecks.QuotientColumns.fiberLattice`, `LimitsChecks.QuotientColumns.classJoin_spec`, `ScaleChecks.fiberOrder`, `ScaleChecks.project_joins`, `ScaleChecks.realized_incidence`, `ScaleChecks.realized_c`, `ScaleChecks.project_top`, `ScaleChecks.realized_extents`, `ScaleChecks.change_order` |

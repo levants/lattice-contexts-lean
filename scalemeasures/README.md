@@ -1,7 +1,10 @@
 # Scale Measures between Lattice-Theoretic Contexts
 
 Lean supplement to *Scale Measures between Lattice-Theoretic Contexts:
-A Closure Characterization* by Levan Tsinadze. Version `scalemeasures-v1.0`.
+Limits and Colimits of Object Maps* by Levan Tsinadze. Version `scalemeasures-v1.1`.
+
+This edition updates the manuscript title and statement map. The Lean
+proofs are unchanged from `scalemeasures-v1.0`.
 
 The [statement map](COVERAGE.md) connects the manuscript to the proofs.
 Start with [Basic](ScaleChecks/Basic.lean) for the definition of a scale

@@ -48,7 +48,7 @@
     [
       "corollary",
       "cor:identity-scale-measure",
-      "be48dbdc0667003338f0af5dad8a880b2aebe9c91032d6f9016d5d2f7f3b7b1c"
+      "30edad52b4e31ecca89380995a88a96a8a92fb782fcba93b4c1274bf59c9ee29"
     ],
     [
       "example",
@@ -59,21 +59,6 @@
       "example",
       "ex:nonmonotone-scale-measure",
       "35df5c732dc856e7bd576cca3b17eac68fea01b180a864f579c2487159b4fd27"
-    ],
-    [
-      "proposition",
-      "cat:scale-measure-composition-adjoints",
-      "2f8e2d6105df6ac46ff480504c523b6103844691dd8a90b0c9b17c260133d151"
-    ],
-    [
-      "proposition",
-      "cat:prop:scale-measure-composition-closures",
-      "02c049e1cd1eb383e954a45f74c20cee27ac69d67df55ed968b2e458e132eea4"
-    ],
-    [
-      "proposition",
-      "cat:prop:composition-of-adjunctions",
-      "34038d73cf0d27a22a673ec250e8f23903e5fa4052d1a4a9bba05e1310cfe6c0"
     ],
     [
       "theorem",
@@ -220,7 +205,6 @@
     "eq:classical-specialization",
     "eq:closure-system-context",
     "eq:closure-space-continuity",
-    "eq:topology-comparison-scale",
     "eq:comparison-powerset-lift",
     "eq:object-component-quotient",
     "eq:classical-concept-context-comparison",
@@ -232,6 +216,7 @@
     "eq:scale-bond-concept-restriction",
     "eq:scale-bond-concept-equivalences",
     "eq:context-category-diagram",
+    "eq:topology-comparison-scale",
     "eq:topological-scale-factorization",
     "eq:scale-closed-factorization",
     "eq:scale-fiber-context",
@@ -247,20 +232,10 @@
     "eq:scale-coequalizer"
   ],
   "mapping": {
-    "cat:prop:composition-of-adjunctions": [
-      "ScaleChecks.chain_residual",
-      "ScaleChecks.chain"
-    ],
     "cat:prop:identity-mapping": [
       "ScaleChecks.Scale.comp",
       "ScaleChecks.scale_id",
       "ScaleChecks.restrict_comp"
-    ],
-    "cat:prop:scale-measure-composition-closures": [
-      "ScaleChecks.chain"
-    ],
-    "cat:scale-measure-composition-adjoints": [
-      "ScaleChecks.chain"
     ],
     "cat:thm:category-of-extent-preserving-scale-measures": [
       "ScaleChecks.Comparison.Bundled.ExactContext",

@@ -1,6 +1,6 @@
 {
   "toolchain": "leanprover/lean4:v4.37.0",
-  "statements": 36,
+  "statements": 33,
   "equations": 63,
   "named_theorems": 225,
   "named_declarations": 315,
@@ -46,7 +46,7 @@
     "ScaleChecks/Products.lean": "e37aca32701a1aafd62a732f83df74afa5205c1b4de311be8fb5a9abb980f30e",
     "ScaleChecks/Realization.lean": "eb546624158c288189e0b684ef40bda1fc085cf7393f2185cda88f7f19814cd9",
     "ScaleChecks/Restriction.lean": "43b936fec72b72b4734383896369b061b7ce060383df671a4c06206f64b5ccec",
-    "coverage-manifest.json": "2521dbb196299ae905337f826b8bdc4214faa0684d267b52c725528e3d650e58",
+    "coverage-manifest.json": "0b846383db094e919f1a3bf8a5637096f6ee6b64f2d7cc8398a99898c38dacbc",
     "lake-manifest.json": "f2b40a4acae0c092262e97902a23bbdfb879977ad512fdb5351c2fd5bfb5b735",
     "lakefile.toml": "37526ad23d20a1d0eb72667271f77f334413b312c5c75ab2e3a878d09e38a82d",
     "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"

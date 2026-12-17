@@ -78,7 +78,7 @@ theorem theta_d (C : ClosureSpace X) (t : C.Attrs) : C.theta.d t = t := by
   exact (congrArg C.theta.F (C.theta_G t)).trans
     ((C.theta_F t.val.val).trans (Dual.ext (Subtype.ext t.val.property)))
 
-/-- Corollary 5.3, generalized to any stated order adjunction. -/
+/-- Corollary 5.1, with an arbitrary order adjunction. -/
 theorem continuous_iff_right_closed (C : ClosureSpace X) (D : ClosureSpace Y)
     {f : X → Y} {h : Y → X} (ha : Adjunction f h) :
     (∀ a, f (C.c a) ⊑ D.c (f a)) ↔ ∀ b, D.c b = b → C.c (h b) = h b := by
@@ -101,7 +101,7 @@ noncomputable def residualAttribute (C : ClosureSpace X) (D : ClosureSpace Y) (f
     ((C.continuous_iff_right_closed D (preservesJoins_adjunction hf)).mp hc)
       t.val.val t.val.property⟩⟩
 
-/-- Proposition 5.2 and the explicit residual formula in Corollary 5.3. -/
+/-- The residual companion for closure systems in Corollary 5.1. -/
 theorem theta_completion (C : ClosureSpace X) (D : ClosureSpace Y) {f : X → Y}
     (hf : PreservesJoins f) (hc : ∀ a, f (C.c a) ⊑ D.c (f a)) :
     IsInfomorphism C.theta D.theta f (C.residualAttribute D f hf hc) := by
@@ -127,7 +127,7 @@ theorem theta_concept_diagonal (C : ClosureSpace X) (a : C.theta.Concept) :
   have hF := congrArg (fun t : C.Attrs ↦ t.val.val) (C.theta_F a.extent)
   exact hF.symm.trans (hf.trans he)
 
-/-- Corollary 5.4, written on the explicitly identified fixed-point carriers. -/
+/-- The adjunction on closed elements following Corollary 5.1. -/
 theorem closed_elements_adjunction (C : ClosureSpace X) (D : ClosureSpace Y)
     {f : X → Y} {h : Y → X} (ha : Adjunction f h)
     (hc : ∀ a, f (C.c a) ⊑ D.c (f a)) :
@@ -137,7 +137,7 @@ theorem closed_elements_adjunction (C : ClosureSpace X) (D : ClosureSpace Y)
   intro a b
   exact (D.laws.le_closed_iff b.property).trans (ha a.val b.val)
 
-/-- Example 5.6: a refinement of closure gives the identity/inclusion infomorphism. -/
+/-- Closure refinement in Section 5.1 gives the identity/inclusion infomorphism. -/
 noncomputable def refinementHom (C D : ClosureSpace X) (hcd : ∀ a, C.c a ⊑ D.c a) :
     Hom C.theta D.theta where
   obj a := a
@@ -149,7 +149,7 @@ noncomputable def refinementHom (C D : ClosureSpace X) (hcd : ∀ a, C.c a ⊑ D
 def identityClosure (X : Type u) [CompleteLattice X] : ClosureSpace X :=
   ⟨fun a ↦ a, ⟨fun _ ↦ rel_refl, fun _ _ h ↦ h, fun _ ↦ rfl⟩⟩
 
-/-- Example 5.5: the order-context law is exactly an order adjunction. -/
+/-- With identity closures in Section 5.1 the incidence law is an order adjunction. -/
 theorem order_context_iff (f : X → Y) (g : Y → X) :
     IsInfomorphism (identityClosure X).theta (identityClosure Y).theta f
       (fun t ↦ ⟨⟨g t.val.val, rfl⟩⟩) ↔ Adjunction f g := by

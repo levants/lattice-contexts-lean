@@ -89,7 +89,7 @@ noncomputable def closedImage (f : M → N) (A : {A : Set M // IsClosed A}) :
 def closedPreimage (f : M → N) (hf : Continuous f) (B : {B : Set N // IsClosed B}) :
     {A : Set M // IsClosed A} := ⟨f ⁻¹' B.val, B.property.preimage hf⟩
 
-/-- The Section 5.3 Galois connection on topological closed sets. -/
+/-- The Section 5.2 Galois connection on topological closed sets. -/
 theorem closed_set_adjunction (f : M → N) (hf : Continuous f) :
     GaloisConnection (closedImage f) (closedPreimage f hf) := by
   intro A B
@@ -100,7 +100,7 @@ theorem closed_set_adjunction (f : M → N) (hf : Continuous f) :
   · intro h
     exact closure_minimal (Set.image_subset_iff.mpr h) B.property
 
-/-- Section 5.3 as a bundled functor out of Mathlib's category of topological spaces. -/
+/-- Section 5.2 as a bundled functor out of Mathlib's category of topological spaces. -/
 noncomputable def topologicalFunctor : TopCat.{u} ⥤ MathlibCategory.LTContext.{u} where
   obj M := MathlibCategory.ofContext (topologicalClosure M).theta
   map f := topologicalHom (fun x ↦ f x) f.hom.continuous
@@ -113,7 +113,7 @@ instance : topologicalFunctor.{u}.Faithful where
     apply TopCat.ext
     exact congrFun (image_faithful (congrArg Hom.obj h))
 
-/-- Example 5.9 also refutes fullness of the actual functor on `TopCat`. -/
+/-- Example 5.3 also refutes fullness of the actual functor on `TopCat`. -/
 theorem topologicalFunctor_not_full : ¬ topologicalFunctor.{0}.Full := by
   intro h
   let _ : TopologicalSpace Unit := ⊥

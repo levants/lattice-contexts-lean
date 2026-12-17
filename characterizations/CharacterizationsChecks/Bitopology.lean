@@ -3,7 +3,7 @@ module
 public import CharacterizationsChecks.ClosedFactorization
 public import CharacterizationsChecks.MathlibTopology
 
-/-! # Mixed open/closed incidence for two topologies (Example 5.10) -/
+/-! # Mixed open/closed incidence for two topologies (Example 5.4) -/
 
 @[expose] public section
 

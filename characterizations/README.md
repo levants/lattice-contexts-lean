@@ -2,7 +2,7 @@
 
 Lean formalization accompanying the paper by Levan Tsinadze. The project uses
 Lean 4.37.0 and Mathlib v4.37.0. The release tag for the paper is
-`characterizations-v1.3`.
+`characterizations-v1.4`.
 
 ## Reading the formalization
 

@@ -3,7 +3,7 @@ module
 public import CharacterizationsChecks.MathlibTopology
 public import Mathlib.Order.Preorder.Finite
 
-/-! # Pareto frontiers and companions of relational direct image (Sections 5.2 and 5.3) -/
+/-! # Pareto frontiers and companions of relational direct image (Sections 5.1 and 5.2) -/
 
 @[expose] public section
 

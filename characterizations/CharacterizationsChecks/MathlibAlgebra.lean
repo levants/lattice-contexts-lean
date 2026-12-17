@@ -33,7 +33,7 @@ noncomputable def spanClosure (F : Type u) [Field F] (E : Type v)
     idem := fun A ↦ congrArg (fun P : Submodule F E ↦ (· ∈ P))
       (Submodule.span F (Set.ofPred A)).span_eq }
 
-/-- The exact span transport equality from Example 5.8. -/
+/-- The exact span transport equality in Section 5.1. -/
 theorem image_span (T : E →ₗ[F] H) (A : Set E) :
     image (fun x ↦ T x) (· ∈ Submodule.span F A) =
       (· ∈ Submodule.span F (T '' A)) :=

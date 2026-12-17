@@ -92,7 +92,7 @@ theorem frameFactor_iff (f : L → M) :
     · simpa only [hv] using hinf x y
     · exact fun K h ↦ unique K ⟨h.1, h.2.1⟩
 
-/-- For frame homomorphisms this recovers the Booleanization square of Section 1.1. -/
+/-- The Booleanization square for frame homomorphisms (Banaschewski and Pultr, §1.1). -/
 theorem weakly_open_iff_frameFactor (f : FrameHom L M) :
     (∀ x, f (xᶜᶜ) ≤ (f x)ᶜᶜ) ↔ ∃! H, FrameFactor (f : L → M) H := by
   rw [frameFactor_iff, frameHom_completion_iff]

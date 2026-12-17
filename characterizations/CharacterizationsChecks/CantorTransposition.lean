@@ -3,7 +3,7 @@ module
 public import CharacterizationsChecks.SpatialAttributes
 public import Mathlib.Topology.Constructions
 
-/-! # A nonmonotone transposition of opens of the Cantor space in Example 5.10 -/
+/-! # A nonmonotone transposition of opens of the Cantor space in Example 5.4 -/
 
 @[expose] public section
 

@@ -1,0 +1,939 @@
+{
+  "statements": [
+    [
+      "definition",
+      "characterizations:def:scale-measure",
+      "ba07521dd8bda77908a49571399c878e8547f408c1547d5af1aac6b3ecd51204"
+    ],
+    [
+      "lemma",
+      "characterizations:lem:scale-measure-closure-property",
+      "848c5d0a706c3fb2c8cf472d472f00d2e7f47b2a216e885c43a0283a32ffc710"
+    ],
+    [
+      "lemma",
+      "characterizations:lem:scale-measure-double-inclusion-property",
+      "3c38a6de5ed2fdc4fe25b65935673f44e64fef1e805c9e54e68fb87971dda778"
+    ],
+    [
+      "corollary",
+      "cor:description-counit",
+      "603462aa4ba6758d0a1ca992edd5c27650f44ee63673ab28ba3b6e30f7a4359f"
+    ],
+    [
+      "lemma",
+      "characterizations:lem:scale-measure-closure-monotonicity",
+      "fd3b89d05a19517e7ba02b1767da80b588a2b160094e43f47439e60b0968b4eb"
+    ],
+    [
+      "theorem",
+      "characterizations:thm:scale-measure-characterization",
+      "49ef16b88e10c84255070b177a71369417b02bc7947ecb90351d3908a9ca31d9"
+    ],
+    [
+      "proposition",
+      "characterizations:prop:infomorphism-scale-measure",
+      "8c27467260ced59a8b03255298d19311cf4d9a6bbd12f21759542e18e34c7fa1"
+    ],
+    [
+      "corollary",
+      "cor:infomorphism-transposed-scale-measure",
+      "cd559d884797bdd36ca8e5ec40f396f72b73f32ae2c3e37a91d1d0e3b17b602e"
+    ],
+    [
+      "proposition",
+      "prop:scale-measure-companion",
+      "53fff1c33246cfbb8187b4f2deeb6fcda53623566ba9093dbbc485e448dfba9e"
+    ],
+    [
+      "corollary",
+      "cor:identity-scale-measure",
+      "be48dbdc0667003338f0af5dad8a880b2aebe9c91032d6f9016d5d2f7f3b7b1c"
+    ],
+    [
+      "example",
+      "ex:no-companion",
+      "0e11bd68245cab3f13fac917b9ac0df85eda29536f2452de00a6ae03679cc242"
+    ],
+    [
+      "example",
+      "ex:nonmonotone-scale-measure",
+      "35df5c732dc856e7bd576cca3b17eac68fea01b180a864f579c2487159b4fd27"
+    ],
+    [
+      "proposition",
+      "cat:scale-measure-composition-adjoints",
+      "2f8e2d6105df6ac46ff480504c523b6103844691dd8a90b0c9b17c260133d151"
+    ],
+    [
+      "proposition",
+      "cat:prop:scale-measure-composition-closures",
+      "02c049e1cd1eb383e954a45f74c20cee27ac69d67df55ed968b2e458e132eea4"
+    ],
+    [
+      "proposition",
+      "cat:prop:composition-of-adjunctions",
+      "34038d73cf0d27a22a673ec250e8f23903e5fa4052d1a4a9bba05e1310cfe6c0"
+    ],
+    [
+      "theorem",
+      "cat:thm:composition-of-scale-measures",
+      "53b6df7d4ee75cf8a20f762150a951058a9668c4583d1f1ed27f6761e475d00d"
+    ],
+    [
+      "lemma",
+      "cat:prop:identity-mapping",
+      "54e6e1444689867d5e1c8d127ccfcc6045001f437394bea89a82707aaee08f9c"
+    ],
+    [
+      "theorem",
+      "cat:thm:category-of-extent-preserving-scale-measures",
+      "c69ca79231c269b0882550c3a0cc8a4c4b73414acc55ae3bc1b890206ace65ce"
+    ],
+    [
+      "proposition",
+      "prop:scale-concept-infomorphism",
+      "1d319f39bd29e62d9a1ba9daa7479c66cadaee97348b7d955ce5899690158685"
+    ],
+    [
+      "corollary",
+      "cor:scale-concept-adjunction",
+      "3fcaf3bdc82ed9269911dca872b12da13ae89a3fd3fe212ef6222083c7c81e52"
+    ],
+    [
+      "proposition",
+      "prop:classical-scale-measures",
+      "3b09fe3003ac6892ae66f826f7c99706820ee3dbb65bfee17bed8cd69e009e2a"
+    ],
+    [
+      "corollary",
+      "cor:closure-continuous-scale-measures",
+      "71ff23d64dda7c837b52a3499701c2c89d9b2b5506210b96d3093dc5d4e263aa"
+    ],
+    [
+      "proposition",
+      "prop:context-category-comparison",
+      "5ec9bf7517a6e52ad13cbb093f3e2f75158428f575980b10d06e22a1279c9c31"
+    ],
+    [
+      "proposition",
+      "prop:concept-category-comparison",
+      "13c09b42ff90426b7746c099dd0beec1d372fc00e3f7c66951ff60acb62644bd"
+    ],
+    [
+      "proposition",
+      "prop:scale-bond-quotient",
+      "d4f52ca401f66d9029c16197a8a762833c2bcdf3326e0a447a24def7adca2464"
+    ],
+    [
+      "corollary",
+      "cor:scale-bond-concepts",
+      "693cfcbf1f6da016f6f390e2cd758135e4bb72a73cc2753bab49d0f3e2b04f24"
+    ],
+    [
+      "corollary",
+      "cor:topological-scale-functor",
+      "280b8463a2a0f8defdea82f3f8ddc9279de28b203d81b3a8cf8755548b4c1a06"
+    ],
+    [
+      "lemma",
+      "lem:scale-closed-factorization",
+      "11eaca7a6769f02fbfb893dffd6e4bc523e178fd954564e71fc27d6ca523ecf9"
+    ],
+    [
+      "lemma",
+      "lem:scale-fiber-realization",
+      "539fbd6a6315a283b6eba44a4ebb7a0a63b7a81c8f61b03f114e3def03cc84cc"
+    ],
+    [
+      "proposition",
+      "prop:scale-products",
+      "9c764461aaed5a5a0bd6873aa06fd45aa1ccedd00ea57c6e21c9be3b2633d778"
+    ],
+    [
+      "theorem",
+      "thm:scale-equalizers",
+      "2fe6cecb86ab6b5336906cb09a03b252f355ce9e7657e5e9acac9e7a0933c4c0"
+    ],
+    [
+      "corollary",
+      "cor:scale-restricted-equalizer",
+      "eb98b99e59348fe7301021bb10694e81de972bd0b9d9e48f150168ed447ccaf6"
+    ],
+    [
+      "example",
+      "ex:scale-equalizer-obstructions",
+      "4d078cd496fb032b4807b0dbffa89adb248e87b642e8e52453fbed0eda699649"
+    ],
+    [
+      "theorem",
+      "thm:scale-coproducts",
+      "25707b25c5e08562f7823ff19128ea1864cbd36f272aa02be97789754dc95ef0"
+    ],
+    [
+      "theorem",
+      "thm:scale-coequalizers",
+      "a42cfa93a4f02f64f9e03f22f7491f1923aba0ed1afa566c8bd20c2f2a20cabc"
+    ],
+    [
+      "example",
+      "ex:scale-coequalizer-diamond",
+      "505434435b1503aa74358a61fff7827fee924c9f18f3de002c062eddf6b38088"
+    ]
+  ],
+  "equations": [
+    "eq:derivations",
+    "eq:incidence",
+    "eq:extents",
+    "eq:residual-candidate",
+    "eq:residual-unit",
+    "eq:infomorphism",
+    "eq:closed-adjunction",
+    "eq:scale-closure",
+    "eq:scale-counit",
+    "eq:description-counit",
+    "eq:scale-monotonicity",
+    "eq:infomorphism-fiber",
+    "eq:transposed-derivations",
+    "eq:transposed-extents",
+    "eq:attribute-residual",
+    "eq:infomorphism-extent-adjunction",
+    "eq:infomorphism-intent-adjunction",
+    "eq:transposed-infomorphism",
+    "eq:infomorphism-intent-counit",
+    "eq:canonical-scale-companion",
+    "eq:identity-scale-closure",
+    "eq:composed-closed-equivalence",
+    "eq:composed-residual-closedness",
+    "eq:composite-residual-identity",
+    "eq:composite-residual-equivalence",
+    "eq:extent-preserving-scale-measure",
+    "eq:extent-adjunction-maps",
+    "eq:extent-adjunction",
+    "eq:normalized-source-invariance",
+    "eq:normalized-composition",
+    "eq:scale-concept-context",
+    "eq:scale-concept-components",
+    "eq:scale-concept-incidence",
+    "eq:scale-concept-pair-maps",
+    "eq:scale-concept-attribute-composition",
+    "eq:classical-specialization",
+    "eq:closure-system-context",
+    "eq:closure-space-continuity",
+    "eq:topology-comparison-scale",
+    "eq:comparison-powerset-lift",
+    "eq:object-component-quotient",
+    "eq:classical-concept-context-comparison",
+    "eq:classical-concept-comparison-maps",
+    "eq:scale-bond-composition",
+    "eq:scale-induced-bond",
+    "eq:scale-bond-kernel",
+    "eq:scale-bond-rectangle-lift",
+    "eq:scale-bond-concept-restriction",
+    "eq:scale-bond-concept-equivalences",
+    "eq:context-category-diagram",
+    "eq:topological-scale-factorization",
+    "eq:scale-closed-factorization",
+    "eq:scale-fiber-context",
+    "eq:scale-product-context",
+    "eq:scale-product-pairing-residual",
+    "eq:scale-product-map-residual",
+    "eq:scale-equalizer-sets",
+    "eq:scale-equalizer-realization",
+    "eq:scale-restricted-equalizer",
+    "eq:scale-restricted-derivations",
+    "eq:scale-coequalizer-extents",
+    "eq:scale-coequalizer-fibers",
+    "eq:scale-coequalizer"
+  ],
+  "mapping": {
+    "cat:prop:composition-of-adjunctions": [
+      "ScaleChecks.chain_residual",
+      "ScaleChecks.chain"
+    ],
+    "cat:prop:identity-mapping": [
+      "ScaleChecks.Scale.comp",
+      "ScaleChecks.scale_id",
+      "ScaleChecks.restrict_comp"
+    ],
+    "cat:prop:scale-measure-composition-closures": [
+      "ScaleChecks.chain"
+    ],
+    "cat:scale-measure-composition-adjoints": [
+      "ScaleChecks.chain"
+    ],
+    "cat:thm:category-of-extent-preserving-scale-measures": [
+      "ScaleChecks.Comparison.Bundled.ExactContext",
+      "ScaleChecks.Comparison.one",
+      "ScaleChecks.Comparison.compose"
+    ],
+    "cat:thm:composition-of-scale-measures": [
+      "ScaleChecks.Scale.comp",
+      "ScaleChecks.scale_id",
+      "ScaleChecks.restrict_comp"
+    ],
+    "characterizations:def:scale-measure": [
+      "ScaleChecks.Scale",
+      "ScaleChecks.Scale.principal",
+      "ScaleChecks.scale_of_principal",
+      "ScaleChecks.underlying_extent",
+      "ScaleChecks.underlying"
+    ],
+    "characterizations:lem:scale-measure-closure-monotonicity": [
+      "ScaleChecks.three",
+      "CharacterizationsChecks.normalized_mono"
+    ],
+    "characterizations:lem:scale-measure-closure-property": [
+      "ScaleChecks.three",
+      "CharacterizationsChecks.infomorphism_continuous"
+    ],
+    "characterizations:lem:scale-measure-double-inclusion-property": [
+      "ScaleChecks.three"
+    ],
+    "characterizations:prop:infomorphism-scale-measure": [
+      "ScaleChecks.both",
+      "ScaleChecks.scale_iff_info"
+    ],
+    "characterizations:thm:scale-measure-characterization": [
+      "ScaleChecks.three",
+      "CharacterizationsChecks.object_completion_iff"
+    ],
+    "cor:closure-continuous-scale-measures": [
+      "ScaleChecks.Classical.theta_residual",
+      "ScaleChecks.Classical.theta_iff",
+      "ScaleChecks.Classical.compatibility_insufficient"
+    ],
+    "cor:description-counit": [
+      "CharacterizationsChecks.completion_necessary",
+      "ScaleChecks.scale_iff_info"
+    ],
+    "cor:identity-scale-measure": [
+      "ScaleChecks.identity_test",
+      "CharacterizationsChecks.identity_object_completion",
+      "ScaleChecks.Comparison.identity_extent",
+      "ScaleChecks.Comparison.reconstruction",
+      "ScaleChecks.mutual_id"
+    ],
+    "cor:infomorphism-transposed-scale-measure": [
+      "ScaleChecks.both",
+      "ScaleChecks.three"
+    ],
+    "cor:scale-bond-concepts": [
+      "ScaleChecks.Classical.Bundled.upper_left",
+      "ScaleChecks.Classical.Bundled.upper_right",
+      "ScaleChecks.Comparison.restrictBond_incidence",
+      "ScaleChecks.Comparison.restrictBond_injective",
+      "ScaleChecks.Comparison.restrictBond_full",
+      "ScaleChecks.Comparison.Bundled.restrictionEquivalence",
+      "ScaleChecks.Comparison.Bundled.restriction_map"
+    ],
+    "cor:scale-concept-adjunction": [
+      "ScaleChecks.Comparison.pair_formulas",
+      "ScaleChecks.Comparison.pair_adjunction",
+      "ScaleChecks.Comparison.extent_properties",
+      "CharacterizationsChecks.Context.toConcept_toExtent",
+      "CharacterizationsChecks.Context.toExtent_toConcept",
+      "CharacterizationsChecks.Context.concept_order"
+    ],
+    "cor:scale-restricted-equalizer": [
+      "ScaleChecks.sub_joins",
+      "ScaleChecks.cut_formulas",
+      "ScaleChecks.restricted_equalizer",
+      "ScaleChecks.ambient_of_maps",
+      "ScaleChecks.ambient_not_necessary"
+    ],
+    "cor:topological-scale-functor": [
+      "ScaleChecks.Classical.top_factorization",
+      "ScaleChecks.Classical.Bundled.topScale",
+      "ScaleChecks.Classical.Bundled.top_square",
+      "ScaleChecks.Classical.topology_not_full",
+      "ScaleChecks.Classical.Bundled.top_not_full",
+      "CharacterizationsChecks.ClosureSpace.theta_companion_unique",
+      "ScaleChecks.Classical.Bundled.thetaInfo",
+      "ScaleChecks.Classical.Bundled.thetaScale",
+      "ScaleChecks.Classical.Bundled.theta_factor",
+      "ScaleChecks.Classical.Bundled.asSpace",
+      "ScaleChecks.Classical.Bundled.closure_not_full"
+    ],
+    "eq:attribute-residual": [
+      "CharacterizationsChecks.Context.transpose",
+      "CharacterizationsChecks.transpose_infomorphism",
+      "CharacterizationsChecks.residual_F"
+    ],
+    "eq:canonical-scale-companion": [
+      "ScaleChecks.canonical",
+      "ScaleChecks.scale_iff_info",
+      "CharacterizationsChecks.companion_eq_normalization"
+    ],
+    "eq:classical-concept-comparison-maps": [
+      "ScaleChecks.Classical.closed_image",
+      "ScaleChecks.Classical.closed_image_adjunction",
+      "ScaleChecks.Classical.residual_image"
+    ],
+    "eq:classical-concept-context-comparison": [
+      "ScaleChecks.Classical.closed_rectangle",
+      "ScaleChecks.Classical.classical_pairs"
+    ],
+    "eq:classical-specialization": [
+      "ScaleChecks.Classical.residual_image",
+      "CharacterizationsChecks.image_preimage_adjunction",
+      "CharacterizationsChecks.preimage_comp"
+    ],
+    "eq:closed-adjunction": [
+      "ScaleChecks.Scale",
+      "ScaleChecks.Scale.principal",
+      "ScaleChecks.scale_of_principal",
+      "ScaleChecks.underlying_extent",
+      "ScaleChecks.underlying"
+    ],
+    "eq:closure-space-continuity": [
+      "ScaleChecks.Classical.point_iff",
+      "ScaleChecks.Classical.point_preimage_iff",
+      "CharacterizationsChecks.point_closed_adjunction",
+      "ScaleChecks.Classical.nonclosed_image"
+    ],
+    "eq:closure-system-context": [
+      "CharacterizationsChecks.ClosureSpace.theta",
+      "CharacterizationsChecks.ClosureSpace.theta_F",
+      "CharacterizationsChecks.ClosureSpace.theta_G",
+      "CharacterizationsChecks.ClosureSpace.theta_c",
+      "CharacterizationsChecks.ClosureSpace.theta_d"
+    ],
+    "eq:comparison-powerset-lift": [
+      "BondChecks.power",
+      "BondChecks.power_F",
+      "BondChecks.power_G",
+      "BondChecks.raw_c",
+      "BondChecks.raw_d"
+    ],
+    "eq:composed-closed-equivalence": [
+      "ScaleChecks.chain"
+    ],
+    "eq:composed-residual-closedness": [
+      "ScaleChecks.chain"
+    ],
+    "eq:composite-residual-equivalence": [
+      "ScaleChecks.chain_residual",
+      "ScaleChecks.chain"
+    ],
+    "eq:composite-residual-identity": [
+      "ScaleChecks.chain_residual",
+      "ScaleChecks.chain"
+    ],
+    "eq:context-category-diagram": [
+      "ScaleChecks.Classical.Bundled.upper_left",
+      "ScaleChecks.Classical.Bundled.upper_right",
+      "ScaleChecks.Comparison.Bundled.induced_from",
+      "ScaleChecks.Comparison.Bundled.from_induced",
+      "ScaleChecks.Comparison.Bundled.info_square",
+      "ScaleChecks.Comparison.Bundled.bond_square"
+    ],
+    "eq:derivations": [
+      "CharacterizationsChecks.Context",
+      "CharacterizationsChecks.Context.F",
+      "CharacterizationsChecks.Context.G",
+      "CharacterizationsChecks.Context.incidence_iff_le_F",
+      "CharacterizationsChecks.Context.incidence_iff_le_G",
+      "CharacterizationsChecks.Context.FGF",
+      "CharacterizationsChecks.Context.GFG"
+    ],
+    "eq:description-counit": [
+      "CharacterizationsChecks.completion_necessary",
+      "ScaleChecks.scale_iff_info"
+    ],
+    "eq:extent-adjunction": [
+      "ScaleChecks.Comparison.restrictScale",
+      "ScaleChecks.Comparison.right",
+      "ScaleChecks.Comparison.extent_adjunction",
+      "ScaleChecks.Comparison.extent_properties"
+    ],
+    "eq:extent-adjunction-maps": [
+      "ScaleChecks.Comparison.restrictScale",
+      "ScaleChecks.Comparison.right",
+      "ScaleChecks.Comparison.extent_adjunction",
+      "ScaleChecks.Comparison.extent_properties"
+    ],
+    "eq:extent-preserving-scale-measure": [
+      "ScaleChecks.Scale.comp",
+      "ScaleChecks.scale_id",
+      "ScaleChecks.restrict_comp"
+    ],
+    "eq:extents": [
+      "CharacterizationsChecks.Context.c_closure",
+      "CharacterizationsChecks.closedCompleteLattice",
+      "LimitsChecks.closed_iInf",
+      "CharacterizationsChecks.Context.concept_order"
+    ],
+    "eq:identity-scale-closure": [
+      "ScaleChecks.identity_test",
+      "CharacterizationsChecks.identity_object_completion"
+    ],
+    "eq:incidence": [
+      "CharacterizationsChecks.Context",
+      "CharacterizationsChecks.Context.F",
+      "CharacterizationsChecks.Context.G",
+      "CharacterizationsChecks.Context.incidence_iff_le_F",
+      "CharacterizationsChecks.Context.incidence_iff_le_G",
+      "CharacterizationsChecks.Context.FGF",
+      "CharacterizationsChecks.Context.GFG"
+    ],
+    "eq:infomorphism": [
+      "CharacterizationsChecks.IsInfomorphism",
+      "CharacterizationsChecks.isInfomorphism_iff_le",
+      "CharacterizationsChecks.residual_G"
+    ],
+    "eq:infomorphism-extent-adjunction": [
+      "ScaleChecks.both",
+      "ScaleChecks.scale_iff_info"
+    ],
+    "eq:infomorphism-fiber": [
+      "CharacterizationsChecks.IsInfomorphism",
+      "CharacterizationsChecks.isInfomorphism_iff_le",
+      "CharacterizationsChecks.residual_G"
+    ],
+    "eq:infomorphism-intent-adjunction": [
+      "ScaleChecks.both",
+      "ScaleChecks.three"
+    ],
+    "eq:infomorphism-intent-counit": [
+      "ScaleChecks.both",
+      "ScaleChecks.three"
+    ],
+    "eq:normalized-composition": [
+      "ScaleChecks.Scale.norm",
+      "CharacterizationsChecks.normalized_adjunction",
+      "ScaleChecks.Comparison.onConcept_comp",
+      "ScaleChecks.Comparison.Bundled.inserted_closure"
+    ],
+    "eq:normalized-source-invariance": [
+      "ScaleChecks.Scale.norm",
+      "CharacterizationsChecks.normalized_adjunction",
+      "ScaleChecks.Comparison.onConcept_comp",
+      "ScaleChecks.Comparison.Bundled.inserted_closure"
+    ],
+    "eq:object-component-quotient": [
+      "ScaleChecks.Comparison.object_congruence",
+      "ScaleChecks.Comparison.objectQuotient",
+      "ScaleChecks.Comparison.objectQuotient_id",
+      "ScaleChecks.Comparison.objectQuotient_comp"
+    ],
+    "eq:residual-candidate": [
+      "CharacterizationsChecks.residual",
+      "CharacterizationsChecks.residual_mono",
+      "CharacterizationsChecks.le_residual",
+      "CharacterizationsChecks.preservesJoins_adjunction",
+      "CharacterizationsChecks.adjunction_preservesJoins",
+      "ScaleChecks.Comparison.Examples.failed_test"
+    ],
+    "eq:residual-unit": [
+      "CharacterizationsChecks.residual",
+      "CharacterizationsChecks.residual_mono",
+      "CharacterizationsChecks.le_residual",
+      "CharacterizationsChecks.preservesJoins_adjunction",
+      "CharacterizationsChecks.adjunction_preservesJoins",
+      "ScaleChecks.Comparison.Examples.failed_test"
+    ],
+    "eq:scale-bond-composition": [
+      "BondChecks.Bond.comp_incidence",
+      "ScaleChecks.Comparison.toBond_incidence",
+      "ScaleChecks.Comparison.toBond_generators",
+      "ScaleChecks.Comparison.toBond_one",
+      "ScaleChecks.Comparison.toBond_comp"
+    ],
+    "eq:scale-bond-concept-equivalences": [
+      "ScaleChecks.Comparison.Bundled.induced_from",
+      "ScaleChecks.Comparison.Bundled.from_induced",
+      "ScaleChecks.Comparison.Bundled.info_square",
+      "ScaleChecks.Comparison.Bundled.bond_square"
+    ],
+    "eq:scale-bond-concept-restriction": [
+      "ScaleChecks.Comparison.restrictBond_incidence",
+      "ScaleChecks.Comparison.restrictBond_injective",
+      "ScaleChecks.Comparison.restrictBond_full",
+      "ScaleChecks.Comparison.Bundled.restrictionEquivalence",
+      "ScaleChecks.Comparison.Bundled.restriction_map"
+    ],
+    "eq:scale-bond-kernel": [
+      "ScaleChecks.Comparison.toBond_full",
+      "ScaleChecks.Comparison.Bundled.induced_not_faithful",
+      "ScaleChecks.Comparison.toBond_kernel",
+      "ScaleChecks.Comparison.restrict_kernel",
+      "ScaleChecks.Comparison.closed_congruence",
+      "ScaleChecks.Comparison.closedQuotient",
+      "ScaleChecks.Comparison.closedQuotient_id",
+      "ScaleChecks.Comparison.closedQuotient_comp"
+    ],
+    "eq:scale-bond-rectangle-lift": [
+      "BondChecks.ClassicalBond.lift",
+      "BondChecks.Categorical.classicalEquivalence",
+      "ScaleChecks.Classical.pointBond",
+      "ScaleChecks.Classical.pointBond_id",
+      "ScaleChecks.Classical.pointBond_comp",
+      "ScaleChecks.Classical.rectangle_square",
+      "ScaleChecks.Classical.lift_bond",
+      "ScaleChecks.Classical.pointBond_not_full",
+      "ScaleChecks.Classical.pointBond_not_faithful",
+      "ScaleChecks.Classical.Bundled.pointInduced_limits"
+    ],
+    "eq:scale-closed-factorization": [
+      "ScaleChecks.factorization",
+      "ScaleChecks.Scale.norm"
+    ],
+    "eq:scale-closure": [
+      "ScaleChecks.three",
+      "CharacterizationsChecks.infomorphism_continuous"
+    ],
+    "eq:scale-coequalizer": [
+      "ScaleChecks.Gen",
+      "ScaleChecks.project",
+      "ScaleChecks.reflect_pair",
+      "ScaleChecks.reflect_close",
+      "ScaleChecks.label",
+      "ScaleChecks.label_onto",
+      "ScaleChecks.IsCoeq",
+      "ScaleChecks.coequalizer",
+      "ScaleChecks.quotient_preserved"
+    ],
+    "eq:scale-coequalizer-extents": [
+      "ScaleChecks.stable_residual",
+      "ScaleChecks.stable_meet",
+      "ScaleChecks.reflector",
+      "ScaleChecks.reflect_test",
+      "ScaleChecks.reflect_fixed",
+      "ScaleChecks.extent_quotient",
+      "ScaleChecks.sup_coequalizer"
+    ],
+    "eq:scale-coequalizer-fibers": [
+      "ScaleChecks.Gen",
+      "ScaleChecks.project",
+      "ScaleChecks.reflect_pair",
+      "ScaleChecks.reflect_close",
+      "ScaleChecks.label",
+      "ScaleChecks.label_onto",
+      "ScaleChecks.IsCoeq",
+      "ScaleChecks.coequalizer",
+      "ScaleChecks.quotient_preserved"
+    ],
+    "eq:scale-concept-attribute-composition": [
+      "ScaleChecks.Comparison.onConcept_comp",
+      "ScaleChecks.Comparison.onConcept_id"
+    ],
+    "eq:scale-concept-components": [
+      "ScaleChecks.Comparison.onConcept",
+      "ScaleChecks.Comparison.concept_components",
+      "ScaleChecks.Comparison.onConcept_forget",
+      "ScaleChecks.Comparison.ambient_incidence"
+    ],
+    "eq:scale-concept-context": [
+      "CharacterizationsChecks.Context.concept_incidence_iff",
+      "CharacterizationsChecks.Context.concept_F",
+      "CharacterizationsChecks.Context.concept_G",
+      "CharacterizationsChecks.Context.concept_c",
+      "CharacterizationsChecks.Context.concept_d"
+    ],
+    "eq:scale-concept-incidence": [
+      "ScaleChecks.Comparison.onConcept",
+      "ScaleChecks.Comparison.concept_components",
+      "ScaleChecks.Comparison.onConcept_forget",
+      "ScaleChecks.Comparison.ambient_incidence"
+    ],
+    "eq:scale-concept-pair-maps": [
+      "ScaleChecks.Comparison.pair_formulas",
+      "ScaleChecks.Comparison.pair_adjunction",
+      "ScaleChecks.Comparison.extent_properties",
+      "CharacterizationsChecks.Context.toConcept_toExtent",
+      "CharacterizationsChecks.Context.toExtent_toConcept",
+      "CharacterizationsChecks.Context.concept_order"
+    ],
+    "eq:scale-counit": [
+      "ScaleChecks.three"
+    ],
+    "eq:scale-equalizer-realization": [
+      "ScaleChecks.IsEq",
+      "ScaleChecks.HasEq",
+      "ScaleChecks.Condition",
+      "ScaleChecks.eq_same",
+      "ScaleChecks.probe",
+      "ScaleChecks.eq_onto",
+      "ScaleChecks.eq_necessary",
+      "ScaleChecks.ep_onto",
+      "ScaleChecks.eq_realized",
+      "ScaleChecks.equalizer_iff"
+    ],
+    "eq:scale-equalizer-sets": [
+      "ScaleChecks.IsEq",
+      "ScaleChecks.HasEq",
+      "ScaleChecks.Condition",
+      "ScaleChecks.eq_same",
+      "ScaleChecks.probe",
+      "ScaleChecks.eq_onto",
+      "ScaleChecks.eq_necessary",
+      "ScaleChecks.ep_onto",
+      "ScaleChecks.eq_realized",
+      "ScaleChecks.equalizer_iff"
+    ],
+    "eq:scale-fiber-context": [
+      "LimitsChecks.QuotientColumns.fiberLattice",
+      "LimitsChecks.QuotientColumns.classJoin_spec",
+      "ScaleChecks.fiberOrder",
+      "ScaleChecks.project_joins",
+      "ScaleChecks.realized_incidence",
+      "ScaleChecks.realized_c",
+      "ScaleChecks.project_top",
+      "ScaleChecks.realized_extents",
+      "ScaleChecks.change_order"
+    ],
+    "eq:scale-induced-bond": [
+      "BondChecks.Bond.comp_incidence",
+      "ScaleChecks.Comparison.toBond_incidence",
+      "ScaleChecks.Comparison.toBond_generators",
+      "ScaleChecks.Comparison.toBond_one",
+      "ScaleChecks.Comparison.toBond_comp"
+    ],
+    "eq:scale-monotonicity": [
+      "ScaleChecks.three",
+      "CharacterizationsChecks.normalized_mono"
+    ],
+    "eq:scale-product-context": [
+      "LimitsChecks.coordinate",
+      "LimitsChecks.coordinate_F",
+      "LimitsChecks.coordinate_G",
+      "LimitsChecks.coordinate_c",
+      "LimitsChecks.coordinate_d",
+      "ScaleChecks.product_extents"
+    ],
+    "eq:scale-product-map-residual": [
+      "ScaleChecks.coordinate_residual"
+    ],
+    "eq:scale-product-pairing-residual": [
+      "ScaleChecks.pair_bound",
+      "ScaleChecks.pair_residual"
+    ],
+    "eq:scale-restricted-derivations": [
+      "ScaleChecks.sub_joins",
+      "ScaleChecks.cut_formulas",
+      "ScaleChecks.restricted_equalizer",
+      "ScaleChecks.ambient_of_maps",
+      "ScaleChecks.ambient_not_necessary"
+    ],
+    "eq:scale-restricted-equalizer": [
+      "ScaleChecks.sub_joins",
+      "ScaleChecks.cut_formulas",
+      "ScaleChecks.restricted_equalizer",
+      "ScaleChecks.ambient_of_maps",
+      "ScaleChecks.ambient_not_necessary"
+    ],
+    "eq:topological-scale-factorization": [
+      "ScaleChecks.Classical.top_factorization",
+      "ScaleChecks.Classical.Bundled.topScale",
+      "ScaleChecks.Classical.Bundled.top_square",
+      "ScaleChecks.Classical.topology_not_full",
+      "ScaleChecks.Classical.Bundled.top_not_full"
+    ],
+    "eq:topology-comparison-scale": [
+      "ScaleChecks.Classical.topology_iff",
+      "ScaleChecks.Classical.topology_identity"
+    ],
+    "eq:transposed-derivations": [
+      "CharacterizationsChecks.Context.transpose",
+      "CharacterizationsChecks.transpose_infomorphism",
+      "CharacterizationsChecks.residual_F"
+    ],
+    "eq:transposed-extents": [
+      "CharacterizationsChecks.Context.transpose",
+      "CharacterizationsChecks.transpose_infomorphism",
+      "CharacterizationsChecks.residual_F"
+    ],
+    "eq:transposed-infomorphism": [
+      "CharacterizationsChecks.Context.transpose",
+      "CharacterizationsChecks.transpose_infomorphism",
+      "CharacterizationsChecks.residual_F"
+    ],
+    "ex:no-companion": [
+      "ScaleChecks.Comparison.Examples.two_values",
+      "ScaleChecks.Comparison.Examples.total_derivations",
+      "ScaleChecks.Comparison.Examples.axes_incidence",
+      "ScaleChecks.Comparison.Examples.axes_derivations",
+      "ScaleChecks.Comparison.Examples.axes_c",
+      "ScaleChecks.Comparison.Examples.residual_reversal",
+      "ScaleChecks.Comparison.Examples.Weak",
+      "ScaleChecks.Comparison.Examples.weak_reversal",
+      "ScaleChecks.Comparison.Examples.failed_test",
+      "ScaleChecks.Comparison.Examples.no_companion",
+      "ScaleChecks.Comparison.Examples.weak_composition"
+    ],
+    "ex:nonmonotone-scale-measure": [
+      "ScaleChecks.Comparison.Examples.nonmonotone",
+      "ScaleChecks.Comparison.Examples.empty_join_fails",
+      "ScaleChecks.Comparison.Examples.restriction_fails"
+    ],
+    "ex:scale-coequalizer-diamond": [
+      "ScaleChecks.Finite.axis_scale",
+      "ScaleChecks.Finite.two_thresholds",
+      "ScaleChecks.Finite.four",
+      "ScaleChecks.Finite.collapse",
+      "ScaleChecks.Finite.codes",
+      "ScaleChecks.Finite.code_pair",
+      "ScaleChecks.Finite.close_code",
+      "ScaleChecks.Finite.diamond_coeq",
+      "ScaleChecks.Finite.code_not_joins"
+    ],
+    "ex:scale-equalizer-obstructions": [
+      "ScaleChecks.Finite.no_agreement",
+      "ScaleChecks.Finite.common_bond",
+      "ScaleChecks.Finite.nonempty_failure",
+      "ScaleChecks.Finite.bottom_case",
+      "ScaleChecks.Finite.failure_of_preservation",
+      "BondChecks.Bond.id_comp"
+    ],
+    "lem:scale-closed-factorization": [
+      "ScaleChecks.factorization",
+      "ScaleChecks.Scale.norm"
+    ],
+    "lem:scale-fiber-realization": [
+      "LimitsChecks.QuotientColumns.fiberLattice",
+      "LimitsChecks.QuotientColumns.classJoin_spec",
+      "ScaleChecks.fiberOrder",
+      "ScaleChecks.project_joins",
+      "ScaleChecks.realized_incidence",
+      "ScaleChecks.realized_c",
+      "ScaleChecks.project_top",
+      "ScaleChecks.realized_extents",
+      "ScaleChecks.change_order",
+      "ScaleChecks.Coproduct.total",
+      "ScaleChecks.Coproduct.to_total",
+      "ScaleChecks.Coproduct.separated_incidence",
+      "ScaleChecks.Coproduct.separated_c"
+    ],
+    "prop:classical-scale-measures": [
+      "ScaleChecks.Classical.PointScale",
+      "ScaleChecks.Classical.classical_iff",
+      "ScaleChecks.Classical.point_id",
+      "ScaleChecks.Classical.point_comp",
+      "CharacterizationsChecks.image_id",
+      "CharacterizationsChecks.image_comp",
+      "CharacterizationsChecks.image_faithful"
+    ],
+    "prop:concept-category-comparison": [
+      "ScaleChecks.Comparison.Bundled.drop_add",
+      "ScaleChecks.Comparison.Bundled.add_drop",
+      "ScaleChecks.Comparison.closed_iff_joins",
+      "ScaleChecks.Comparison.Bundled.extentEquivalence",
+      "ScaleChecks.Comparison.Bundled.extentEquivalence_map",
+      "BondChecks.Categorical.supConcept",
+      "ScaleChecks.Comparison.restrictScale_full",
+      "CharacterizationsChecks.Hom.map_lift",
+      "ScaleChecks.Comparison.Bundled.projectScale",
+      "ScaleChecks.Comparison.Bundled.projectInfo",
+      "ScaleChecks.Comparison.Bundled.projectScale_not_faithful",
+      "ScaleChecks.Comparison.Bundled.projectInfo_not_faithful",
+      "ScaleChecks.Comparison.Bundled.scaleSection",
+      "ScaleChecks.Comparison.Bundled.infoSection"
+    ],
+    "prop:context-category-comparison": [
+      "ScaleChecks.Classical.preimage_down",
+      "ScaleChecks.Classical.forget",
+      "ScaleChecks.Classical.forget_laws",
+      "BondChecks.PointInfo.lift",
+      "BondChecks.PointInfo.lift_faithful",
+      "BondChecks.Categorical.classicalInfoPower",
+      "ScaleChecks.Classical.Bundled.pointForget",
+      "ScaleChecks.Classical.Bundled.pointLift",
+      "ScaleChecks.Classical.lifts_not_full",
+      "ScaleChecks.Classical.forget_not_faithful",
+      "ScaleChecks.Classical.diagonal_closed",
+      "ScaleChecks.Classical.empty_closed",
+      "ScaleChecks.Classical.forget_not_full",
+      "ScaleChecks.Classical.Bundled.power_not_full",
+      "ScaleChecks.Classical.Bundled.pointForget_limits",
+      "ScaleChecks.Classical.diagonal_conjunction",
+      "ScaleChecks.Classical.companion_criterion",
+      "ScaleChecks.Classical.clarified_faithful",
+      "ScaleChecks.Comparison.Bundled.dropAttr",
+      "ScaleChecks.Comparison.forget_complete",
+      "ScaleChecks.Comparison.Bundled.drop_not_faithful"
+    ],
+    "prop:scale-bond-quotient": [
+      "ScaleChecks.Comparison.toBond_full",
+      "ScaleChecks.Comparison.Bundled.induced_not_faithful",
+      "ScaleChecks.Comparison.toBond_kernel",
+      "ScaleChecks.Comparison.restrict_kernel",
+      "ScaleChecks.Comparison.closed_congruence",
+      "ScaleChecks.Comparison.closedQuotient",
+      "ScaleChecks.Comparison.closedQuotient_id",
+      "ScaleChecks.Comparison.closedQuotient_comp"
+    ],
+    "prop:scale-concept-infomorphism": [
+      "ScaleChecks.Comparison.onConcept",
+      "ScaleChecks.Comparison.concept_components",
+      "ScaleChecks.Comparison.onConcept_forget",
+      "ScaleChecks.Comparison.ambient_incidence"
+    ],
+    "prop:scale-measure-companion": [
+      "ScaleChecks.canonical",
+      "ScaleChecks.scale_iff_info",
+      "CharacterizationsChecks.companion_eq_normalization"
+    ],
+    "prop:scale-products": [
+      "ScaleChecks.scale_projection",
+      "ScaleChecks.scale_pair",
+      "ScaleChecks.scale_product",
+      "ScaleChecks.scale_coordinate",
+      "ScaleChecks.coordinate_id",
+      "ScaleChecks.coordinate_comp",
+      "ScaleChecks.empty_product"
+    ],
+    "sec:future-work": [
+      "ScaleChecks.meet_tests",
+      "ScaleChecks.scale_of_principal"
+    ],
+    "sec:scale-limits-colimits": [
+      "ScaleChecks.normalized_pair",
+      "ScaleChecks.induced_projection",
+      "ScaleChecks.bond_preserves_product",
+      "LimitsChecks.bond_product"
+    ],
+    "thm:scale-coequalizers": [
+      "ScaleChecks.Gen",
+      "ScaleChecks.project",
+      "ScaleChecks.reflect_pair",
+      "ScaleChecks.reflect_close",
+      "ScaleChecks.label",
+      "ScaleChecks.label_onto",
+      "ScaleChecks.IsCoeq",
+      "ScaleChecks.coequalizer",
+      "ScaleChecks.quotient_preserved"
+    ],
+    "thm:scale-coproducts": [
+      "ScaleChecks.Coproduct.IsSum",
+      "ScaleChecks.Coproduct.HasSum",
+      "ScaleChecks.Coproduct.criterion",
+      "ScaleChecks.Coproduct.no_initial",
+      "ScaleChecks.Coproduct.jointly_surjective",
+      "ScaleChecks.Coproduct.scale_test",
+      "ScaleChecks.Coproduct.exists_detected",
+      "ScaleChecks.Coproduct.test_mono",
+      "ScaleChecks.Coproduct.necessity",
+      "ScaleChecks.Coproduct.select_factor",
+      "ScaleChecks.Coproduct.collapse_onto",
+      "ScaleChecks.Coproduct.injection_bound",
+      "ScaleChecks.Coproduct.mediator_bound",
+      "ScaleChecks.Coproduct.realized_sum",
+      "ScaleChecks.Coproduct.one_product",
+      "ScaleChecks.Coproduct.one_coproduct",
+      "ScaleChecks.Coproduct.separated_pair"
+    ],
+    "thm:scale-equalizers": [
+      "ScaleChecks.IsEq",
+      "ScaleChecks.HasEq",
+      "ScaleChecks.Condition",
+      "ScaleChecks.eq_same",
+      "ScaleChecks.probe",
+      "ScaleChecks.eq_onto",
+      "ScaleChecks.eq_necessary",
+      "ScaleChecks.ep_onto",
+      "ScaleChecks.eq_realized",
+      "ScaleChecks.equalizer_iff"
+    ]
+  }
+}

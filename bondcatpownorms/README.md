@@ -1,7 +1,7 @@
 # Lattice-Theoretic Bonds: Functional Normalization and Image Factorization
 
 Lean formalization accompanying the paper by Levan Tsinadze.
-Release `bondcatpownorms-v1.6` pins Lean 4.37.0, Mathlib v4.37.0
+Release `bondcatpownorms-v1.7` pins Lean 4.37.0, Mathlib v4.37.0
 and the dependency revisions in [lake-manifest.json](lake-manifest.json).
 Each paper in the containing repository is an independent Lake project.
 
@@ -29,7 +29,7 @@ explains carriers, universes, examples and the scope of the audit.
 | [BondChecksSubcontexts.lean](BondChecksSubcontexts.lean) | Subcontext constructions, join/meet formulas, direct monic/epic cancellation, Mathlib Mono/Epi |
 | [BondChecksMonics.lean](BondChecksMonics.lean) | Equal composite generators, two-element probe bonds, kernel relations, and the full Mathlib Mono characterization |
 | [BondChecksBalanced.lean](BondChecksBalanced.lean) | Epic kernels, monic/epic closure characterizations, isomorphism tests, explicit inverse bonds, Mathlib IsIso and Balanced |
-| [BondChecksImage.lean](BondChecksImage.lean) | Image complete lattice, restricted context, explicit epi–mono factorization, monic-source isomorphism |
+| [BondChecksImage.lean](BondChecksImage.lean) | Image complete lattice, restricted context, explicit epi–mono factorization, monic-source isomorphism, target restriction criterion |
 | [BondChecksUniqueness.lean](BondChecksUniqueness.lean) | Equal image carriers, image comparison isomorphism, unique commuting factorization isomorphism |
 | [BondChecksFactorization.lean](BondChecksFactorization.lean) | Strong bond uniqueness, restriction criterion, unique diagonals, Mathlib factorization and lifting classes |
 | [BondChecksCarrierModels.lean](BondChecksCarrierModels.lean) | Recognition of direct images, comparison with the polarity factorization, and the three-point image |
@@ -58,6 +58,16 @@ representations give the same direct image for each function.
 Then `lift_iff` applies the union and singleton tests to both components.
 Corollary 11.1 asks whether a bond admits *some* such pair. That test
 is `represented_iff`.
+
+## Factoring through a target restriction
+
+For Corollary 10.15, see the namespace `BondChecks.RestrictionChecks` in
+[BondChecksImage.lean](BondChecksImage.lean). Start with `row_iff`, which
+compares a row generator with the closure of a chosen target object.
+Then `factors_iff` constructs a factor from the row witnesses, and
+`factor_epi_iff` characterizes epicity of any such factor. The last two
+steps are `least_closed` and `bottom_restriction_example`. They explain
+why the least carrier assertion requires closed objects.
 
 ## Comparing the middle contexts
 

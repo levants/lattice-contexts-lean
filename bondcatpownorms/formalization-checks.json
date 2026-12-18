@@ -1,8 +1,8 @@
 {
   "root_module": "BondChecksFactorization",
   "lean_version": "Lean (version 4.37.0, arm64-apple-darwin24.6.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)",
-  "theorem_count": 422,
-  "audited_declaration_count": 688,
+  "theorem_count": 431,
+  "audited_declaration_count": 701,
   "theorems": [
     {
       "name": "BondChecks.Bond.ext",
@@ -1467,6 +1467,60 @@
       "kind": "theorem",
       "file": "BondChecksImage.lean",
       "line": 250
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.imageSet_iff",
+      "kind": "theorem",
+      "file": "BondChecksImage.lean",
+      "line": 282
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.row_iff",
+      "kind": "theorem",
+      "file": "BondChecksImage.lean",
+      "line": 297
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.subset_iff_rows",
+      "kind": "theorem",
+      "file": "BondChecksImage.lean",
+      "line": 306
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.factor_relation",
+      "kind": "theorem",
+      "file": "BondChecksImage.lean",
+      "line": 318
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.factors_iff",
+      "kind": "theorem",
+      "file": "BondChecksImage.lean",
+      "line": 324
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.factor_epi_iff",
+      "kind": "theorem",
+      "file": "BondChecksImage.lean",
+      "line": 342
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.least_closed",
+      "kind": "theorem",
+      "file": "BondChecksImage.lean",
+      "line": 368
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.bottom_incidence",
+      "kind": "theorem",
+      "file": "BondChecksImage.lean",
+      "line": 389
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.bottom_restriction_example",
+      "kind": "theorem",
+      "file": "BondChecksImage.lean",
+      "line": 393
     },
     {
       "name": "BondChecks.Monics.row_ext",
@@ -5023,6 +5077,84 @@
       "line": 250
     },
     {
+      "name": "BondChecks.RestrictionChecks.imageSet",
+      "kind": "definition",
+      "file": "BondChecksImage.lean",
+      "line": 279
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.imageSet_iff",
+      "kind": "theorem",
+      "file": "BondChecksImage.lean",
+      "line": 282
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.row_iff",
+      "kind": "theorem",
+      "file": "BondChecksImage.lean",
+      "line": 297
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.subset_iff_rows",
+      "kind": "theorem",
+      "file": "BondChecksImage.lean",
+      "line": 306
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.factor_relation",
+      "kind": "theorem",
+      "file": "BondChecksImage.lean",
+      "line": 318
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.factors_iff",
+      "kind": "theorem",
+      "file": "BondChecksImage.lean",
+      "line": 324
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.factor_epi_iff",
+      "kind": "theorem",
+      "file": "BondChecksImage.lean",
+      "line": 342
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.least_closed",
+      "kind": "theorem",
+      "file": "BondChecksImage.lean",
+      "line": 368
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.fullTarget",
+      "kind": "definition",
+      "file": "BondChecksImage.lean",
+      "line": 380
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.bottomRestriction",
+      "kind": "definition",
+      "file": "BondChecksImage.lean",
+      "line": 383
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.bottomObject",
+      "kind": "definition",
+      "file": "BondChecksImage.lean",
+      "line": 386
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.bottom_incidence",
+      "kind": "theorem",
+      "file": "BondChecksImage.lean",
+      "line": 389
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.bottom_restriction_example",
+      "kind": "theorem",
+      "file": "BondChecksImage.lean",
+      "line": 393
+    },
+    {
       "name": "BondChecks.Monics.row_ext",
       "kind": "theorem",
       "file": "BondChecksMonics.lean",
@@ -8452,6 +8584,61 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BondChecks.RestrictionChecks.imageSet": [
+      "Classical.choice"
+    ],
+    "BondChecks.RestrictionChecks.imageSet_iff": [
+      "propext",
+      "Classical.choice"
+    ],
+    "BondChecks.RestrictionChecks.row_iff": [
+      "Classical.choice"
+    ],
+    "BondChecks.RestrictionChecks.subset_iff_rows": [
+      "propext",
+      "Classical.choice"
+    ],
+    "BondChecks.RestrictionChecks.factor_relation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.RestrictionChecks.factors_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.RestrictionChecks.factor_epi_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.RestrictionChecks.least_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.RestrictionChecks.fullTarget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.RestrictionChecks.bottomRestriction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.RestrictionChecks.bottomObject": [],
+    "BondChecks.RestrictionChecks.bottom_incidence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.RestrictionChecks.bottom_restriction_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "BondChecks.Monics.row_ext": [
       "propext",
       "Classical.choice",
@@ -9537,7 +9724,7 @@
     "BondChecksComplete.lean": "30555396a4cd1c32d6160b8d92f536123d07579a259fbdd03521071cbec1dd1c",
     "BondChecksExamples.lean": "8126b720404e0e20258cd1e6ec930a7f6a545841c2f212f73d5cf2ef8df269da",
     "BondChecksFactorization.lean": "ff80886de0f07bf69ba7b1c759f4d134d501fb398d2d576770a9828ae8ab27ec",
-    "BondChecksImage.lean": "1dd9558fb1ec62cf764c65174802c620b99ba6b63865b3b8876adbcbec3fb7a9",
+    "BondChecksImage.lean": "425cddb06d2e362c8f32d5c7ae70d29f90f5e5d9b372c93e490a86e30abe653a",
     "BondChecksMonics.lean": "09572dc2cfbdc1e6ae8b85155d645a3613d423f8bc59e973987f95124bea84c6",
     "BondChecksRevision.lean": "318785946def62ed65f5f822c83a2adb1233b99a509694efaf5562bad713b810",
     "BondChecksSubcontexts.lean": "3934cd6cd5762c74d3cc7aec9c477a8364d8f657e022cc69be002de80dfe007a",
@@ -9548,7 +9735,7 @@
     "CharacterizationsChecks/Context.lean": "c4dff59344c49e2f9fa64f6932130d619168d11c4650f8c609398d25b1859688",
     "CharacterizationsChecks/Order.lean": "b0430f90570fd7c8c26b2e19d7813231b3234d1a909303a44d5a4f103376aea3",
     "CharacterizationsChecks/Quotient.lean": "c88fd2422fb0ae7b9ac06c43b3b6583a392376abe4374024e9e5c89fc62d5857",
-    "AxiomAudit.lean": "0481266c80c9f3d33376dca42fdade27e0ef7458abd009fb2a7d640214605f5d",
+    "AxiomAudit.lean": "5227fee7a53082b3dad227ebb3a6cb44d3ad858d0d0ecc82c269675d59071e91",
     "lakefile.toml": "b74e6d4687cc5b00a4c8085861a590110eb145637f1b402af7a63813a874447a",
     "lake-manifest.json": "1b34dd39b032e0a66a06a0baa38eaa3dd6ae6bf045199f7ded253bebd426fcae",
     "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"

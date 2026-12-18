@@ -1,6 +1,6 @@
 # Correspondence between the paper and Lean
 
-[RESULTS.md](RESULTS.md) lists all 49 numbered results. The manuscript gives 47
+[RESULTS.md](RESULTS.md) lists all 50 numbered results. The manuscript gives 48
 local proofs. Lemma 6.2 and Theorem 6.3 use Lemma 3.10 and Proposition 4.10
 of the companion paper, respectively. Both results are also checked in Lean.
 Ten definitions and one remark are indexed separately in [coverage-checks.json](coverage-checks.json).
@@ -30,6 +30,15 @@ universes. The terminal-object obstruction and the counterexample to
 fullness are instantiated at universe zero. In particular, the former
 also proves failure of Mathlib `HasTerminal` and `HasLimits`, rather than
 leaving the consequence to an informal category-theoretic argument.
+
+For Corollary 10.15, `H` and `J` have the same attribute lattice.
+The hypothesis `h` identifies incidence in `H` with incidence along
+the object map `e` into `J`. The paper takes `e` to be the inclusion
+of a complete subset with its inherited order. The proof uses only
+the incidence identity and the context structures. Theorem 10.11
+supplies the factorization through the image itself. The total
+two-element example uses predicates on a singleton for each chain
+and predicates on the empty type for the singleton restriction.
 
 The axiom audit checks every indexed named theorem and definition,
 including data definitions whose fields contain proofs. Category and

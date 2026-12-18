@@ -591,6 +591,21 @@
       "correspondence": "Direct proof: factor the two horizontal bonds, compare factorizations, and compose the inverse comparison with the two image factors. Both triangles and uniqueness hold. Mathlib lifting/factorization classes give the exact orthogonal classes. The legacy remark label is retained as an alias."
     },
     {
+      "label": "cor:subcontexts:restriction-image",
+      "declarations": [
+        "BondChecks.RestrictionChecks.imageSet_iff",
+        "BondChecks.RestrictionChecks.row_iff",
+        "BondChecks.RestrictionChecks.subset_iff_rows",
+        "BondChecks.RestrictionChecks.factor_relation",
+        "BondChecks.RestrictionChecks.factors_iff",
+        "BondChecks.RestrictionChecks.factor_epi_iff",
+        "BondChecks.RestrictionChecks.least_closed",
+        "BondChecks.ImageChecks.image_closed",
+        "BondChecks.ImageChecks.factorization"
+      ],
+      "correspondence": "Use the inclusion for e. The target restriction keeps every attribute. The closed image of its objects contains the bond image exactly when a factor exists. Equality characterizes epicity of the factor. For closed objects this yields literal minimality, with attainment by Theorem 10.11."
+    },
+    {
       "label": "cor:point-representatives",
       "declarations": [
         "BondChecks.DirectImages.represented_iff",
@@ -600,6 +615,13 @@
     }
   ],
   "supplementary": [
+    {
+      "topic": "After Corollary 10.15, the identity on a total two-element context factors epically through the bottom object although its image is the singleton top",
+      "declarations": [
+        "BondChecks.RestrictionChecks.bottom_incidence",
+        "BondChecks.RestrictionChecks.bottom_restriction_example"
+      ]
+    },
     {
       "topic": "After Proposition 7.9, the normalized identity on a total two-element context fails to preserve the ambient empty join",
       "declarations": [
@@ -789,7 +811,7 @@
       ]
     },
     {
-      "topic": "Table 1 and the end of Section 10.3. Object carriers of the polarity and the target image admit no bijection",
+      "topic": "Table 1 and Section 10.3 after (10.3). Object carriers of the polarity and the target image admit no bijection",
       "declarations": [
         "BondChecks.ImageChecks.Regression.three_image_values",
         "BondChecks.ImageChecks.Regression.three_no_object_bijection"
@@ -807,8 +829,8 @@
   "deferred_results": [],
   "deferred_displays": [],
   "expected_counts": {
-    "active_results": 49,
-    "active_proofs": 47,
+    "active_results": 50,
+    "active_proofs": 48,
     "deferred_results": 0,
     "deferred_proofs": 0,
     "deferred_displays": 0

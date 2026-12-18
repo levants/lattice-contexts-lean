@@ -240,3 +240,73 @@ theorem mono_factor_epi_iff (R : A ⟶ B) (m : C ⟶ B) [hm : Mono m]
     (q ≫ p) hq'
 
 end BondChecks.FactorizationChecks
+
+namespace BondChecks.SupComparison
+open CharacterizationsChecks CategoryTheory BondChecks.Categorical
+open BondChecks.BalancedChecks BondChecks.RestrictionChecks
+
+/-! ## The comparison with Sup after Corollary 10.16
+
+In Sup, an injective map reflects the join equation for a proposed
+factor. The last three lemmas relate the actual equivalence functor
+to the concrete subsets used for the bond criterion.
+-/
+
+/-- The range test for an injective join-preserving map, including empty joins. -/
+theorem factors_through_injective_iff {X Y Z : Type u}
+    [Lean.Order.CompleteLattice X] [Lean.Order.CompleteLattice Y]
+    [Lean.Order.CompleteLattice Z] (f : X → Y) (i : Z → Y)
+    (hf : PreservesJoins f) (hi : PreservesJoins i) (hinj : Function.Injective i) :
+    (∃ g : X → Z, PreservesJoins g ∧ ∀ x, i (g x) = f x) ↔
+      Set.range f ⊆ Set.range i := by
+  constructor
+  · rintro ⟨g, _, hg⟩ _ ⟨x, rfl⟩
+    exact ⟨g x, hg x⟩
+  · intro h
+    have hx : ∀ x, ∃ z, i z = f x := fun x ↦ h ⟨x, rfl⟩
+    choose g hg using hx
+    refine ⟨g, ?_, hg⟩
+    intro S
+    apply hinj
+    rw [hg, hf S, hi (image g S)]
+    apply sup_congr
+    intro y
+    constructor
+    · rintro ⟨x, hs, rfl⟩
+      exact ⟨g x, ⟨x, hs, rfl⟩, hg x⟩
+    · rintro ⟨_, ⟨x, hs, rfl⟩, he⟩
+      exact ⟨x, hs, (hg x).symm.trans he⟩
+
+variable {A B : LatticeContext.{u}}
+
+/-- On closed extents the equivalence gives precisely the bond's left adjoint. -/
+theorem sup_map (R : A ⟶ B) (a : A.context.Extent) :
+    (bondSupEquivalence.functor.map R).val a = bondLeft R a :=
+  Subtype.ext (bondConcept_object_component R a)
+
+/-- Forgetting the closedness proof gives the image inside the target lattice. -/
+theorem sup_image (R : A ⟶ B) :
+    Set.range (fun a : A.context.Extent ↦
+      ((bondSupEquivalence.functor.map R).val a).val) = imageSet R := by
+  ext b
+  constructor
+  · rintro ⟨a, rfl⟩
+    exact ⟨⟨_, a, congrArg Subtype.val (sup_map R a).symm⟩, rfl⟩
+  · rintro ⟨⟨b, a, ha⟩, rfl⟩
+    exact ⟨a, (congrArg Subtype.val (sup_map R a)).trans ha⟩
+
+/-- The object map of a monic is injective on closed extents.
+Applying the right adjoint recovers the input by the monic closure test. -/
+theorem sup_map_injective (m : A ⟶ B) [hm : Mono m] :
+    Function.Injective (bondSupEquivalence.functor.map m).val := by
+  have recover (a : A.context.Extent) :
+      (bondRight m (bondLeft m a)).val = a.val := by
+    change m.rel.G (B.context.d (m.rel.F a.val)) = a.val
+    rw [m.row_closed]
+    exact ((monic_iff_source_closure m).mp hm a.val).trans a.property
+  intro a b hab
+  rw [sup_map, sup_map] at hab
+  apply Subtype.ext
+  exact (recover a).symm.trans ((congrArg (fun x ↦ (bondRight m x).val) hab).trans (recover b))
+
+end BondChecks.SupComparison

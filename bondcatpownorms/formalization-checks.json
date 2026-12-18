@@ -1,8 +1,8 @@
 {
   "root_module": "BondChecksFactorization",
   "lean_version": "Lean (version 4.37.0, arm64-apple-darwin24.6.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)",
-  "theorem_count": 435,
-  "audited_declaration_count": 705,
+  "theorem_count": 439,
+  "audited_declaration_count": 709,
   "theorems": [
     {
       "name": "BondChecks.Bond.ext",
@@ -1371,6 +1371,30 @@
       "kind": "theorem",
       "file": "BondChecksFactorization.lean",
       "line": 230
+    },
+    {
+      "name": "BondChecks.SupComparison.factors_through_injective_iff",
+      "kind": "theorem",
+      "file": "BondChecksFactorization.lean",
+      "line": 256
+    },
+    {
+      "name": "BondChecks.SupComparison.sup_map",
+      "kind": "theorem",
+      "file": "BondChecksFactorization.lean",
+      "line": 283
+    },
+    {
+      "name": "BondChecks.SupComparison.sup_image",
+      "kind": "theorem",
+      "file": "BondChecksFactorization.lean",
+      "line": 288
+    },
+    {
+      "name": "BondChecks.SupComparison.sup_map_injective",
+      "kind": "theorem",
+      "file": "BondChecksFactorization.lean",
+      "line": 300
     },
     {
       "name": "BondChecks.ImageChecks.image_closed",
@@ -4957,6 +4981,30 @@
       "line": 230
     },
     {
+      "name": "BondChecks.SupComparison.factors_through_injective_iff",
+      "kind": "theorem",
+      "file": "BondChecksFactorization.lean",
+      "line": 256
+    },
+    {
+      "name": "BondChecks.SupComparison.sup_map",
+      "kind": "theorem",
+      "file": "BondChecksFactorization.lean",
+      "line": 283
+    },
+    {
+      "name": "BondChecks.SupComparison.sup_image",
+      "kind": "theorem",
+      "file": "BondChecksFactorization.lean",
+      "line": 288
+    },
+    {
+      "name": "BondChecks.SupComparison.sup_map_injective",
+      "kind": "theorem",
+      "file": "BondChecksFactorization.lean",
+      "line": 300
+    },
+    {
       "name": "BondChecks.ImageChecks.Image",
       "kind": "definition",
       "file": "BondChecksImage.lean",
@@ -8536,6 +8584,24 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BondChecks.SupComparison.factors_through_injective_iff": [
+      "Classical.choice"
+    ],
+    "BondChecks.SupComparison.sup_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.SupComparison.sup_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.SupComparison.sup_map_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "BondChecks.ImageChecks.Image": [
       "Classical.choice"
     ],
@@ -9789,9 +9855,9 @@
     "BondChecksCategory.lean": "6b41ce0f0b4b3f3501d65b4ee433bf1a28a1881e217aa887c7f629ad8295bf4d",
     "BondChecksClassical.lean": "fb4011bba6bc5a3f49ac06ccceed7ff05f16bf6db83e81f0f0a6f54641570959",
     "BondChecksComparison.lean": "a6662a3812d43c291e730f1438b812c17b19fda2c398813a7a25092c7f08113d",
-    "BondChecksComplete.lean": "30555396a4cd1c32d6160b8d92f536123d07579a259fbdd03521071cbec1dd1c",
+    "BondChecksComplete.lean": "7c257ff5bc92fe912e5fae3bc94544dae4b37aa60e33b983dd03e52f966742b1",
     "BondChecksExamples.lean": "8126b720404e0e20258cd1e6ec930a7f6a545841c2f212f73d5cf2ef8df269da",
-    "BondChecksFactorization.lean": "b1ef4ea3e9de7240dca19f0e25c0f7eae3a50537bbcb06b85d1309077e14e0df",
+    "BondChecksFactorization.lean": "958b84192c28def2bc9bf92abad2d36802f5593cc353d95e25ec031ba54e08e3",
     "BondChecksImage.lean": "425cddb06d2e362c8f32d5c7ae70d29f90f5e5d9b372c93e490a86e30abe653a",
     "BondChecksMonics.lean": "09572dc2cfbdc1e6ae8b85155d645a3613d423f8bc59e973987f95124bea84c6",
     "BondChecksRevision.lean": "318785946def62ed65f5f822c83a2adb1233b99a509694efaf5562bad713b810",
@@ -9803,7 +9869,7 @@
     "CharacterizationsChecks/Context.lean": "c4dff59344c49e2f9fa64f6932130d619168d11c4650f8c609398d25b1859688",
     "CharacterizationsChecks/Order.lean": "b0430f90570fd7c8c26b2e19d7813231b3234d1a909303a44d5a4f103376aea3",
     "CharacterizationsChecks/Quotient.lean": "c88fd2422fb0ae7b9ac06c43b3b6583a392376abe4374024e9e5c89fc62d5857",
-    "AxiomAudit.lean": "3fe8d168dbcec67318685a4b189468c417138512168f12a14def98bf5f86811a",
+    "AxiomAudit.lean": "24e3221edf52f61d2e47390b155af1a690bc72c794ccada02fba40c9f76eef26",
     "lakefile.toml": "b74e6d4687cc5b00a4c8085861a590110eb145637f1b402af7a63813a874447a",
     "lake-manifest.json": "1b34dd39b032e0a66a06a0baa38eaa3dd6ae6bf045199f7ded253bebd426fcae",
     "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"

@@ -1,7 +1,7 @@
 # Lattice-Theoretic Bonds: Functional Normalization and Image Factorization
 
 Lean formalization accompanying the paper by Levan Tsinadze.
-Release `bondcatpownorms-v1.8` pins Lean 4.37.0, Mathlib v4.37.0
+Release `bondcatpownorms-v1.9` pins Lean 4.37.0, Mathlib v4.37.0
 and the dependency revisions in [lake-manifest.json](lake-manifest.json).
 Each paper in the containing repository is an independent Lake project.
 
@@ -70,12 +70,17 @@ steps are `least_closed` and `bottom_restriction_example`. They explain
 why the least carrier assertion requires closed objects.
 
 The same declarations accept any row index map `e` satisfying the
-incidence identity, provided both contexts are given. For arbitrary
-monics see [BondChecksFactorization.lean](BondChecksFactorization.lean).
+incidence identity, provided both contexts are given. For Corollary 10.16
+on arbitrary monics see [BondChecksFactorization.lean](BondChecksFactorization.lean).
 Within `BondChecks.FactorizationChecks`, `image_least` gives the unique
 comparison into the proposed subobject. The two concrete tests are
 `factors_through_mono_iff` and `mono_factor_epi_iff`. They use
 `closed_image_range` to remove the closure from the image of the monic.
+
+In the same file, `BondChecks.SupComparison.factors_through_injective_iff`
+proves the range test directly for join-preserving maps. The lemmas
+`sup_map`, `sup_image` and `sup_map_injective` compare this test with the
+map on closed extents, its range in the target and the monic hypothesis.
 
 ## Comparing the middle contexts
 

@@ -212,7 +212,7 @@ noncomputable def bondConceptEquivalence : LatticeContext.{v} ≌ ConceptContext
 noncomputable def bondConceptAdjunction : bondConceptEquivalence.{v}.functor ⊣
     bondConceptEquivalence.inverse := bondConceptEquivalence.toAdjunction
 
-/-- The equivalence acts by the exact canonical object component stated in Corollary 10.2. -/
+/-- The equivalence acts by the canonical object component described after Corollary 8.3. -/
 theorem bondConcept_object_component {C D : LatticeContext.{v}} (R : C ⟶ D)
     (a : C.context.Extent) :
     ((bondConceptEquivalence.functor.map R).hom.obj a).val = R.representative.obj a.val := by

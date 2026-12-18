@@ -606,6 +606,16 @@
       "correspondence": "Use the inclusion for e. The target restriction keeps every attribute. The closed image of its objects contains the bond image exactly when a factor exists. Equality characterizes epicity of the factor. For closed objects this yields literal minimality, with attainment by Theorem 10.11."
     },
     {
+      "label": "cor:subcontexts:monic-image",
+      "declarations": [
+        "BondChecks.ImageChecks.factor_isIso_of_monic",
+        "BondChecks.FactorizationChecks.closed_image_range",
+        "BondChecks.FactorizationChecks.factors_through_mono_iff",
+        "BondChecks.FactorizationChecks.mono_factor_epi_iff"
+      ],
+      "correspondence": "For any monic into the same target, Corollary 10.12 identifies its source with its image context. Corollary 10.15 then tests existence by inclusion of the two target images and epicity by equality."
+    },
+    {
       "label": "cor:point-representatives",
       "declarations": [
         "BondChecks.DirectImages.represented_iff",
@@ -633,12 +643,13 @@
       ]
     },
     {
-      "topic": "End of Section 10.3 and conclusion. For an arbitrary monic into the same target, inclusion of the two images tests existence of a factor and equality tests its epicity",
+      "topic": "After Corollary 10.16, the range test in Sup and its interpretation on closed extents. Applying an injective map detects the join identity, including the empty join.",
       "declarations": [
-        "BondChecks.ImageChecks.factor_isIso_of_monic",
-        "BondChecks.FactorizationChecks.closed_image_range",
-        "BondChecks.FactorizationChecks.factors_through_mono_iff",
-        "BondChecks.FactorizationChecks.mono_factor_epi_iff"
+        "BondChecks.Categorical.bondSupEquivalence",
+        "BondChecks.SupComparison.factors_through_injective_iff",
+        "BondChecks.SupComparison.sup_map",
+        "BondChecks.SupComparison.sup_image",
+        "BondChecks.SupComparison.sup_map_injective"
       ]
     },
     {
@@ -855,8 +866,8 @@
   "deferred_results": [],
   "deferred_displays": [],
   "expected_counts": {
-    "active_results": 50,
-    "active_proofs": 48,
+    "active_results": 51,
+    "active_proofs": 49,
     "deferred_results": 0,
     "deferred_proofs": 0,
     "deferred_displays": 0

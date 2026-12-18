@@ -390,6 +390,10 @@ import BondChecksFactorization
 #print axioms BondChecks.FactorizationChecks.closed_image_range
 #print axioms BondChecks.FactorizationChecks.factors_through_mono_iff
 #print axioms BondChecks.FactorizationChecks.mono_factor_epi_iff
+#print axioms BondChecks.SupComparison.factors_through_injective_iff
+#print axioms BondChecks.SupComparison.sup_map
+#print axioms BondChecks.SupComparison.sup_image
+#print axioms BondChecks.SupComparison.sup_map_injective
 #print axioms BondChecks.ImageChecks.Image
 #print axioms BondChecks.ImageChecks.phi
 #print axioms BondChecks.ImageChecks.image_closed

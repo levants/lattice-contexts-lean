@@ -1,11 +1,11 @@
 {
-  "formal_environment_count": 61,
-  "formal_result_count": 50,
-  "local_proof_block_count": 48,
-  "covered_result_count": 50,
-  "covered_local_proof_block_count": 48,
-  "active_result_count": 50,
-  "active_local_proof_block_count": 48,
+  "formal_environment_count": 62,
+  "formal_result_count": 51,
+  "local_proof_block_count": 49,
+  "covered_result_count": 51,
+  "covered_local_proof_block_count": 49,
+  "active_result_count": 51,
+  "active_local_proof_block_count": 49,
   "deferred_result_count": 0,
   "deferred_local_proof_block_count": 0,
   "deferred_display_count": 0,
@@ -769,7 +769,19 @@
       "line": 354,
       "statement_sha256": "28181d6043384946040349b4ef7aa98ee96c12e0ffecdda0eedd4d1384b87678",
       "proofs": [
-        "f8b15c4a91879a44a4b2174f35749c40c387cf398efd051c52f8c112a597ccd1"
+        "ca887c5a67dd2986f49305447ae34a52df436863b850b22244e9a31b7d2b1ad8"
+      ]
+    },
+    {
+      "kind": "corollary",
+      "label": "cor:subcontexts:monic-image",
+      "scope": "active",
+      "aliases": [],
+      "file": "sections/parts/subcontext-images.tex",
+      "line": 404,
+      "statement_sha256": "cc0ea4e8bb1010360ba49457f2928f8e91a58c0fbfc6403257ddc1e68baa9426",
+      "proofs": [
+        "e1e448201fb49a0733c6b39238ec0f1a69088bfb5956a96b0abc408fdd2da539"
       ]
     },
     {
@@ -778,15 +790,15 @@
       "scope": "active",
       "aliases": [],
       "file": "sections/discussion.tex",
-      "line": 53,
+      "line": 49,
       "statement_sha256": "0a1968754d8ed0959f8d10872552b789707a8ad53af5cf6330b4ac2ebbf9b261",
       "proofs": [
         "84837d81ee6c2d82e1ce4cfb6e0764048e867d7d191778dab0406564b487a9e4"
       ]
     }
   ],
-  "coverage_manifest_sha256": "630df1203e91512676a94faa9f60b7db4865bce97383d49fe3e03acb1032e6e5",
-  "formalization_evidence_sha256": "8313479f769bd302a8997a7fdb2272d6bd00c5ddce8008577c56110de8274e29",
+  "coverage_manifest_sha256": "a24cda3a7fd95be007e128ba7614ca6d89b2a8477e917d69463bb9965e5e31af",
+  "formalization_evidence_sha256": "bca86fbef6b8c7d1b757ae432f7c7fd4ac094861679c317e7fbf4c9ba4734c24",
   "manuscript_sources_sha256": {
     "bondcatpownorms.tex": "7a62d620b48bea5685937c3cc81fc8a2c14384cf5500e6705b1d9b26bebdfd34",
     "config/preamble.tex": "9473cbc1cac19209f6eef827dadd8fe5b3d3a1757771a703b7012547a469522d",
@@ -794,8 +806,8 @@
     "config/notation.tex": "0c9297f984549acac6dd0e2403e8fae6aeef9d1d3200095d10866fec2a365c7a",
     "config/metadata.tex": "949baf1cb9c666b2baaf0b386429216136e48c5f854400821870c21bd9d0585b",
     "sections/abstract.tex": "a7a8fd8b253b54162106c7ba2c9ed1f318da8376191a4d694661ec99a8239023",
-    "sections/introduction.tex": "ecba99c40567e7feca06aa1ff2725a1c0f5e2d612dbb7e9d7a5d2e0193f56c39",
-    "sections/related.tex": "1be921ab1938f65289af07baa68bbdaab3ee882d32197972f7843293629db9c3",
+    "sections/introduction.tex": "f8a053b52f7bc467e2329ac73d507a9cc8e8c31d4472e288d627b1a2f09481a3",
+    "sections/related.tex": "bb34171dbc3062f9bd25db3d7ce1240cf95b260cdd94ebe02ef62937ca52fb97",
     "sections/contexts-and-bonds.tex": "abbacba3fb439e8efc0554ad509660ce2dc71d075b452f4329c64aaf4e8cf98d",
     "sections/composition.tex": "2fa495d70984a9149eff61aa9e4d036f9168923737201b6b5b8614775b97e236",
     "sections/parts/composition-introduction.tex": "ef9ad35981cec3fc9c275f5c715f2b2aa0e418ea3b80e2b2962479716abd4308",
@@ -822,9 +834,9 @@
     "sections/subcontexts-and-images.tex": "3a5f97047e0af81c472a73eb42fc83d8d6b5138bd518dc7440ec9e4ca850b1fb",
     "sections/parts/subcontext-monics-epics.tex": "1f21fae6180d614aecac91ac994c34a806ddd1c9805e41a61ab32f0579f693ad",
     "sections/parts/subcontext-restrictions.tex": "c1f9377705bd63b94d36b27c18cb26b8ee9194bb5e75724779065c3252ecf244",
-    "sections/parts/subcontext-images.tex": "c650b67c816eb74936325ae55fc38c3d88616e67f5427eca4a7eb160250c005e",
-    "sections/discussion.tex": "debdc05f6f438f1d8c90744b4b9e6ff1b4a650242630eb46bd8d4f0cd6a712e1",
-    "sections/conclusion.tex": "dc5ea15e9e2854079eb73b0721ee5f468a57477475067bff7a2f610920b70d6b",
-    "sections/ai-assistance.tex": "94bc8f2dcf052881ca4bd543d12a17bca34576d260c4858260fe8dc0f5ec7777"
+    "sections/parts/subcontext-images.tex": "8884358ceb53263302f38b2020fda391bba08079047d4ce06045fb5076a661fc",
+    "sections/discussion.tex": "63a2a4e55f196dcfa70948c7ea73e53872254675b43f2d2d78fde2d2a24948cd",
+    "sections/conclusion.tex": "0dcc204f4b0a25709899077ef9fcafe1a96d003abebc2ae0c56ed78656f45a8d",
+    "sections/ai-assistance.tex": "74b36e20c0c3eb97de3fd17026d065025f48d0508d6a05d64badb2a2c586ca61"
   }
 }

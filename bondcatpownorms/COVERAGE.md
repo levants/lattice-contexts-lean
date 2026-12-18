@@ -1,6 +1,6 @@
 # Correspondence between the paper and Lean
 
-[RESULTS.md](RESULTS.md) lists all 50 numbered results. The manuscript gives 48
+[RESULTS.md](RESULTS.md) lists all 51 numbered results. The manuscript gives 49
 local proofs. Lemma 6.2 and Theorem 6.3 use Lemma 3.10 and Proposition 4.10
 of the companion paper, respectively. Both results are also checked in Lean.
 Ten definitions and one remark are indexed separately in [coverage-checks.json](coverage-checks.json).
@@ -40,13 +40,19 @@ supplies the factorization through the image itself. The total
 two-element example uses predicates on a singleton for each chain
 and predicates on the empty type for the singleton restriction.
 
-The final paragraph of Section 10.3 allows different attribute lattices.
+Corollary 10.16 allows different attribute lattices.
 Its input is an arbitrary Mathlib `Mono m` with the same target as `R`.
 Both `imageSet R` and `imageSet m` are subsets of that target's object
 lattice. The first factor of `m` is invertible by Corollary 10.12.
 Composing with this isomorphism reduces the two tests to Corollary 10.15
 for the closed carrier of the image of `m`. Composition in Lean is written
 in diagrammatic order, so `q ≫ m = R` means that m follows q.
+
+The comparison after Corollary 10.16 uses the actual map of
+`bondSupEquivalence`. Its domain and codomain consist of closed extents.
+The lemma `sup_image` forgets the proof of closedness to express the
+range as a subset of the original target lattice. The join-preservation
+test in Sup uses all predicates, including the empty predicate.
 
 The axiom audit checks every indexed named theorem and definition,
 including data definitions whose fields contain proofs. Category and

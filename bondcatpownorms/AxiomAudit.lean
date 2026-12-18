@@ -386,6 +386,10 @@ import BondChecksFactorization
 #print axioms BondChecks.FactorizationChecks.epi_mono_lifting
 #print axioms BondChecks.FactorizationChecks.epiMonoWeakFactorization
 #print axioms BondChecks.RestrictionChecks.restriction_join_criterion
+#print axioms BondChecks.FactorizationChecks.image_least
+#print axioms BondChecks.FactorizationChecks.closed_image_range
+#print axioms BondChecks.FactorizationChecks.factors_through_mono_iff
+#print axioms BondChecks.FactorizationChecks.mono_factor_epi_iff
 #print axioms BondChecks.ImageChecks.Image
 #print axioms BondChecks.ImageChecks.phi
 #print axioms BondChecks.ImageChecks.image_closed

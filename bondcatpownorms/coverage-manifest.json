@@ -616,6 +616,32 @@
   ],
   "supplementary": [
     {
+      "topic": "Before Corollary 10.15, the image inclusion represents the least subobject through which the bond factors by the diagonal in Proposition 10.14",
+      "declarations": [
+        "BondChecks.FactorizationChecks.diagonal_unique",
+        "BondChecks.FactorizationChecks.image_least"
+      ]
+    },
+    {
+      "topic": "After Corollary 10.15, indexing target rows along any function with the stated incidence identity gives a monic bond and the same two tests",
+      "declarations": [
+        "BondChecks.Subcontexts.inclusionBond",
+        "BondChecks.Subcontexts.inclusion_generators",
+        "BondChecks.Subcontexts.inclusion_mono",
+        "BondChecks.RestrictionChecks.factors_iff",
+        "BondChecks.RestrictionChecks.factor_epi_iff"
+      ]
+    },
+    {
+      "topic": "End of Section 10.3 and conclusion. For an arbitrary monic into the same target, inclusion of the two images tests existence of a factor and equality tests its epicity",
+      "declarations": [
+        "BondChecks.ImageChecks.factor_isIso_of_monic",
+        "BondChecks.FactorizationChecks.closed_image_range",
+        "BondChecks.FactorizationChecks.factors_through_mono_iff",
+        "BondChecks.FactorizationChecks.mono_factor_epi_iff"
+      ]
+    },
+    {
       "topic": "After Corollary 10.15, the identity on a total two-element context factors epically through the bottom object although its image is the singleton top",
       "declarations": [
         "BondChecks.RestrictionChecks.bottom_incidence",

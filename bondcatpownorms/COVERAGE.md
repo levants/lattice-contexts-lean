@@ -33,12 +33,20 @@ leaving the consequence to an informal category-theoretic argument.
 
 For Corollary 10.15, `H` and `J` have the same attribute lattice.
 The hypothesis `h` identifies incidence in `H` with incidence along
-the object map `e` into `J`. The paper takes `e` to be the inclusion
-of a complete subset with its inherited order. The proof uses only
+the object map `e` into `J`. The numbered statement takes `e` to be the inclusion
+of a complete subset with its inherited order. The extension uses only
 the incidence identity and the context structures. Theorem 10.11
 supplies the factorization through the image itself. The total
 two-element example uses predicates on a singleton for each chain
 and predicates on the empty type for the singleton restriction.
+
+The final paragraph of Section 10.3 allows different attribute lattices.
+Its input is an arbitrary Mathlib `Mono m` with the same target as `R`.
+Both `imageSet R` and `imageSet m` are subsets of that target's object
+lattice. The first factor of `m` is invertible by Corollary 10.12.
+Composing with this isomorphism reduces the two tests to Corollary 10.15
+for the closed carrier of the image of `m`. Composition in Lean is written
+in diagrammatic order, so `q ≫ m = R` means that m follows q.
 
 The axiom audit checks every indexed named theorem and definition,
 including data definitions whose fields contain proofs. Category and

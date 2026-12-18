@@ -170,3 +170,73 @@ theorem restriction_join_criterion (I : Context X U) (e : M → X) (he : monoton
     exact ⟨restrictObject I e he hj, fun _ _ ↦ Iff.rfl⟩
 
 end BondChecks.RestrictionChecks
+
+namespace BondChecks.FactorizationChecks
+open CharacterizationsChecks CategoryTheory BondChecks.Categorical
+open BondChecks.ImageChecks BondChecks.RestrictionChecks
+
+/-! ## Testing factorization through any monic (Section 10.3)
+
+First express the subobject comparison by a diagonal. Then use the
+concrete carrier of the second image to decide whether the diagonal
+exists. The two sources may have unrelated attribute lattices.
+-/
+
+variable {A B C : LatticeContext.{u}}
+
+/-- The image is the least subobject through which the bond factors.
+The diagonal is unique even if only its composite with the monic is fixed. -/
+theorem image_least (R : A ⟶ B) (m : C ⟶ B) [Mono m] (q : A ⟶ C)
+    (hq : q ≫ m = R) :
+    ∃! d : ofContext (imageContext R) ⟶ C, d ≫ m = inclusion R := by
+  let p : A ⟶ ofContext (imageContext R) := factor R
+  let j : ofContext (imageContext R) ⟶ B := inclusion R
+  have hp : Epi p := factor_epic R
+  have h : p ≫ j = R := factorization R
+  obtain ⟨d, hd, _⟩ := diagonal_unique p m q j (hq.trans h.symm)
+  exact ⟨d, hd.2, fun _ ht ↦ (cancel_mono m).mp (ht.trans hd.2.symm)⟩
+
+/-- The objects of the image context are already closed in the target. -/
+theorem closed_image_range (m : C ⟶ B) :
+    Set.range (fun b : Image m ↦ B.context.c b.val) = imageSet m := by
+  change Set.range (fun b : Image m ↦ B.context.c b.val) =
+    Set.range (fun b : Image m ↦ b.val)
+  exact congrArg Set.range (funext (image_closed m))
+
+/-- For a monic m, factoring through m is equivalent to containment of
+the two images as subsets of the original target object lattice. -/
+theorem factors_through_mono_iff (R : A ⟶ B) (m : C ⟶ B) [hm : Mono m] :
+    (∃ q : A ⟶ C, q ≫ m = R) ↔ imageSet R ⊆ imageSet m := by
+  let p : C ⟶ ofContext (imageContext m) := factor m
+  let j : ofContext (imageContext m) ⟶ B := inclusion m
+  have hp : IsIso p := factor_isIso_of_monic m hm
+  have h : p ≫ j = m := factorization m
+  have htest : (∃ q : A ⟶ ofContext (imageContext m), q ≫ j = R) ↔
+      imageSet R ⊆ imageSet m := by
+    rw [← closed_image_range m]
+    exact factors_iff R (imageContext m) Subtype.val (imageContext_incidence m)
+  rw [← htest]
+  constructor
+  · rintro ⟨q, hq⟩
+    exact ⟨q ≫ p, by rw [Category.assoc, h, hq]⟩
+  · rintro ⟨q, hq⟩
+    have hj : inv p ≫ m = j := by
+      apply (cancel_epi p).mp
+      rw [IsIso.hom_inv_id_assoc, h]
+    exact ⟨q ≫ inv p, by rw [Category.assoc, hj, hq]⟩
+
+/-- Passing to the image context of m preserves and reflects epicity
+of the first factor, since p is an isomorphism. -/
+theorem mono_factor_epi_iff (R : A ⟶ B) (m : C ⟶ B) [hm : Mono m]
+    (q : A ⟶ C) (hq : q ≫ m = R) :
+    Epi q ↔ imageSet R = imageSet m := by
+  let p : C ⟶ ofContext (imageContext m) := factor m
+  let j : ofContext (imageContext m) ⟶ B := inclusion m
+  have hp : IsIso p := factor_isIso_of_monic m hm
+  have h : p ≫ j = m := factorization m
+  have hq' : (q ≫ p) ≫ j = R := by rw [Category.assoc, h, hq]
+  rw [← epi_comp_iff_of_isIso q p, ← closed_image_range m]
+  exact factor_epi_iff R (imageContext m) Subtype.val (imageContext_incidence m)
+    (q ≫ p) hq'
+
+end BondChecks.FactorizationChecks

@@ -1,5 +1,2 @@
-✔ [1887/1895] Built BondChecksImage (2.8s)
-✔ [1889/1895] Built BondChecksUniqueness (498ms)
-✔ [1891/1895] Built BondChecksCarrierModels (594ms)
-✔ [1893/1895] Built BondChecksFactorization (733ms)
+✔ [1893/1895] Built BondChecksFactorization (685ms)
 Build completed successfully (1895 jobs).

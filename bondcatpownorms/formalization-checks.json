@@ -1,8 +1,8 @@
 {
   "root_module": "BondChecksFactorization",
   "lean_version": "Lean (version 4.37.0, arm64-apple-darwin24.6.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)",
-  "theorem_count": 431,
-  "audited_declaration_count": 701,
+  "theorem_count": 435,
+  "audited_declaration_count": 705,
   "theorems": [
     {
       "name": "BondChecks.Bond.ext",
@@ -1347,6 +1347,30 @@
       "kind": "theorem",
       "file": "BondChecksFactorization.lean",
       "line": 147
+    },
+    {
+      "name": "BondChecks.FactorizationChecks.image_least",
+      "kind": "theorem",
+      "file": "BondChecksFactorization.lean",
+      "line": 189
+    },
+    {
+      "name": "BondChecks.FactorizationChecks.closed_image_range",
+      "kind": "theorem",
+      "file": "BondChecksFactorization.lean",
+      "line": 200
+    },
+    {
+      "name": "BondChecks.FactorizationChecks.factors_through_mono_iff",
+      "kind": "theorem",
+      "file": "BondChecksFactorization.lean",
+      "line": 208
+    },
+    {
+      "name": "BondChecks.FactorizationChecks.mono_factor_epi_iff",
+      "kind": "theorem",
+      "file": "BondChecksFactorization.lean",
+      "line": 230
     },
     {
       "name": "BondChecks.ImageChecks.image_closed",
@@ -4909,6 +4933,30 @@
       "line": 147
     },
     {
+      "name": "BondChecks.FactorizationChecks.image_least",
+      "kind": "theorem",
+      "file": "BondChecksFactorization.lean",
+      "line": 189
+    },
+    {
+      "name": "BondChecks.FactorizationChecks.closed_image_range",
+      "kind": "theorem",
+      "file": "BondChecksFactorization.lean",
+      "line": 200
+    },
+    {
+      "name": "BondChecks.FactorizationChecks.factors_through_mono_iff",
+      "kind": "theorem",
+      "file": "BondChecksFactorization.lean",
+      "line": 208
+    },
+    {
+      "name": "BondChecks.FactorizationChecks.mono_factor_epi_iff",
+      "kind": "theorem",
+      "file": "BondChecksFactorization.lean",
+      "line": 230
+    },
+    {
       "name": "BondChecks.ImageChecks.Image",
       "kind": "definition",
       "file": "BondChecksImage.lean",
@@ -8468,6 +8516,26 @@
     "BondChecks.RestrictionChecks.restriction_join_criterion": [
       "Classical.choice"
     ],
+    "BondChecks.FactorizationChecks.image_least": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.FactorizationChecks.closed_image_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.FactorizationChecks.factors_through_mono_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.FactorizationChecks.mono_factor_epi_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "BondChecks.ImageChecks.Image": [
       "Classical.choice"
     ],
@@ -9723,7 +9791,7 @@
     "BondChecksComparison.lean": "a6662a3812d43c291e730f1438b812c17b19fda2c398813a7a25092c7f08113d",
     "BondChecksComplete.lean": "30555396a4cd1c32d6160b8d92f536123d07579a259fbdd03521071cbec1dd1c",
     "BondChecksExamples.lean": "8126b720404e0e20258cd1e6ec930a7f6a545841c2f212f73d5cf2ef8df269da",
-    "BondChecksFactorization.lean": "ff80886de0f07bf69ba7b1c759f4d134d501fb398d2d576770a9828ae8ab27ec",
+    "BondChecksFactorization.lean": "b1ef4ea3e9de7240dca19f0e25c0f7eae3a50537bbcb06b85d1309077e14e0df",
     "BondChecksImage.lean": "425cddb06d2e362c8f32d5c7ae70d29f90f5e5d9b372c93e490a86e30abe653a",
     "BondChecksMonics.lean": "09572dc2cfbdc1e6ae8b85155d645a3613d423f8bc59e973987f95124bea84c6",
     "BondChecksRevision.lean": "318785946def62ed65f5f822c83a2adb1233b99a509694efaf5562bad713b810",
@@ -9735,7 +9803,7 @@
     "CharacterizationsChecks/Context.lean": "c4dff59344c49e2f9fa64f6932130d619168d11c4650f8c609398d25b1859688",
     "CharacterizationsChecks/Order.lean": "b0430f90570fd7c8c26b2e19d7813231b3234d1a909303a44d5a4f103376aea3",
     "CharacterizationsChecks/Quotient.lean": "c88fd2422fb0ae7b9ac06c43b3b6583a392376abe4374024e9e5c89fc62d5857",
-    "AxiomAudit.lean": "5227fee7a53082b3dad227ebb3a6cb44d3ad858d0d0ecc82c269675d59071e91",
+    "AxiomAudit.lean": "3fe8d168dbcec67318685a4b189468c417138512168f12a14def98bf5f86811a",
     "lakefile.toml": "b74e6d4687cc5b00a4c8085861a590110eb145637f1b402af7a63813a874447a",
     "lake-manifest.json": "1b34dd39b032e0a66a06a0baa38eaa3dd6ae6bf045199f7ded253bebd426fcae",
     "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"

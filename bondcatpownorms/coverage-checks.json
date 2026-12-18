@@ -754,7 +754,7 @@
         "eq:subcontexts-orthogonal-diagonal"
       ],
       "file": "sections/parts/subcontext-images.tex",
-      "line": 301,
+      "line": 306,
       "statement_sha256": "1e7c1c415aa2b9b0c27ca5aa54f15b8dd53f84a4dd457850e51050a9e1622eed",
       "proofs": [
         "322e767c90259e069a530ece8715d8e9eeb05b44e679a2ff8cee1c564a47f3ab"
@@ -766,10 +766,10 @@
       "scope": "active",
       "aliases": [],
       "file": "sections/parts/subcontext-images.tex",
-      "line": 350,
-      "statement_sha256": "143ef5d0423212dc3ae118c7fbf81af887b6bbca2e10fd64de9c41975de666fe",
+      "line": 354,
+      "statement_sha256": "28181d6043384946040349b4ef7aa98ee96c12e0ffecdda0eedd4d1384b87678",
       "proofs": [
-        "0045d67572046372c74dd4032f53ef615cc5f77475670cf6e10af9b4123e06f8"
+        "f8b15c4a91879a44a4b2174f35749c40c387cf398efd051c52f8c112a597ccd1"
       ]
     },
     {
@@ -785,15 +785,15 @@
       ]
     }
   ],
-  "coverage_manifest_sha256": "3bb1d77503f980793102ebf4e98791ac9d832e636025f23868783f89f37854e7",
-  "formalization_evidence_sha256": "94d05f97e3b9158906baf94fd1489a8e99aa74f491df189ab5978ca5683e6da1",
+  "coverage_manifest_sha256": "630df1203e91512676a94faa9f60b7db4865bce97383d49fe3e03acb1032e6e5",
+  "formalization_evidence_sha256": "8313479f769bd302a8997a7fdb2272d6bd00c5ddce8008577c56110de8274e29",
   "manuscript_sources_sha256": {
     "bondcatpownorms.tex": "7a62d620b48bea5685937c3cc81fc8a2c14384cf5500e6705b1d9b26bebdfd34",
     "config/preamble.tex": "9473cbc1cac19209f6eef827dadd8fe5b3d3a1757771a703b7012547a469522d",
     "config/external-references.tex": "61e3e9e01afa80e3bf79463992ca5adf6a4d5bc5a8069f3cd881329b6bdef802",
     "config/notation.tex": "0c9297f984549acac6dd0e2403e8fae6aeef9d1d3200095d10866fec2a365c7a",
     "config/metadata.tex": "949baf1cb9c666b2baaf0b386429216136e48c5f854400821870c21bd9d0585b",
-    "sections/abstract.tex": "e1983c78ec9b8176feb5dbbb55088731f5227ca4bbd057e2ae45b07421e0f5a4",
+    "sections/abstract.tex": "a7a8fd8b253b54162106c7ba2c9ed1f318da8376191a4d694661ec99a8239023",
     "sections/introduction.tex": "ecba99c40567e7feca06aa1ff2725a1c0f5e2d612dbb7e9d7a5d2e0193f56c39",
     "sections/related.tex": "1be921ab1938f65289af07baa68bbdaab3ee882d32197972f7843293629db9c3",
     "sections/contexts-and-bonds.tex": "abbacba3fb439e8efc0554ad509660ce2dc71d075b452f4329c64aaf4e8cf98d",
@@ -822,9 +822,9 @@
     "sections/subcontexts-and-images.tex": "3a5f97047e0af81c472a73eb42fc83d8d6b5138bd518dc7440ec9e4ca850b1fb",
     "sections/parts/subcontext-monics-epics.tex": "1f21fae6180d614aecac91ac994c34a806ddd1c9805e41a61ab32f0579f693ad",
     "sections/parts/subcontext-restrictions.tex": "c1f9377705bd63b94d36b27c18cb26b8ee9194bb5e75724779065c3252ecf244",
-    "sections/parts/subcontext-images.tex": "961220213cbbb70667f2f2840aff439e9107f0a3bac8a05530adef5a391939b2",
+    "sections/parts/subcontext-images.tex": "c650b67c816eb74936325ae55fc38c3d88616e67f5427eca4a7eb160250c005e",
     "sections/discussion.tex": "debdc05f6f438f1d8c90744b4b9e6ff1b4a650242630eb46bd8d4f0cd6a712e1",
-    "sections/conclusion.tex": "8df6b63ba2cd568a6cb00c0fc9d137a9c1f10c9aa8b458d8cf1fb152d93235fd",
-    "sections/ai-assistance.tex": "9e26b3d64748093bf8da5df3d6eaead97a08ebff76be25923795b370ce85fae9"
+    "sections/conclusion.tex": "dc5ea15e9e2854079eb73b0721ee5f468a57477475067bff7a2f610920b70d6b",
+    "sections/ai-assistance.tex": "94bc8f2dcf052881ca4bd543d12a17bca34576d260c4858260fe8dc0f5ec7777"
   }
 }

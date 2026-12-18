@@ -7,7 +7,7 @@ toolchain, dependencies and guide to the formal statements.
 | Paper | Lean project | Version |
 | --- | --- | --- |
 | *Characterizations and Completion of Infomorphisms of Lattice-Theoretic Contexts* | [characterizations](characterizations/README.md) | [characterizations-v1.4](https://github.com/levants/lattice-contexts-lean/tree/characterizations-v1.4/characterizations) |
-| *Lattice-Theoretic Bonds: Functional Normalization and Image Factorization* | [bondcatpownorms](bondcatpownorms/README.md) | [bondcatpownorms-v1.7](https://github.com/levants/lattice-contexts-lean/tree/bondcatpownorms-v1.7/bondcatpownorms) |
+| *Lattice-Theoretic Bonds: Functional Normalization and Image Factorization* | [bondcatpownorms](bondcatpownorms/README.md) | [bondcatpownorms-v1.8](https://github.com/levants/lattice-contexts-lean/tree/bondcatpownorms-v1.8/bondcatpownorms) |
 | *Limits and Colimits of Lattice-Theoretic Contexts: Bonds and Infomorphisms* | [bondinfolimits](bondinfolimits/README.md) | [bondinfolimits-v1.2](https://github.com/levants/lattice-contexts-lean/tree/bondinfolimits-v1.2/bondinfolimits) |
 | *Scale Measures between Lattice-Theoretic Contexts: Limits and Colimits of Object Maps* | [scalemeasures](scalemeasures/README.md) | [scalemeasures-v1.1](https://github.com/levants/lattice-contexts-lean/tree/scalemeasures-v1.1/scalemeasures) |
 

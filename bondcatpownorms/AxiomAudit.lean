@@ -327,6 +327,15 @@ import BondChecksFactorization
 #print axioms BondChecks.Categorical.classicalExampleTarget
 #print axioms BondChecks.Categorical.classicalExampleBond
 #print axioms BondChecks.Categorical.classical_example_no_representative
+#print axioms BondChecks.Categorical.rowTestSource
+#print axioms BondChecks.Categorical.rowTestPoint
+#print axioms BondChecks.Categorical.rowTestPoint_row
+#print axioms BondChecks.Categorical.rowTestBond_power_witness
+#print axioms BondChecks.Categorical.rowTestBond
+#print axioms BondChecks.Categorical.rowTestBond_columns
+#print axioms BondChecks.Categorical.rowTestBond_no_representative
+#print axioms BondChecks.Categorical.total_identity_top
+#print axioms BondChecks.Categorical.total_identity_not_preservesJoins
 #print axioms BondChecks.Categorical.transposed_F
 #print axioms BondChecks.Categorical.transposed_G
 #print axioms BondChecks.Categorical.transposed_c

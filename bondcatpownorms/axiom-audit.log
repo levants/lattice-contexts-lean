@@ -325,6 +325,15 @@
 'BondChecks.Categorical.classicalExampleTarget' does not depend on any axioms
 'BondChecks.Categorical.classicalExampleBond' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.classical_example_no_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.Categorical.rowTestSource' does not depend on any axioms
+'BondChecks.Categorical.rowTestPoint' does not depend on any axioms
+'BondChecks.Categorical.rowTestPoint_row' does not depend on any axioms
+'BondChecks.Categorical.rowTestBond_power_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.Categorical.rowTestBond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.Categorical.rowTestBond_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.Categorical.rowTestBond_no_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.Categorical.total_identity_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BondChecks.Categorical.total_identity_not_preservesJoins' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.Categorical.transposed_F' depends on axioms: [Classical.choice]
 'BondChecks.Categorical.transposed_G' depends on axioms: [Classical.choice]
 'BondChecks.Categorical.transposed_c' depends on axioms: [Classical.choice]

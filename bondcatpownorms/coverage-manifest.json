@@ -284,10 +284,14 @@
     {
       "label": "bondinfos:ex:minimal-counterexample",
       "declarations": [
-        "BondChecks.Categorical.classicalExampleBond",
-        "BondChecks.Categorical.classical_example_no_representative"
+        "BondChecks.Categorical.rowTestPoint",
+        "BondChecks.Categorical.rowTestPoint_row",
+        "BondChecks.Categorical.rowTestBond",
+        "BondChecks.Categorical.rowTestBond_columns",
+        "BondChecks.Categorical.rowTestBond_no_representative",
+        "BondChecks.Categorical.rowTestBond_power_witness"
       ],
-      "correspondence": "Exact one-point/two-point example, both closed fibers, and impossibility for any infomorphism."
+      "correspondence": "A point infomorphism induces the proper row {a}. Both columns of the full bond have witness c. No point realizes the full row, but the empty object set realizes it in the power context."
     },
     {
       "label": "infoquotients:prop:infomorphism-category-not-complete",
@@ -596,6 +600,13 @@
     }
   ],
   "supplementary": [
+    {
+      "topic": "After Proposition 7.9, the normalized identity on a total two-element context fails to preserve the ambient empty join",
+      "declarations": [
+        "BondChecks.Categorical.total_identity_top",
+        "BondChecks.Categorical.total_identity_not_preservesJoins"
+      ]
+    },
     {
       "topic": "Composition table",
       "declarations": [

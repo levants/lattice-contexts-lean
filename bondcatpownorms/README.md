@@ -1,7 +1,7 @@
 # Lattice-Theoretic Bonds: Functional Normalization and Image Factorization
 
 Lean formalization accompanying the paper by Levan Tsinadze.
-Release `bondcatpownorms-v1.5` pins Lean 4.37.0, Mathlib v4.37.0
+Release `bondcatpownorms-v1.6` pins Lean 4.37.0, Mathlib v4.37.0
 and the dependency revisions in [lake-manifest.json](lake-manifest.json).
 Each paper in the containing repository is an independent Lake project.
 
@@ -34,6 +34,20 @@ explains carriers, universes, examples and the scope of the audit.
 | [BondChecksFactorization.lean](BondChecksFactorization.lean) | Strong bond uniqueness, restriction criterion, unique diagonals, Mathlib factorization and lifting classes |
 | [BondChecksCarrierModels.lean](BondChecksCarrierModels.lean) | Recognition of direct images, comparison with the polarity factorization, and the three-point image |
 | [CharacterizationsChecks/](CharacterizationsChecks/) | Six copied and rebuilt companion foundation modules |
+
+## Examples on the original carriers
+
+In [BondChecksComplete.lean](BondChecksComplete.lean), the total context
+on two copies of the powerset of a singleton models the example after
+Proposition 7.9. Its normalized identity is constant at the full set.
+The proof of `total_identity_not_preservesJoins` tests the empty family.
+
+For Example 7.10, `rowTestSource` has one object and two attributes.
+The map `rowTestPoint` selects the first target object. Both columns of
+`rowTestBond` are represented by the first source attribute. No target
+point realizes its full row. The empty subset does in the power context,
+as checked by `rowTestBond_power_witness`. The earlier empty-incidence
+example remains a separate regression test.
 
 ## Direct images on power contexts
 

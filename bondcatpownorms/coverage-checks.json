@@ -22,7 +22,7 @@
       "aliases": [],
       "file": "sections/contexts-and-bonds.tex",
       "line": 46,
-      "statement_sha256": "c50b760a6cfd3af5723cb46d0734ade4b1ee00c53f5aeccc4adb8ec4533a1589",
+      "statement_sha256": "516dcf2fa61e9a812a58880f0305c8d7ffa66818adf80ab211041c021f079a30",
       "proofs": []
     },
     {
@@ -34,7 +34,7 @@
       ],
       "file": "sections/contexts-and-bonds.tex",
       "line": 74,
-      "statement_sha256": "3c0b6ea31c71e057dc68c352d9d44aeb2412bfdc03a2dcb0d61fe05a5814e3c2",
+      "statement_sha256": "a3f209e3edcaa2ccdfae22b25cf1a2c118f7df22880135ab1a45b9ac60e46eba",
       "proofs": []
     },
     {
@@ -58,7 +58,7 @@
       "line": 168,
       "statement_sha256": "8432bd69e2b8e20e4a07670e74fc724a26bc63b460af24a8dd769cc819dcbc82",
       "proofs": [
-        "277cfd3b908ec36fd6b1612ceb986d2ba5b50a5f8ec0879617a52f42833a99d7"
+        "138732905bb9f00c8fabc9ac8e6871143249fd51ed83f81012407e496adf2ff7"
       ]
     },
     {
@@ -91,10 +91,10 @@
       "scope": "active",
       "aliases": [],
       "file": "sections/parts/classical-composition.tex",
-      "line": 40,
-      "statement_sha256": "051731fe3a8b20a5bc36507a983400504074c317178b34004b292099f825268f",
+      "line": 29,
+      "statement_sha256": "c30c66069ed35592e3b7c80acdc0ee61a52181581e979d59af7c67f82c54bb19",
       "proofs": [
-        "4a94bbb8227d1335f20e5d0f78ac2bb7f317937ace7a8cef0c5de8130af2aa08"
+        "ad7df9be00435084725324ea55e871dbd7247d6e4319f34f3869729ba2b78059"
       ]
     },
     {
@@ -106,7 +106,7 @@
       "line": 7,
       "statement_sha256": "f97ba9a009f3e768adba2d8fbabb1689abc1f1d1d4669ba9e5aaaa6ad7791642",
       "proofs": [
-        "257222c7d0231cf2c1239c127879791ac6872a2ef3910ef11826b45ee22ecd8c"
+        "b43cfd743a56b9be750c00794f7569ece367a0c25cdf82e8f201184b30c26dc0"
       ]
     },
     {
@@ -115,7 +115,7 @@
       "scope": "active",
       "aliases": [],
       "file": "sections/parts/composition-closure.tex",
-      "line": 47,
+      "line": 40,
       "statement_sha256": "8f131ddfa9f4c12e5e735e22e670f24546c834d95d6806c3607e876ff1ebcc32",
       "proofs": [
         "a7d50df0a52701e1cc52d47e819b516f62f36f77a5ddc26228bc6aea853c32cf"
@@ -127,7 +127,7 @@
       "scope": "active",
       "aliases": [],
       "file": "sections/parts/composition-closure.tex",
-      "line": 64,
+      "line": 57,
       "statement_sha256": "a47400e209edf4a25a98b53514d3caae646103137e05ed3bfa68613dcc25f3d5",
       "proofs": [
         "a71fbe6cb2fd33d3fb95947382a2c261f7e2a6d134d0dd9d04517f105b591163"
@@ -139,7 +139,7 @@
       "scope": "active",
       "aliases": [],
       "file": "sections/parts/composition-laws.tex",
-      "line": 11,
+      "line": 7,
       "statement_sha256": "285228332cbaeb4903ba1a2fd6a21485b40f58dfe26e83522a90e8c710fc8ada",
       "proofs": [
         "9926c559bd74ce8fe3786701957cfd5fa2e09a9c474029c70b95154d75eda98d"
@@ -154,7 +154,7 @@
         "categories:eq:associativity"
       ],
       "file": "sections/parts/composition-laws.tex",
-      "line": 35,
+      "line": 31,
       "statement_sha256": "4845ef64649824c54939be0fbb10e8d9181ccc5c3321c77f2e453409a3ab0d36",
       "proofs": [
         "76e044a783e4303ef3abfce208ee10d1303885931361761e1703ecd846241e7d"
@@ -168,7 +168,7 @@
         "categories:eq:classical-realization-functor"
       ],
       "file": "sections/parts/composition-laws.tex",
-      "line": 90,
+      "line": 75,
       "statement_sha256": "ff6be22aa57e022e70975842987d1fec1a2c6a1e5a2eb884634ed03e6f0c46e0",
       "proofs": [
         "87a3fee1f04265444a98f24fc513d63aab9abca34094f265b8376a7bdb6c87bd"
@@ -180,8 +180,8 @@
       "scope": "active",
       "aliases": [],
       "file": "sections/parts/principal-ideals.tex",
-      "line": 16,
-      "statement_sha256": "b51112bb2d81c5212f9e3ee6a4f737cb7bc0287683b20fd0f891b7c72d7750fb",
+      "line": 14,
+      "statement_sha256": "1021f84ad0596e0449a143dd2bc7f114684f0c8d0f6c1421b3a028a3be1792bb",
       "proofs": [
         "db8aa7fa8f611a269bd152a36fe92bfca607490491e949ecf27ae4f103afeeaa"
       ]
@@ -192,8 +192,8 @@
       "scope": "active",
       "aliases": [],
       "file": "sections/parts/principal-ideals.tex",
-      "line": 49,
-      "statement_sha256": "99511d358f28e245905c27f10b25c9daf3c1b291978e76259e680640eec89ba1",
+      "line": 45,
+      "statement_sha256": "9fefccdc98f771fb61c0d59f923cfd1d2c230292ed37f5849f6770580a4cc396",
       "proofs": []
     },
     {
@@ -203,7 +203,7 @@
       "aliases": [],
       "file": "sections/parts/underlying-bonds.tex",
       "line": 9,
-      "statement_sha256": "207bfd67a2bc8f4dfaa3a79ba730d2c7f5f9fe5152f3d2ade9eb7b409f3f2107",
+      "statement_sha256": "5ba442902e3e0dc2ab01f90a24cc42f7a873094c0700e732316ec6f46b0a627a",
       "proofs": [
         "17c43c8140fe25593a4e9cc89491b8364b14705b198940b33263ae646efdc5df"
       ]
@@ -215,7 +215,7 @@
       "aliases": [],
       "file": "sections/parts/underlying-bonds.tex",
       "line": 54,
-      "statement_sha256": "625edc1ba9405d73dd7a53105ce6d9a4a1f62f22484d6d7ce446dc0d81a77a94",
+      "statement_sha256": "66bdd898a95c2ef7f0db4ad5e9d08986c0421d70304699edfb210797b44b0536",
       "proofs": [
         "6206db081818147a630da357ce93a83f64c0f3170fc6458caab3cbaa59d4b1c1"
       ]
@@ -227,7 +227,7 @@
       "aliases": [],
       "file": "sections/parts/underlying-bonds.tex",
       "line": 79,
-      "statement_sha256": "6ae06c81ad2436f2fbf921ad75b4a7c553d2fd3b147c075da0df69e134731518",
+      "statement_sha256": "29ebbe772cb1f3885d715aecb65097692b96fd3afd3ec879215649cbb7301360",
       "proofs": [
         "9519fd1db8c72d9f9c64229c534309d66ff620d20ee76d8ad11ef681ace30db8"
       ]
@@ -240,10 +240,10 @@
         "powerfunctors:eq:power-bond-assignments"
       ],
       "file": "sections/parts/power-lift.tex",
-      "line": 18,
-      "statement_sha256": "4b1877fbc80d089bf6db567011490977f8ab1c1633dd4f84f2dd1e45f36ba643",
+      "line": 12,
+      "statement_sha256": "1396fbdb9ec5c7446bf2d99e4777fa128f6b2e02980cbbd4fa932ca07c74a3f0",
       "proofs": [
-        "f862c1bd127c761e08653d1c0fcfc65ef14b379bb64f68b3e5a83838f90d231b"
+        "47cfaf56e38b6f6123b58ed647f84d9cdbd7e50f803dabd008c929535f3883ea"
       ]
     },
     {
@@ -253,9 +253,9 @@
       "aliases": [],
       "file": "sections/parts/adjoint-equivalences.tex",
       "line": 7,
-      "statement_sha256": "609b78dbac6de81bb9449908ca0c6cfc73a0cf613bf9f69ed466598cf89f3069",
+      "statement_sha256": "15df9848991c0bb5784fa9d8d54c61197ca7837cffff7a07301ac8f094c30326",
       "proofs": [
-        "2c449c50a9b2000ce58bbbd79aa09f6acf514e234ee3dac6aafb9f813f84762d"
+        "47671904b5867e8fc605660a0dfcef45c018b76b5bb3b32493f70b3a0282d9aa"
       ]
     },
     {
@@ -266,10 +266,10 @@
         "powerfunctors:eq:comparison-bonds-inverse"
       ],
       "file": "sections/parts/adjoint-equivalences.tex",
-      "line": 71,
-      "statement_sha256": "fbd00a40a1ba7d08807fc9c17d54819a0a3d478d32c68d087adc5f15728ebcd6",
+      "line": 78,
+      "statement_sha256": "c3a6d8881a57e0206d61e5c83ae3180810f68556c2a73aba116568a7c3fd0557",
       "proofs": [
-        "5d8fc87ec017af94d65ea9da6f6f012057736683d7dabc61aadf57586d04456a"
+        "8ac646b5ac77076cfe8a172f8a8d11ff910f1497091e9e3a479e5f4e71404277"
       ]
     },
     {
@@ -280,10 +280,10 @@
         "powerfunctors:eq:ambidextrous-adjunctions"
       ],
       "file": "sections/parts/adjoint-equivalences.tex",
-      "line": 129,
-      "statement_sha256": "a4085038d59a1d0df4e3d877b38abb2b6e27138cc7ad87cdf13d62a7581d9f4f",
+      "line": 136,
+      "statement_sha256": "870d01b9ea26c184d3002180af8ae1d1e63ada8023dc425d7814b8c847b6b310",
       "proofs": [
-        "32e3485ac3115e9f39dde5c0ac9dacafe211d85acd57ab3fa359b584054bf6b9"
+        "24bdb0cacc2ae0b5af665d54e65073079566510c26f21104d07fe1a0d7b8bb2e"
       ]
     },
     {
@@ -315,7 +315,7 @@
       "aliases": [],
       "file": "sections/infomorphisms.tex",
       "line": 57,
-      "statement_sha256": "6e25ced6fccc1cac93dd7245ca547f88c8b00255c030c18ec96216889aba944b",
+      "statement_sha256": "737ca1c22a54b71c9a004c344afde09fc32272ec2a7505e1cf206ad3c6d45584",
       "proofs": []
     },
     {
@@ -325,7 +325,7 @@
       "aliases": [],
       "file": "sections/infomorphisms.tex",
       "line": 67,
-      "statement_sha256": "9ff33709a2138c0305121fdf5d7ce0fe6b62dd98382fec49e292931f3ccacb22",
+      "statement_sha256": "2e2bc956d6d45638741172cc485cefb38f5d177fa7e5d4c4fa997f4ff32681dd",
       "proofs": [
         "37afdb22277e7a73a5b20451155c901e1ea101955f425acf2320d050ff2fcd51"
       ]
@@ -337,9 +337,9 @@
       "aliases": [],
       "file": "sections/infomorphisms.tex",
       "line": 90,
-      "statement_sha256": "8c4291efc41d4567e66c2c05011ee11302ea18572181211d48ddb9f052c53949",
+      "statement_sha256": "6b9a8312b2958bd97facc14c250a48a6520c7e8dc339dec72d7b60c4a54184cf",
       "proofs": [
-        "766c08c226b3ba9c67c99d1e57d789f9ee4a2cd8a89b50783f020a4fa239df5f"
+        "2433ae8662608ea92e8bfe46033255261d68b448abda18df803af468d5bffc8d"
       ]
     },
     {
@@ -378,9 +378,9 @@
       ],
       "file": "sections/induced-bonds.tex",
       "line": 57,
-      "statement_sha256": "667b146a0b3ba2677ea125872008456d6a43a24e91388ab9498b3f09fbb6aa54",
+      "statement_sha256": "1402d9278873db9cd5bb1da92751246a06d5f2281719e03835470a505fc2e092",
       "proofs": [
-        "0d48ea8cc852b2148d3a3994c51248ba43f0d32f8f1ccbd377bba8a85416aa70"
+        "c3cfd26017a946c821f1634181ce7b1c4a7d7910258a6285af4d425fc35b788a"
       ]
     },
     {
@@ -419,7 +419,7 @@
       "line": 45,
       "statement_sha256": "624778e2875f2ef36e7ae559849992b9e31883bc847c9f6b94f5fd70b1d474ab",
       "proofs": [
-        "dcc9168370c7bcd382c88a15ae867a1b0d4f473d90c8920f845361693baedbfc"
+        "2157cfb8ef35d72099092e2263bd3523f779567e811f119053adf08eb4a90e6d"
       ]
     },
     {
@@ -439,9 +439,9 @@
       "aliases": [],
       "file": "sections/representatives.tex",
       "line": 82,
-      "statement_sha256": "3c8c4d272980567617346c6fba35c6c65b1f5c7d83c6b0b6699c65181a92f924",
+      "statement_sha256": "8beac148c0ffb9b45fbbae24a65662e7ea137749fd67345e7eba72240053916a",
       "proofs": [
-        "17c24f2c49b8e8d49e74d3359574f629827b1a1b7c9b3472c7ded9db8c3643da"
+        "d5ea1a1a0cc54b721093220df509d12e4bf33b998c781e8c98500da6546cce98"
       ]
     },
     {
@@ -462,10 +462,10 @@
       "scope": "active",
       "aliases": [],
       "file": "sections/representatives.tex",
-      "line": 150,
-      "statement_sha256": "362cca39553ce9f022f6d523c3c1018d4ea7e19f6b0882c24ce7c9fe7c6a51ba",
+      "line": 154,
+      "statement_sha256": "eec472f46dc9814e9c7ce88701c02782ce3235f10582ec0fd0b42b4337af0358",
       "proofs": [
-        "13ce66021ba22221e70adbdf6c0962f3423dbca09ef1e9c37aae0ae14ac893ba"
+        "72c539eeb4f9cca80de36ad1f115f1ff2021c7056c878fe608f853afe1626a4b"
       ]
     },
     {
@@ -477,7 +477,7 @@
       "line": 8,
       "statement_sha256": "b9981e27cc04f2dc21edb1f9ae519c1b332aa10d422f74c743c722a2b812d112",
       "proofs": [
-        "6f7c0c0247b7fac71d16dc3def51a784a2203a741c0d29e8b12507d3320f11ae"
+        "a41f5ada65dbd560b7150bc95c18c9df70a805dae5992af04a092527be4f1672"
       ]
     },
     {
@@ -486,8 +486,8 @@
       "scope": "active",
       "aliases": [],
       "file": "sections/quotient.tex",
-      "line": 9,
-      "statement_sha256": "61e4d6d0f338be50cebc9801f1828b4d58d54443deebc24ade36f389ab866647",
+      "line": 7,
+      "statement_sha256": "62b7d830316017d8e1814e5893f16cbff886a0fe947ed90cecc8f16fbc1b764f",
       "proofs": []
     },
     {
@@ -498,8 +498,8 @@
         "infoquotients:eq:concept-bond-isomorphism"
       ],
       "file": "sections/quotient.tex",
-      "line": 96,
-      "statement_sha256": "1d90455e3f0e03f7e669bcb7c91e6ea4d3032da2291ae5b072a40d8221f31a35",
+      "line": 84,
+      "statement_sha256": "120b6007f61c2b974202660bc764186d0ef3e0c2b3b991322568e0374f23f032",
       "proofs": [
         "22bc22ac3a0be3779534f766bae2450da7e942a6e62b045038536b533ddf4088"
       ]
@@ -511,7 +511,7 @@
       "aliases": [],
       "file": "sections/transposed-contexts.tex",
       "line": 6,
-      "statement_sha256": "d9942ced09c77f1f831d6a3693c29671501667b1ba9a4e343ba803068a53796d",
+      "statement_sha256": "fe82ddc5062559dc6c285d176f1e0f1491bb075c29b2816da6c7956e4944a88f",
       "proofs": []
     },
     {
@@ -526,7 +526,7 @@
       ],
       "file": "sections/transposed-contexts.tex",
       "line": 15,
-      "statement_sha256": "6c120bcdf27d0b818e27ed1e4912e030e52520986e55785fd282744baff786df",
+      "statement_sha256": "b761248867df3125ef4224d4c36633952cddac777feb6c311312739462bd0690",
       "proofs": [
         "53d6d189cf9222547bbc996323352d19358b5557df8cae0de2145a447858f738"
       ]
@@ -542,7 +542,7 @@
       ],
       "file": "sections/self-duality.tex",
       "line": 7,
-      "statement_sha256": "a88887fb413f3642a8dd060da94544cca27a1afb353b1d177da1a7f29cda4da9",
+      "statement_sha256": "23cf499fb44169f4b4d023818b6b130c3907ab97e5eb68878e4b7d5412a5ef89",
       "proofs": [
         "fad4a5aa8ae4ee0c220e6d929aad56d3e83d9e6cdefe7d139d4af6012467adbd"
       ]
@@ -556,7 +556,7 @@
       ],
       "file": "sections/dual-bonds.tex",
       "line": 8,
-      "statement_sha256": "2e30f581228ad4a83c58abd93024e56d6579b8c9a1e8c9f9d80393c96b665146",
+      "statement_sha256": "f70bd3d69584b721e215a4d474df946a4a6f74975f3ff6cb380964faf69b0659",
       "proofs": []
     },
     {
@@ -568,7 +568,7 @@
       ],
       "file": "sections/dual-bonds.tex",
       "line": 20,
-      "statement_sha256": "43ec93cbe4c7a58e2cd67f343357e2f64aa95197bf748053029d71016bd19d71",
+      "statement_sha256": "4cf49d3b99922366069e1619a464dc9856f651ba4219cfdbc198550ad82d7f38",
       "proofs": [
         "769fa7859c3f1442747f3a15006b4b79defc180f94f226c350a98c24186a1e1e"
       ]
@@ -585,7 +585,7 @@
       "line": 12,
       "statement_sha256": "e8339b8c17de19361fd3717b286a3192521e33e3fdfa8b55e4ff1af7fad68690",
       "proofs": [
-        "329c0d4771d0b8657b8d01cb17e05a8dbc5a3e686321e547220edcec18a0e970"
+        "0f176e91cb6c3ec508a4227683b83511ba578b836780a322ea149c37ee31191b"
       ]
     },
     {
@@ -646,9 +646,9 @@
       "aliases": [],
       "file": "sections/parts/subcontext-restrictions.tex",
       "line": 16,
-      "statement_sha256": "c17dee5b00a85e9fd3aec936ce2b839edfeaee121209083339a8e0d09c21a9f7",
+      "statement_sha256": "4873c77f746182b2becf5e6ed3b74972d787ebeff07ed001499c9b81bcb150b8",
       "proofs": [
-        "f2d24014c78e95de9839dc5bc3578b52bf57ecbce27a43bd1a8a0c2e053ff9dc"
+        "768b6a1d8bdeef108077f79a92d3358f183a1257d237efa5f64bd829f4817759"
       ]
     },
     {
@@ -674,9 +674,9 @@
       ],
       "file": "sections/parts/subcontext-restrictions.tex",
       "line": 77,
-      "statement_sha256": "1de7937e26e4403b136f716bddb5d72e9288afe92910303f2f5b5449f6b9cb97",
+      "statement_sha256": "c4bca060ea84152cb2ca25fa5ac7b394a1a4c5328e4aae26fcb525ad9011ddca",
       "proofs": [
-        "cf0ed5b2c78a5d9a4ebd0611d49c551918e232cc8c3bb290674879b8843ff93c"
+        "a1f39c34e2e0e1c1de27103b7022dace06cf1effe5e9bc896b368a9cab7b547d"
       ]
     },
     {
@@ -688,9 +688,9 @@
       ],
       "file": "sections/parts/subcontext-images.tex",
       "line": 20,
-      "statement_sha256": "eb43636f5685e4d8beb95d339d685ca98b3a307fa089800c5b1f2fe86a3d990b",
+      "statement_sha256": "05128ffbc7ede88df6b86eb24bd585ca04ed3aa57b8a6f63f8c40d1bdb1b6413",
       "proofs": [
-        "7b20f436bb9bf7235361ab85e882ee06839954202de8f06310a4d2dfeaec17d0"
+        "e37321bcaf8b17814836b4c83aa6e88963739f62066af61e983fb49e95c088ed"
       ]
     },
     {
@@ -700,9 +700,9 @@
       "aliases": [],
       "file": "sections/parts/subcontext-images.tex",
       "line": 64,
-      "statement_sha256": "dfaa0d48e3e1e50e0f727c8971d340e0099b4aef5252b81840618127de433d43",
+      "statement_sha256": "30143c62bff7d1958126c9585f81a849cbd4c4f7808d7b90730e0539acdfc6ab",
       "proofs": [
-        "7300375579bc14a6a2dd0bdc4fbf0e648b6b617debf0ed34e1b867f0c8dfc50d"
+        "07057278c8a454bac05d45d18f593a5aa51dd8942bfbb2dce5e14688f93d1ec3"
       ]
     },
     {
@@ -714,7 +714,7 @@
       ],
       "file": "sections/parts/subcontext-images.tex",
       "line": 110,
-      "statement_sha256": "294a89bb911756500cb9640126d1d062dcdc7183e7ed38fabfd9e2cf5cddfae7",
+      "statement_sha256": "1a17c0c0f2e83ed86af617195b2d6edecc2059ab4b355ea1aa64d1b8d6d5abe6",
       "proofs": [
         "fab48061115db94fb8a2717ab20f26f90a36a682b431f6be08da4936921a8279"
       ]
@@ -726,7 +726,7 @@
       "aliases": [],
       "file": "sections/parts/subcontext-images.tex",
       "line": 141,
-      "statement_sha256": "7ff33983afb61193e1bd5db6a9dbca2b3d34dff52c598c9e0c9cc80340e7a1f4",
+      "statement_sha256": "043e46a65ff6cfc5fc427d51a9e56ce134aa4d188ebbf70c16be97c9e041aeb8",
       "proofs": [
         "4df2da7b6d10987ed6acad613c9543a98d8c0984e0f61651335ef29af437ce23"
       ]
@@ -740,9 +740,9 @@
       ],
       "file": "sections/parts/subcontext-images.tex",
       "line": 161,
-      "statement_sha256": "5ab11dc507c8912b3326e737dce731e9dd426fcabcadce4394cb36d839d8dfec",
+      "statement_sha256": "8c2d35fab04a2159f73a255b161337a161669433bf6ec4f0db53a4c1a7a12e3c",
       "proofs": [
-        "36fb7fd02d400e6914cf7cf2e7ea7ac434759a646da5667484b4a6ee251d78b8"
+        "64b2613e1cb99772272f3cc1414f37ea015d68e94070d58cc6883e6a4fb2566b"
       ]
     },
     {
@@ -755,7 +755,7 @@
       ],
       "file": "sections/parts/subcontext-images.tex",
       "line": 301,
-      "statement_sha256": "2f912deae5681b27766998605c5c06118c7377b1d2e0b6c2a1cb2ebf26e764f2",
+      "statement_sha256": "1e7c1c415aa2b9b0c27ca5aa54f15b8dd53f84a4dd457850e51050a9e1622eed",
       "proofs": [
         "322e767c90259e069a530ece8715d8e9eeb05b44e679a2ff8cee1c564a47f3ab"
       ]
@@ -773,46 +773,46 @@
       ]
     }
   ],
-  "coverage_manifest_sha256": "16cfc5e467fafe3135714f2bf81a6a5ebdfdf16a88231ca485e1fe345815f448",
-  "formalization_evidence_sha256": "c524427524121415103b2eebc42cd2d61e350002e82af539209d11f61f8d5bb8",
+  "coverage_manifest_sha256": "3036af18ccdf4c4b2593af86718231c069dcdb28d84250d7a73f834799b8a6ae",
+  "formalization_evidence_sha256": "d710076860932baa3bbfc1f4e387136715e37bbc5d6531625fab041dc81cd198",
   "manuscript_sources_sha256": {
     "bondcatpownorms.tex": "7a62d620b48bea5685937c3cc81fc8a2c14384cf5500e6705b1d9b26bebdfd34",
     "config/preamble.tex": "9473cbc1cac19209f6eef827dadd8fe5b3d3a1757771a703b7012547a469522d",
-    "config/external-references.tex": "b9095a230783631742b9e8b768b5214f806f8f07a59754804e42931f7be166ae",
+    "config/external-references.tex": "61e3e9e01afa80e3bf79463992ca5adf6a4d5bc5a8069f3cd881329b6bdef802",
     "config/notation.tex": "0c9297f984549acac6dd0e2403e8fae6aeef9d1d3200095d10866fec2a365c7a",
     "config/metadata.tex": "949baf1cb9c666b2baaf0b386429216136e48c5f854400821870c21bd9d0585b",
     "sections/abstract.tex": "17ec679e5fb435f0b6474f6f764d7dec5a755ea207b5df1cb6dec599db40292a",
-    "sections/introduction.tex": "003de0e406a550a8e46af7ef4a20bd01ffde27e80069c8c3a700121267de4441",
-    "sections/related.tex": "7843071caf0dc1e3ea07bb741e4d62f3f641e0665581b31593ede113b547d43c",
-    "sections/contexts-and-bonds.tex": "a5643b97663fc09df2d979cc3675f9a542ce3aeb0c768ac529e54f8d668cf563",
+    "sections/introduction.tex": "cfa005b2313ff77c18ebdfd8cb264c3adf76dc44266fd4acb0ea8c448e87bdcb",
+    "sections/related.tex": "1be921ab1938f65289af07baa68bbdaab3ee882d32197972f7843293629db9c3",
+    "sections/contexts-and-bonds.tex": "abbacba3fb439e8efc0554ad509660ce2dc71d075b452f4329c64aaf4e8cf98d",
     "sections/composition.tex": "2fa495d70984a9149eff61aa9e4d036f9168923737201b6b5b8614775b97e236",
     "sections/parts/composition-introduction.tex": "ef9ad35981cec3fc9c275f5c715f2b2aa0e418ea3b80e2b2962479716abd4308",
-    "sections/parts/composition-formulas.tex": "8168811a62a2b6450a19ad27fdf6915f5a5e0cb97225d3cfa5e9e367bd1cdeaf",
-    "sections/parts/classical-composition.tex": "174ba7bc797c4db91f832a828d54fa3c952b10a5d72c31b3a3a8c1f1b84db91f",
-    "sections/parts/composition-closure.tex": "f7b8cc5a0cb0f607c005bb057b8029934628bb504d849859b25f52013acea71d",
-    "sections/parts/composition-laws.tex": "517de90a7eeb9b31436d5128571d2c3bdf1634eb539558f8b1123aff90008a3a",
+    "sections/parts/composition-formulas.tex": "6853823142cf7f6a0ba0cd18b870ebdc59310e84b75b6e284a2d4af627b26266",
+    "sections/parts/classical-composition.tex": "be2bfd09f79cc9f6003f88103b3c1afd2c87c5c753cec02f3a5fb836f5c9950d",
+    "sections/parts/composition-closure.tex": "d423de4abd1b91cc52b3a615ca422cbaf90ef87b06d27633e4947c90db447249",
+    "sections/parts/composition-laws.tex": "7d0ddf83f8d0526c98460fe734cae200649fb358cb5b64d71020b9e32b568b1e",
     "sections/comparisons.tex": "5940c11810c04c0830a75adcc6c9685424a04dd3f1470d57dc3b55f0d1423e54",
-    "sections/parts/principal-ideals.tex": "97722a3589442732e3ae6e50ffdc506619829c16ab0db12e9072f004362e51ad",
-    "sections/parts/underlying-bonds.tex": "9c3b3f23864af77e1dbd4c6eb55c59c55db5790a250f7ea63a5dedb693c6f2e4",
-    "sections/parts/power-lift.tex": "6012cc15d5b1ac3383a334e751acb0828a09722fb35086cbf5dcf193b64a9fba",
-    "sections/parts/adjoint-equivalences.tex": "8be229fe7c5b75796c88d3496103a7972ecee089badce064d97f1eb5078bdccf",
-    "sections/infomorphisms.tex": "ff9edbd4f6afb8553bcf74c3a60732fdfc0bc8d105b49005e32343ac786b572c",
+    "sections/parts/principal-ideals.tex": "925151e3e86f95938c04d7511c9fc005ec19369519f0956f940d1eaa681a0ee7",
+    "sections/parts/underlying-bonds.tex": "5c5f6974527d4e859b4128c71bcdd187b41c95525ed9f1b8eb7b28e7da718c0d",
+    "sections/parts/power-lift.tex": "22915f8ae6133d476670912d4664e1a9db01f594ec2515ffdfd9f10aa3dbdaa0",
+    "sections/parts/adjoint-equivalences.tex": "0e4e6291279a0da466011611cdd9d95de9254b5bf5ad0fb9267d0fcdd27b91fb",
+    "sections/infomorphisms.tex": "b9facbf15bdc04bc0de696d79c431cd4daa3a2954cc6c71bc8165cf9e80eea41",
     "sections/bonds-and-infomorphisms.tex": "560ba6ba6df479c077d7b58ece48ec40bb117b925c3d5f02792cbbdc127e6bb7",
-    "sections/induced-bonds.tex": "276854442c90856768e66fc47ef016f57a232d8ffb370bf160e06019f532e261",
-    "sections/representatives.tex": "4a466d6eed81c9fe61e170e99ff6221c302feb2ec3af74d15893324744052ee2",
+    "sections/induced-bonds.tex": "7fa77f89c896d1c8648c9dd8eb46aa7cbfb6e8826d7dd77eed2ea3929c729177",
+    "sections/representatives.tex": "14d612e74060c592a9c8db33af30baa3db57b78ea5bc3678c64174c2d6fa7df1",
     "sections/bonds-as-a-quotient.tex": "46a45a97eaf1f349008598cf66dbf6dd099b40cf22a35c26bd77aa07946674cb",
-    "sections/terminal-obstruction.tex": "14bffada472a2d0e984e44633d72cbe5b2fb70f39160957b7dc66a24b39236ba",
-    "sections/quotient.tex": "9b909e2283167529b6d39a8c9ce7afecc3544b8f0e8fe258a75ca0149b4a02d4",
+    "sections/terminal-obstruction.tex": "152b84aa2962296b9e17c136a08e4b9b6facf4da92ea649693a6c37a32442759",
+    "sections/quotient.tex": "373415d4711fec7706c4d5ac152462961fb1c4e51a6bb912bf008ed2dd17ac7f",
     "sections/transposition-and-duality.tex": "e9a27c50b322c0415afb340f35ced225f75a0d4f52d72bcaee81289d7784da3c",
-    "sections/transposed-contexts.tex": "2b137bcb038f03f6d5b5dc87bdecfaf3f850fc09f78768ed9c6c3baad54ed30c",
-    "sections/self-duality.tex": "6d3907758c9afe091c51323ee0f949e19e6bc5e699b9d9e0d2f40435ff595295",
-    "sections/dual-bonds.tex": "33984fa9d4904d0980fcaa401d2b3643d42a5a59054fd80a95d403e8b660eef6",
-    "sections/subcontexts-and-images.tex": "6ace17beaea2e50d6e421d0313fb4a1e4d0fd9ec84efb7aa890351cbbd31d0a1",
-    "sections/parts/subcontext-monics-epics.tex": "eabebd2bfa5ab4c77f3879157198021ac9f3eabbf035b912328d47b43849dd51",
-    "sections/parts/subcontext-restrictions.tex": "276aef1efe62a9b8ac542dc7261a2bb9c576c72b3d6846cc3801842e05cf09a4",
-    "sections/parts/subcontext-images.tex": "a1fc3ecfcd65e2c88ed5dab661a78c0b74f038d35b80e9bbd2db28f31571f452",
-    "sections/discussion.tex": "c6119f000e1825f2f7afe5720b226e25d0415f5c900708ec96c80906d4d9a05e",
+    "sections/transposed-contexts.tex": "77f96a9df793c652ce104b80051b17d0a87621ff1855fd22b3cf97d583d4822d",
+    "sections/self-duality.tex": "3361d1906668076df7d0bd0930df881a2a296fa74f1c7fbd9349149d48a9036c",
+    "sections/dual-bonds.tex": "3520ef0e0973b1324946c435d0d223b0907d0a2afcbd59dea97641694537611b",
+    "sections/subcontexts-and-images.tex": "3a675f0f2e04625b7bca3fe8e0b691c54cd6b8eca062284b2d20aab5e1182bed",
+    "sections/parts/subcontext-monics-epics.tex": "1f21fae6180d614aecac91ac994c34a806ddd1c9805e41a61ab32f0579f693ad",
+    "sections/parts/subcontext-restrictions.tex": "c1f9377705bd63b94d36b27c18cb26b8ee9194bb5e75724779065c3252ecf244",
+    "sections/parts/subcontext-images.tex": "9bf1b75c55be6842b4457c5620ec3a0b52154fac691515eed75e0b28353d6735",
+    "sections/discussion.tex": "debdc05f6f438f1d8c90744b4b9e6ff1b4a650242630eb46bd8d4f0cd6a712e1",
     "sections/conclusion.tex": "673c93c8cb06bacfcc1679118ba64e01b46770b4b4bcc0ab7da308adae4b2efa",
-    "sections/ai-assistance.tex": "250e8040eee591c256a3a4f149a132592c8032f14615bbd8d61ffc567001d50b"
+    "sections/ai-assistance.tex": "1e12784619d783f69ae3e3bf4cd759750bd44df26ae316a5bd9f433dc59b325b"
   }
 }

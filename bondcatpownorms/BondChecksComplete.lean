@@ -451,12 +451,89 @@ noncomputable def classicalExampleBond : classicalExampleSource ⟶ classicalExa
     rw [raw_c]
     exact funext (fun a ↦ propext (classical_counterexample_closed.2 a))
 
-/-- The precise bond and original-carrier infomorphism impossibility of Example 8.7. -/
+/-- The earlier empty-incidence example also admits no representative. -/
 theorem classical_example_no_representative :
     ¬ ∃ a : PointInfo classicalExampleSource.incidence classicalExampleTarget.incidence,
       ∀ x t, classicalExampleTarget.incidence (a.obj x) t ↔ classicalExampleBond.rel x t := by
   intro ⟨a, h⟩
   exact classical_nonrepresentability ⟨a.obj, fun t ↦ (h () t).mpr True.intro⟩
+
+/-! ### Example 7.10: a column witness does not supply a row witness
+
+Keep the empty-incidence case above as a regression test. In the revised
+source, false denotes c and true denotes d. In the diagonal target they
+denote x and y on objects, a and b on attributes. -/
+
+/-- A single object has attribute c alone. -/
+def rowTestSource : ClassicalContext.{0} :=
+  ⟨Unit, Bool, fun _ u ↦ false = u⟩
+
+/-- Mapping the object to x and the attributes a,b to c,d is possible. -/
+def rowTestPoint : PointInfo rowTestSource.incidence classicalExampleTarget.incidence :=
+  ⟨fun _ ↦ false, fun t ↦ t, fun _ _ ↦ Iff.rfl⟩
+
+/-- The point map induces the proper row {a}. -/
+theorem rowTestPoint_row (t : Bool) :
+    classicalExampleTarget.incidence (rowTestPoint.obj ()) t ↔ t = false :=
+  eq_comm
+
+open scoped Std.Internal.Order
+
+/-- In the power context the empty object set realizes the full row. -/
+theorem rowTestBond_power_witness :
+    (power classicalExampleTarget.incidence).G (fun _ ↦ True) = (fun _ ↦ False) ∧
+    (power classicalExampleTarget.incidence).F (fun _ ↦ False) = (fun _ ↦ True) := by
+  rw [power_G, power_F]
+  constructor
+  · funext y
+    apply propext
+    exact ⟨fun h ↦ classical_nonrepresentability
+      ⟨fun _ ↦ y, fun t ↦ h t trivial⟩, fun h ↦ h.elim⟩
+  · funext t
+    exact propext ⟨fun _ ↦ trivial, fun _ _ h ↦ h.elim⟩
+
+/-- The full row is closed. Both columns are the source column of c. -/
+noncomputable def rowTestBond : rowTestSource ⟶ classicalExampleTarget where
+  rel _ _ := True
+  row_closed _ := by
+    rw [raw_d]
+    exact funext (fun t ↦ propext (classical_counterexample_closed.1 t))
+  col_closed _ := by
+    rw [raw_c]
+    exact funext (fun a ↦ propext ⟨fun _ ↦ trivial, fun _ u h ↦ h a trivial⟩)
+
+/-- The same attribute c represents each of the two bond columns. -/
+theorem rowTestBond_columns (t : Bool) (a : Unit) :
+    rowTestBond.rel a t ↔ rowTestSource.incidence a false :=
+  ⟨fun _ ↦ rfl, fun _ ↦ trivial⟩
+
+/-- Neither diagonal target row contains both attributes. -/
+theorem rowTestBond_no_representative :
+    ¬ ∃ a : PointInfo rowTestSource.incidence classicalExampleTarget.incidence,
+      ∀ x t, classicalExampleTarget.incidence (a.obj x) t ↔ rowTestBond.rel x t := by
+  intro ⟨a, h⟩
+  exact classical_nonrepresentability ⟨a.obj, fun t ↦ (h () t).mpr trivial⟩
+
+/-! ### Ambient joins after Proposition 7.9 -/
+
+/-- With total incidence the normalized identity sends every object to top. -/
+theorem total_identity_top (A : Unit → Prop) :
+    (Bond.id (totalContext (A := Unit → Prop) (B := Unit → Prop))).representative.obj A =
+      (fun _ ↦ True) := by
+  let I := totalContext (A := Unit → Prop) (B := Unit → Prop)
+  have h := (I.incidence_iff_le_G (fun _ ↦ True) (I.F A)).mp True.intro
+  exact funext (fun x ↦ propext ⟨fun _ ↦ trivial, h x⟩)
+
+/-- On the two-element powerset the empty join therefore fails to be preserved. -/
+theorem total_identity_not_preservesJoins :
+    ¬ PreservesJoins
+      (Bond.id (totalContext (A := Unit → Prop) (B := Unit → Prop))).representative.obj := by
+  intro h
+  have he := h (fun _ ↦ False)
+  rw [total_identity_top] at he
+  have hm := congrFun he ()
+  obtain ⟨_, ⟨_, hf, _⟩, _⟩ := (sup_predicate _ ()).mp (hm.mp trivial)
+  exact hf
 
 end BondChecks.Categorical
 

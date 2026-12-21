@@ -108,6 +108,11 @@ import BondChecksFactorization
 #print axioms BondChecks.PolarityFactors.polarityIso
 #print axioms BondChecks.ImageChecks.Regression.three_image_values
 #print axioms BondChecks.ImageChecks.Regression.three_no_object_bijection
+#print axioms BondChecks.RestrictionChecks.inclusion_image
+#print axioms BondChecks.ImageChecks.Regression.three_endpoint_values
+#print axioms BondChecks.ImageChecks.Regression.three_lower_factor
+#print axioms BondChecks.ImageChecks.Regression.three_full_factor
+#print axioms BondChecks.ImageChecks.Regression.three_endpoint_no_factor
 #print axioms BondChecks.Categorical.LatticeContext
 #print axioms BondChecks.Categorical.ofContext
 #print axioms BondChecks.Categorical.ClassicalContext

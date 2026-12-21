@@ -643,6 +643,26 @@
       ]
     },
     {
+      "topic": "After Corollary 10.15, the two Table 1 images give genuine target restrictions. The lower pair admits an epic factor, the whole chain admits only non-epic factors and the endpoints admit no factor",
+      "declarations": [
+        "BondChecks.ImageChecks.Regression.three_image_values",
+        "BondChecks.ImageChecks.Regression.three_endpoint_values",
+        "BondChecks.ImageChecks.Regression.three_lower_factor",
+        "BondChecks.ImageChecks.Regression.three_full_factor",
+        "BondChecks.ImageChecks.Regression.three_endpoint_no_factor",
+        "BondChecks.ImageChecks.imageContext_incidence",
+        "BondChecks.Three.c_identity"
+      ]
+    },
+    {
+      "topic": "After Corollary 10.16, the image of the restriction incidence is exactly the range of the ambient closure on retained objects",
+      "declarations": [
+        "BondChecks.RestrictionChecks.inclusion_image",
+        "BondChecks.RestrictionChecks.imageSet_iff",
+        "BondChecks.Subcontexts.inclusion_generators"
+      ]
+    },
+    {
       "topic": "After Corollary 10.16, the range test in Sup and its interpretation on closed extents. Applying an injective map detects the join identity, including the empty join.",
       "declarations": [
         "BondChecks.Categorical.bondSupEquivalence",
@@ -799,7 +819,7 @@
       ]
     },
     {
-      "topic": "Orthogonal epi\u2013mono factorization (rem:subcontexts:orthogonal-factorization-system)",
+      "topic": "Orthogonal epi–mono factorization (rem:subcontexts:orthogonal-factorization-system)",
       "declarations": [
         "BondChecks.FactorizationChecks.compare_factorizations",
         "BondChecks.FactorizationChecks.diagonal_unique",

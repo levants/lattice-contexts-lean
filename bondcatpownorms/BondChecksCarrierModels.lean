@@ -258,3 +258,78 @@ theorem three_no_object_bijection : ¬ Nonempty (Three ≃ Image Three.rBond) :=
     rcases values Three.hi with h | h <;> simp_all
 
 end BondChecks.ImageChecks.Regression
+
+namespace BondChecks.RestrictionChecks
+open CharacterizationsChecks BondChecks.Subcontexts
+
+/-- After Corollary 10.16. The image of a restriction consists of the
+ambient closures of the retained objects. The index map may repeat rows. -/
+theorem inclusion_image {N Y V : Type u}
+    [Lean.Order.CompleteLattice N] [Lean.Order.CompleteLattice Y]
+    [Lean.Order.CompleteLattice V] (J : Context Y V) (H : Context N V)
+    (e : N → Y) (h : ∀ n t, H.incidence n t ↔ J.incidence (e n) t) :
+    imageSet (inclusionBond J H e h) = Set.range (fun n ↦ J.c (e n)) := by
+  ext b
+  rw [imageSet_iff]
+  exact exists_congr fun n ↦ by
+    rw [(inclusion_generators J H e h).1 n]
+    rfl
+
+end BondChecks.RestrictionChecks
+
+namespace BondChecks.ImageChecks.Regression
+open Three CategoryTheory BondChecks.Categorical BondChecks.RestrictionChecks
+open BondChecks.Subcontexts
+
+/-- The other bond in Table 1 gives the endpoint restriction as its image.
+Thus the inherited order is complete and the restricted incidence is valid. -/
+theorem three_endpoint_values (b : Three) :
+    b ∈ imageSet qBond ↔ b = lo ∨ b = hi := by
+  rw [imageSet_iff]
+  constructor
+  · rintro ⟨a, rfl⟩
+    rw [q_F, ctx_G]
+    cases a <;> simp [qF, Three.flip]
+  · rintro (rfl | rfl)
+    · exact ⟨lo, by rw [q_F, ctx_G]; rfl⟩
+    · exact ⟨hi, by rw [q_F, ctx_G]; rfl⟩
+
+/-- The lower pair admits an epic factor, witnessed by the canonical one. -/
+theorem three_lower_factor :
+    ∃ q : Bond ctx (imageContext rBond),
+      Bond.comp (inclusion rBond) q = rBond ∧
+      @Epi LatticeContext _ (ofContext ctx)
+        (ofContext (imageContext rBond)) q :=
+  ⟨factor rBond, factorization rBond, factor_epic rBond⟩
+
+/-- Keeping all three objects gives a factor, but no such factor is epic. -/
+theorem three_full_factor :
+    let j := inclusionBond ctx ctx id (fun _ _ ↦ Iff.rfl)
+    (∃ q : Bond ctx ctx, Bond.comp j q = rBond) ∧
+    ∀ q : Bond ctx ctx, Bond.comp j q = rBond →
+      ¬ @Epi LatticeContext _ (ofContext ctx) (ofContext ctx) q := by
+  dsimp only
+  constructor
+  · apply (factors_iff rBond ctx id (fun _ _ ↦ Iff.rfl)).mpr
+    exact fun b _ ↦ ⟨b, c_identity b⟩
+  · intro q hq he
+    have eq := (factor_epi_iff rBond ctx id (fun _ _ ↦ Iff.rfl) q hq).mp he
+    apply image_misses_ambient_top
+    change hi ∈ imageSet rBond
+    rw [eq]
+    exact ⟨hi, c_identity hi⟩
+
+/-- The endpoint restriction misses the middle value of the object map. -/
+theorem three_endpoint_no_factor :
+    ¬ ∃ q : Bond ctx (imageContext qBond),
+      Bond.comp (inclusion qBond) q = rBond := by
+  intro hf
+  have sub := (factors_iff rBond (imageContext qBond) Subtype.val
+    (imageContext_incidence qBond)).mp hf
+  have hm : mid ∈ imageSet rBond := (three_image_values mid).mpr (.inr rfl)
+  obtain ⟨z, hz⟩ := sub hm
+  have hval : z.val = mid := (c_identity z.val).symm.trans hz
+  have bad := (three_endpoint_values mid).mp ⟨z, hval⟩
+  simp at bad
+
+end BondChecks.ImageChecks.Regression

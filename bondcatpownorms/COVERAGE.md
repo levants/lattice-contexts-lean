@@ -40,6 +40,16 @@ supplies the factorization through the image itself. The total
 two-element example uses predicates on a singleton for each chain
 and predicates on the empty type for the singleton restriction.
 
+In Table 1, the lower two points and the two endpoints are the image
+carriers of `Three.rBond` and `Three.qBond`. The common image construction
+supplies the complete inherited orders and all three original attributes.
+The tests use actual bond equations and categorical epicity. In the
+full-chain case they quantify over every candidate first factor.
+
+For an inclusion, `inclusion_image` uses `imageSet_iff` to drop the
+source closedness condition and `inclusion_generators` to compute each
+row. Its range formula also applies to a noninjective index map.
+
 Corollary 10.16 allows different attribute lattices.
 Its input is an arbitrary Mathlib `Mono m` with the same target as `R`.
 Both `imageSet R` and `imageSet m` are subsets of that target's object

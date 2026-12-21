@@ -1,8 +1,8 @@
 {
   "root_module": "BondChecksFactorization",
   "lean_version": "Lean (version 4.37.0, arm64-apple-darwin24.6.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)",
-  "theorem_count": 439,
-  "audited_declaration_count": 709,
+  "theorem_count": 444,
+  "audited_declaration_count": 714,
   "theorems": [
     {
       "name": "BondChecks.Bond.ext",
@@ -477,6 +477,36 @@
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
       "line": 248
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.inclusion_image",
+      "kind": "theorem",
+      "file": "BondChecksCarrierModels.lean",
+      "line": 267
+    },
+    {
+      "name": "BondChecks.ImageChecks.Regression.three_endpoint_values",
+      "kind": "theorem",
+      "file": "BondChecksCarrierModels.lean",
+      "line": 286
+    },
+    {
+      "name": "BondChecks.ImageChecks.Regression.three_lower_factor",
+      "kind": "theorem",
+      "file": "BondChecksCarrierModels.lean",
+      "line": 298
+    },
+    {
+      "name": "BondChecks.ImageChecks.Regression.three_full_factor",
+      "kind": "theorem",
+      "file": "BondChecksCarrierModels.lean",
+      "line": 306
+    },
+    {
+      "name": "BondChecks.ImageChecks.Regression.three_endpoint_no_factor",
+      "kind": "theorem",
+      "file": "BondChecksCarrierModels.lean",
+      "line": 323
     },
     {
       "name": "BondChecks.Categorical.restore_incidence",
@@ -3287,6 +3317,36 @@
       "kind": "theorem",
       "file": "BondChecksCarrierModels.lean",
       "line": 248
+    },
+    {
+      "name": "BondChecks.RestrictionChecks.inclusion_image",
+      "kind": "theorem",
+      "file": "BondChecksCarrierModels.lean",
+      "line": 267
+    },
+    {
+      "name": "BondChecks.ImageChecks.Regression.three_endpoint_values",
+      "kind": "theorem",
+      "file": "BondChecksCarrierModels.lean",
+      "line": 286
+    },
+    {
+      "name": "BondChecks.ImageChecks.Regression.three_lower_factor",
+      "kind": "theorem",
+      "file": "BondChecksCarrierModels.lean",
+      "line": 298
+    },
+    {
+      "name": "BondChecks.ImageChecks.Regression.three_full_factor",
+      "kind": "theorem",
+      "file": "BondChecksCarrierModels.lean",
+      "line": 306
+    },
+    {
+      "name": "BondChecks.ImageChecks.Regression.three_endpoint_no_factor",
+      "kind": "theorem",
+      "file": "BondChecksCarrierModels.lean",
+      "line": 323
     },
     {
       "name": "BondChecks.Categorical.LatticeContext",
@@ -7348,6 +7408,31 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "BondChecks.RestrictionChecks.inclusion_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.ImageChecks.Regression.three_endpoint_values": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.ImageChecks.Regression.three_lower_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.ImageChecks.Regression.three_full_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BondChecks.ImageChecks.Regression.three_endpoint_no_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "BondChecks.Categorical.LatticeContext": [
       "Classical.choice"
     ],
@@ -9851,7 +9936,7 @@
   "sources_sha256": {
     "BondChecks.lean": "9cec08ee9cc8f1180d31ea3665de71260264833ec1105cd618cbcc0b646f3f72",
     "BondChecksBalanced.lean": "832e1e257a7d720aae592378f486d0aac36d7dae131b82bc9307b502228d741b",
-    "BondChecksCarrierModels.lean": "9238d794492cc9ac9234b6586cb31a499c4e8b724f6bef5da5de8a07bc909136",
+    "BondChecksCarrierModels.lean": "c925f58175672d34e8d3b5cc1590c7e37cb2e23b4cc337a644d386687b58fe4b",
     "BondChecksCategory.lean": "6b41ce0f0b4b3f3501d65b4ee433bf1a28a1881e217aa887c7f629ad8295bf4d",
     "BondChecksClassical.lean": "fb4011bba6bc5a3f49ac06ccceed7ff05f16bf6db83e81f0f0a6f54641570959",
     "BondChecksComparison.lean": "a6662a3812d43c291e730f1438b812c17b19fda2c398813a7a25092c7f08113d",
@@ -9869,7 +9954,7 @@
     "CharacterizationsChecks/Context.lean": "c4dff59344c49e2f9fa64f6932130d619168d11c4650f8c609398d25b1859688",
     "CharacterizationsChecks/Order.lean": "b0430f90570fd7c8c26b2e19d7813231b3234d1a909303a44d5a4f103376aea3",
     "CharacterizationsChecks/Quotient.lean": "c88fd2422fb0ae7b9ac06c43b3b6583a392376abe4374024e9e5c89fc62d5857",
-    "AxiomAudit.lean": "24e3221edf52f61d2e47390b155af1a690bc72c794ccada02fba40c9f76eef26",
+    "AxiomAudit.lean": "ebd14fc326be25a4300104582ff4d6f5031e65f60ca9342d6c6de7223a861cd3",
     "lakefile.toml": "b74e6d4687cc5b00a4c8085861a590110eb145637f1b402af7a63813a874447a",
     "lake-manifest.json": "1b34dd39b032e0a66a06a0baa38eaa3dd6ae6bf045199f7ded253bebd426fcae",
     "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"

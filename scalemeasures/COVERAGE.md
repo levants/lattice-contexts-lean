@@ -6,10 +6,19 @@ of one result. Equations sharing a proof are grouped. See also the maps for
 and topology](ScaleChecks/Classical.md) and [products and coproducts](ScaleChecks/Products.md).
 The JSON manifest is the union of all four tables.
 
-Version 1.2 uses the object completion criterion in Theorem 4.2.
-Corollary 4.3 treats the two components together. Section 7 factors
-the induced bond through the object map. See [Reductions](ScaleChecks/Reductions.lean)
-for the tests and changes of domain used in these arguments and in Section 8.
+Version 1.3 adds the point-map test, recovery from reflected extents,
+the exact criterion for inherited equalizers and Section 9. The diagram
+proofs use surjections to complete lattices and commuting squares. They
+express compatibility for each arrow directly. This also works for
+graphs before imposing identity and composition laws. The indices,
+objects and extent carriers can be taken in one universe. The proofs
+use explicit universal properties. SmallLimits constructs the lattice of
+compatible tuples. SmallColimits takes set and complete join-semilattice
+colimits with their universal properties as inputs. Their general
+existence is background in the paper. Chain constructs both colimits
+for the finite stages using predicates on initial segments of the naturals.
+BondColimits proves the universal property for bonds directly.
+
 References to the first companion follow [arXiv:2612.29165v1](https://arxiv.org/html/2612.29165v1).
 In that edition Corollary 3.6 is the principal ideal criterion and
 Corollary 3.7 is the normalized join criterion. Some comments in the
@@ -33,11 +42,26 @@ pinned background sources use earlier numbering.
 | `lem:scale-closed-factorization`, `eq:scale-closed-factorization` | `ScaleChecks.normalized_scale_iff`, `CharacterizationsChecks.normalized_join_completion_iff`, `ScaleChecks.closure_onto_extents`, `ScaleChecks.factorization`, `ScaleChecks.Scale.norm` |
 | `lem:scale-fiber-realization`, `eq:scale-fiber-context` and independence of fiber orders | `LimitsChecks.QuotientColumns.fiberLattice`, `LimitsChecks.QuotientColumns.classJoin_spec`, `ScaleChecks.fiberOrder`, `ScaleChecks.project_joins`, `ScaleChecks.realized_incidence`, `ScaleChecks.realized_c`, `ScaleChecks.project_top`, `ScaleChecks.realized_extents`, `ScaleChecks.change_order` |
 | `thm:scale-equalizers`, `eq:scale-equalizer-sets`, `eq:scale-equalizer-realization` | `ScaleChecks.IsEq`, `ScaleChecks.HasEq`, `ScaleChecks.Condition`, `ScaleChecks.eq_same`, `ScaleChecks.probe`, `ScaleChecks.eq_onto`, `ScaleChecks.eq_necessary`, `ScaleChecks.ep_onto`, `ScaleChecks.eq_realized`, `ScaleChecks.equalizer_iff` |
-| `cor:scale-restricted-equalizer`, `eq:scale-restricted-equalizer`, `eq:scale-restricted-derivations` and strictness | `ScaleChecks.sub_joins`, `ScaleChecks.cut_formulas`, `ScaleChecks.restricted_equalizer`, `ScaleChecks.ambient_of_maps`, `ScaleChecks.ambient_not_necessary` |
+| `cor:scale-restricted-equalizer`, `eq:scale-restricted-equalizer`, `eq:scale-restricted-derivations` (ambient sufficient case and strictness) | `ScaleChecks.sub_joins`, `ScaleChecks.cut_formulas`, `ScaleChecks.restricted_equalizer`, `ScaleChecks.ambient_of_maps`, `ScaleChecks.ambient_not_necessary` |
 | `ex:scale-equalizer-obstructions` | `ScaleChecks.Finite.no_agreement`, `ScaleChecks.Finite.common_bond`, `ScaleChecks.Finite.nonempty_failure`, `ScaleChecks.Finite.bottom_case`, `ScaleChecks.Finite.failure_of_preservation`, `BondChecks.Bond.id_comp` |
 | `eq:scale-coequalizer-extents` | `ScaleChecks.stable_residual`, `ScaleChecks.stable_meet`, `ScaleChecks.reflector`, `ScaleChecks.reflect_test`, `ScaleChecks.reflect_fixed`, `ScaleChecks.extent_quotient`, `ScaleChecks.sup_coequalizer` |
 | `thm:scale-coequalizers`, `eq:scale-coequalizer-fibers`, `eq:scale-coequalizer` | `ScaleChecks.Gen`, `ScaleChecks.project`, `ScaleChecks.reflect_pair`, `ScaleChecks.reflect_close`, `ScaleChecks.label`, `ScaleChecks.label_onto`, `ScaleChecks.IsCoeq`, `ScaleChecks.mediator_closed_values`, `ScaleChecks.coequalizer`, `ScaleChecks.quotient_preserved` |
 | `ex:scale-coequalizer-diamond` | `ScaleChecks.Finite.axis_scale`, `ScaleChecks.Finite.two_thresholds`, `ScaleChecks.Finite.four`, `ScaleChecks.Finite.collapse`, `ScaleChecks.Finite.codes`, `ScaleChecks.Finite.code_pair`, `ScaleChecks.Finite.close_code`, `ScaleChecks.Finite.diamond_coeq`, `ScaleChecks.Finite.code_not_joins` |
+| `prop:classical-scale-measures`, `ex:singleton-scale` | `ScaleChecks.PointMaps.direct_iff`, `ScaleChecks.PointMaps.emptyColumn`, `ScaleChecks.PointMaps.closure`, `ScaleChecks.PointMaps.extents`, `ScaleChecks.PointMaps.pick`, `ScaleChecks.PointMaps.small`, `ScaleChecks.PointMaps.full`, `ScaleChecks.PointMaps.same`, `ScaleChecks.PointMaps.scale`, `ScaleChecks.PointMaps.residual_fixed`, `ScaleChecks.PointMaps.not_direct` |
+| `ex:singleton-scale`, `prop:context-category-comparison` | `ScaleChecks.Chain.determined`, `ScaleChecks.Chain.map_atom` |
+| `eq:reflected-family`, `eq:reflected-kernel`, `prop:reflected-recovery` | `ScaleChecks.Reflected.family`, `ScaleChecks.Reflected.SameKernel`, `ScaleChecks.Reflected.pullback_iff`, `ScaleChecks.Reflected.family_separates`, `ScaleChecks.Reflected.compare_image`, `ScaleChecks.Reflected.threshold`, `ScaleChecks.Reflected.family_iff_kernel`, `ScaleChecks.Reflected.underlying_family`, `ScaleChecks.Reflected.scale_kernel`, `ScaleChecks.Reflected.lift`, `ScaleChecks.Reflected.image_correspondence` |
+| `prop:reflected-recovery` | `ScaleChecks.Reflected.AtMostTwo`, `ScaleChecks.Reflected.two_bound`, `ScaleChecks.Reflected.step`, `ScaleChecks.Reflected.step_joins`, `ScaleChecks.Reflected.step_family`, `ScaleChecks.Reflected.step_tests`, `ScaleChecks.Reflected.target_test`, `ScaleChecks.Reflected.exact_criterion`, `ScaleChecks.Reflected.exact_targets` |
+| `prop:reflected-recovery` | `ScaleChecks.Reflected.Automorphism`, `ScaleChecks.Reflected.image_automorphism`, `ScaleChecks.Reflected.rigid_iff`, `ScaleChecks.Reflected.exact_rigid`, `ScaleChecks.Reflected.three_tests` |
+| `cor:scale-restricted-equalizer` | `ScaleChecks.Inherited.Inherits`, `ScaleChecks.Inherited.Compatible`, `ScaleChecks.Inherited.criterion_F`, `ScaleChecks.Inherited.context_iff`, `ScaleChecks.Inherited.equalizer_iff`, `ScaleChecks.Inherited.equalizer`, `ScaleChecks.Inherited.of_preserves` |
+| `eq:scale-restricted-equalizer`, `eq:scale-restricted-derivations` | `ScaleChecks.Inherited.restriction`, `ScaleChecks.Inherited.formulas`, `ScaleChecks.Inherited.extents`, `ScaleChecks.Inherited.greatest`, `ScaleChecks.Inherited.factor_residual` |
+| `cor:scale-restricted-equalizer` | `ScaleChecks.Inherited.Eight.Cube`, `ScaleChecks.Inherited.Eight.adjoin`, `ScaleChecks.Inherited.Eight.space`, `ScaleChecks.Inherited.Eight.embed`, `ScaleChecks.Inherited.Eight.inherited`, `ScaleChecks.Inherited.Eight.first_two`, `ScaleChecks.Inherited.Eight.compatible`, `ScaleChecks.Inherited.Eight.zero`, `ScaleChecks.Inherited.Eight.outside`, `ScaleChecks.Inherited.Eight.agreement_points`, `ScaleChecks.Inherited.Eight.exact_equalizer`, `ScaleChecks.Inherited.Eight.singletons`, `ScaleChecks.Inherited.Eight.binary_joins`, `ScaleChecks.Inherited.Eight.not_ambient` |
+| `eq:scale-coequalizer-extents`, `thm:scale-coequalizers` | `ScaleChecks.PointMaps.descends`, `ScaleChecks.PointMaps.generic` |
+| `eq:presentation-square`, `sec:small-diagrams` | `ScaleChecks.SmallColimits.square`, `ScaleChecks.SmallColimits.projection` |
+| `eq:diagram-comparisons`, `thm:small-diagrams` | `ScaleChecks.SmallLimits.Diagram`, `ScaleChecks.SmallLimits.Arrow`, `ScaleChecks.SmallLimits.Tuples`, `ScaleChecks.SmallLimits.compareTuple`, `ScaleChecks.SmallLimits.compatible_compare`, `ScaleChecks.SmallLimits.extentBase`, `ScaleChecks.SmallLimits.extent_limit`, `ScaleChecks.SmallLimits.comparison`, `ScaleChecks.SmallLimits.extent_condition`, `ScaleChecks.SmallLimits.Condition` |
+| `thm:small-diagrams` | `ScaleChecks.SmallLimits.Cone`, `ScaleChecks.SmallLimits.IsLimit`, `ScaleChecks.SmallLimits.HasLimit`, `ScaleChecks.SmallLimits.bit_joins`, `ScaleChecks.SmallLimits.bottom_tuple`, `ScaleChecks.SmallLimits.limit_onto`, `ScaleChecks.SmallLimits.limit_image`, `ScaleChecks.SmallLimits.necessary`, `ScaleChecks.SmallLimits.imageBase`, `ScaleChecks.SmallLimits.vertex`, `ScaleChecks.SmallLimits.vertex_onto`, `ScaleChecks.SmallLimits.projections`, `ScaleChecks.SmallLimits.tuple_arrow`, `ScaleChecks.SmallLimits.realized`, `ScaleChecks.SmallLimits.limit_iff` |
+| `eq:diagram-comparisons`, `thm:small-diagrams` | `ScaleChecks.SmallColimits.Diagram`, `ScaleChecks.SmallColimits.CoSet`, `ScaleChecks.SmallColimits.CoSup`, `ScaleChecks.SmallColimits.Square`, `ScaleChecks.SmallColimits.SetColim`, `ScaleChecks.SmallColimits.SupColim`, `ScaleChecks.SmallColimits.Colim`, `ScaleChecks.SmallColimits.ExistsColim`, `ScaleChecks.SmallColimits.setTest`, `ScaleChecks.SmallColimits.covered`, `ScaleChecks.SmallColimits.setPart`, `ScaleChecks.SmallColimits.supPart`, `ScaleChecks.SmallColimits.assemble`, `ScaleChecks.SmallColimits.represented`, `ScaleChecks.SmallColimits.comparison`, `ScaleChecks.SmallColimits.colimit_iff` |
+| `thm:small-diagrams` | `ScaleChecks.BondColimits.Universal`, `ScaleChecks.BondColimits.covered`, `ScaleChecks.BondColimits.preserves` |
+| `ex:finite-chain` | `ScaleChecks.Chain.atom`, `ScaleChecks.Chain.map_atom`, `ScaleChecks.Chain.determined`, `ScaleChecks.Chain.extend`, `ScaleChecks.Chain.extend_joins`, `ScaleChecks.Chain.extend_atom`, `ScaleChecks.Chain.stages`, `ScaleChecks.Chain.inc`, `ScaleChecks.Chain.powerset_colimit`, `ScaleChecks.Chain.Bounded`, `ScaleChecks.Chain.leg`, `ScaleChecks.Chain.inc_inj`, `ScaleChecks.Chain.leg_onto`, `ScaleChecks.Chain.agree`, `ScaleChecks.Chain.set_colimit`, `ScaleChecks.Chain.comparison_inclusion`, `ScaleChecks.Chain.no_colimit` |
 | `sec:future-work`, tests on a meet-generating family | `ScaleChecks.meet_tests`, `ScaleChecks.scale_of_principal` |
 
 ## Reading the translation

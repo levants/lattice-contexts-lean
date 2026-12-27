@@ -1,5 +1,5 @@
 {
-  "article_sha256": "fd2af2d9bcfe5a5850921a5348287b75008b888d68366a6605b079876c1ae67a",
+  "article_sha256": "cdc6cba9c3bab7ecff4b442e5f9e7c4883c7c35aa7ed9db6b04acad09e6bf3ee",
   "statements": [
     [
       "definition",
@@ -67,6 +67,11 @@
       "3b09fe3003ac6892ae66f826f7c99706820ee3dbb65bfee17bed8cd69e009e2a"
     ],
     [
+      "example",
+      "ex:singleton-scale",
+      "98f8d2bdde38e5d2befec2c85eba980d970a66d3d70200ac17a3037d07d78931"
+    ],
+    [
       "corollary",
       "cor:closure-continuous-scale-measures",
       "71ff23d64dda7c837b52a3499701c2c89d9b2b5506210b96d3093dc5d4e263aa"
@@ -97,6 +102,11 @@
       "280b8463a2a0f8defdea82f3f8ddc9279de28b203d81b3a8cf8755548b4c1a06"
     ],
     [
+      "proposition",
+      "prop:reflected-recovery",
+      "ea8f75b8315d32626e99807cef6349cfeaf0fa1ea6b4c460d1cd74b982c3630e"
+    ],
+    [
       "lemma",
       "lem:scale-closed-factorization",
       "11eaca7a6769f02fbfb893dffd6e4bc523e178fd954564e71fc27d6ca523ecf9"
@@ -119,7 +129,7 @@
     [
       "corollary",
       "cor:scale-restricted-equalizer",
-      "eb98b99e59348fe7301021bb10694e81de972bd0b9d9e48f150168ed447ccaf6"
+      "0320093faba096e1579cd52fc3411e62a00d36814565abf74eb178c4432931e5"
     ],
     [
       "example",
@@ -140,6 +150,16 @@
       "example",
       "ex:scale-coequalizer-diamond",
       "505434435b1503aa74358a61fff7827fee924c9f18f3de002c062eddf6b38088"
+    ],
+    [
+      "theorem",
+      "thm:small-diagrams",
+      "ab6d596efbe0c1dc13b340ebc269fcd61b393510324564ccab37b21a43c7395f"
+    ],
+    [
+      "example",
+      "ex:finite-chain",
+      "781099e11b30cd583b3f567a46974620bfe8bfe689cc79b141a163bcacbc2d9d"
     ]
   ],
   "equations": [
@@ -188,6 +208,8 @@
     "eq:context-category-diagram",
     "eq:topology-comparison-scale",
     "eq:topological-scale-factorization",
+    "eq:reflected-family",
+    "eq:reflected-kernel",
     "eq:scale-closed-factorization",
     "eq:scale-fiber-context",
     "eq:scale-product-context",
@@ -199,7 +221,9 @@
     "eq:scale-restricted-derivations",
     "eq:scale-coequalizer-extents",
     "eq:scale-coequalizer-fibers",
-    "eq:scale-coequalizer"
+    "eq:scale-coequalizer",
+    "eq:presentation-square",
+    "eq:diagram-comparisons"
   ],
   "mapping": {
     "cat:prop:identity-mapping": [
@@ -272,7 +296,28 @@
       "ScaleChecks.cut_formulas",
       "ScaleChecks.restricted_equalizer",
       "ScaleChecks.ambient_of_maps",
-      "ScaleChecks.ambient_not_necessary"
+      "ScaleChecks.ambient_not_necessary",
+      "ScaleChecks.Inherited.Inherits",
+      "ScaleChecks.Inherited.Compatible",
+      "ScaleChecks.Inherited.criterion_F",
+      "ScaleChecks.Inherited.context_iff",
+      "ScaleChecks.Inherited.equalizer_iff",
+      "ScaleChecks.Inherited.equalizer",
+      "ScaleChecks.Inherited.of_preserves",
+      "ScaleChecks.Inherited.Eight.Cube",
+      "ScaleChecks.Inherited.Eight.adjoin",
+      "ScaleChecks.Inherited.Eight.space",
+      "ScaleChecks.Inherited.Eight.embed",
+      "ScaleChecks.Inherited.Eight.inherited",
+      "ScaleChecks.Inherited.Eight.first_two",
+      "ScaleChecks.Inherited.Eight.compatible",
+      "ScaleChecks.Inherited.Eight.zero",
+      "ScaleChecks.Inherited.Eight.outside",
+      "ScaleChecks.Inherited.Eight.agreement_points",
+      "ScaleChecks.Inherited.Eight.exact_equalizer",
+      "ScaleChecks.Inherited.Eight.singletons",
+      "ScaleChecks.Inherited.Eight.binary_joins",
+      "ScaleChecks.Inherited.Eight.not_ambient"
     ],
     "cor:topological-scale-functor": [
       "ScaleChecks.Classical.top_factorization",
@@ -364,6 +409,34 @@
       "CharacterizationsChecks.Context.FGF",
       "CharacterizationsChecks.Context.GFG"
     ],
+    "eq:diagram-comparisons": [
+      "ScaleChecks.SmallLimits.Diagram",
+      "ScaleChecks.SmallLimits.Arrow",
+      "ScaleChecks.SmallLimits.Tuples",
+      "ScaleChecks.SmallLimits.compareTuple",
+      "ScaleChecks.SmallLimits.compatible_compare",
+      "ScaleChecks.SmallLimits.extentBase",
+      "ScaleChecks.SmallLimits.extent_limit",
+      "ScaleChecks.SmallLimits.comparison",
+      "ScaleChecks.SmallLimits.extent_condition",
+      "ScaleChecks.SmallLimits.Condition",
+      "ScaleChecks.SmallColimits.Diagram",
+      "ScaleChecks.SmallColimits.CoSet",
+      "ScaleChecks.SmallColimits.CoSup",
+      "ScaleChecks.SmallColimits.Square",
+      "ScaleChecks.SmallColimits.SetColim",
+      "ScaleChecks.SmallColimits.SupColim",
+      "ScaleChecks.SmallColimits.Colim",
+      "ScaleChecks.SmallColimits.ExistsColim",
+      "ScaleChecks.SmallColimits.setTest",
+      "ScaleChecks.SmallColimits.covered",
+      "ScaleChecks.SmallColimits.setPart",
+      "ScaleChecks.SmallColimits.supPart",
+      "ScaleChecks.SmallColimits.assemble",
+      "ScaleChecks.SmallColimits.represented",
+      "ScaleChecks.SmallColimits.comparison",
+      "ScaleChecks.SmallColimits.colimit_iff"
+    ],
     "eq:extent-adjunction": [
       "ScaleChecks.Comparison.restrictScale",
       "ScaleChecks.Comparison.right",
@@ -437,6 +510,36 @@
       "ScaleChecks.Comparison.objectQuotient",
       "ScaleChecks.Comparison.objectQuotient_id",
       "ScaleChecks.Comparison.objectQuotient_comp"
+    ],
+    "eq:presentation-square": [
+      "ScaleChecks.SmallColimits.square",
+      "ScaleChecks.SmallColimits.projection"
+    ],
+    "eq:reflected-family": [
+      "ScaleChecks.Reflected.family",
+      "ScaleChecks.Reflected.SameKernel",
+      "ScaleChecks.Reflected.pullback_iff",
+      "ScaleChecks.Reflected.family_separates",
+      "ScaleChecks.Reflected.compare_image",
+      "ScaleChecks.Reflected.threshold",
+      "ScaleChecks.Reflected.family_iff_kernel",
+      "ScaleChecks.Reflected.underlying_family",
+      "ScaleChecks.Reflected.scale_kernel",
+      "ScaleChecks.Reflected.lift",
+      "ScaleChecks.Reflected.image_correspondence"
+    ],
+    "eq:reflected-kernel": [
+      "ScaleChecks.Reflected.family",
+      "ScaleChecks.Reflected.SameKernel",
+      "ScaleChecks.Reflected.pullback_iff",
+      "ScaleChecks.Reflected.family_separates",
+      "ScaleChecks.Reflected.compare_image",
+      "ScaleChecks.Reflected.threshold",
+      "ScaleChecks.Reflected.family_iff_kernel",
+      "ScaleChecks.Reflected.underlying_family",
+      "ScaleChecks.Reflected.scale_kernel",
+      "ScaleChecks.Reflected.lift",
+      "ScaleChecks.Reflected.image_correspondence"
     ],
     "eq:residual-candidate": [
       "CharacterizationsChecks.residual",
@@ -525,7 +628,9 @@
       "ScaleChecks.reflect_test",
       "ScaleChecks.reflect_fixed",
       "ScaleChecks.extent_quotient",
-      "ScaleChecks.sup_coequalizer"
+      "ScaleChecks.sup_coequalizer",
+      "ScaleChecks.PointMaps.descends",
+      "ScaleChecks.PointMaps.generic"
     ],
     "eq:scale-coequalizer-fibers": [
       "ScaleChecks.Gen",
@@ -632,14 +737,24 @@
       "ScaleChecks.cut_formulas",
       "ScaleChecks.restricted_equalizer",
       "ScaleChecks.ambient_of_maps",
-      "ScaleChecks.ambient_not_necessary"
+      "ScaleChecks.ambient_not_necessary",
+      "ScaleChecks.Inherited.restriction",
+      "ScaleChecks.Inherited.formulas",
+      "ScaleChecks.Inherited.extents",
+      "ScaleChecks.Inherited.greatest",
+      "ScaleChecks.Inherited.factor_residual"
     ],
     "eq:scale-restricted-equalizer": [
       "ScaleChecks.sub_joins",
       "ScaleChecks.cut_formulas",
       "ScaleChecks.restricted_equalizer",
       "ScaleChecks.ambient_of_maps",
-      "ScaleChecks.ambient_not_necessary"
+      "ScaleChecks.ambient_not_necessary",
+      "ScaleChecks.Inherited.restriction",
+      "ScaleChecks.Inherited.formulas",
+      "ScaleChecks.Inherited.extents",
+      "ScaleChecks.Inherited.greatest",
+      "ScaleChecks.Inherited.factor_residual"
     ],
     "eq:topological-scale-factorization": [
       "ScaleChecks.Classical.top_factorization",
@@ -666,6 +781,25 @@
       "CharacterizationsChecks.Context.transpose",
       "CharacterizationsChecks.transpose_infomorphism",
       "CharacterizationsChecks.residual_F"
+    ],
+    "ex:finite-chain": [
+      "ScaleChecks.Chain.atom",
+      "ScaleChecks.Chain.map_atom",
+      "ScaleChecks.Chain.determined",
+      "ScaleChecks.Chain.extend",
+      "ScaleChecks.Chain.extend_joins",
+      "ScaleChecks.Chain.extend_atom",
+      "ScaleChecks.Chain.stages",
+      "ScaleChecks.Chain.inc",
+      "ScaleChecks.Chain.powerset_colimit",
+      "ScaleChecks.Chain.Bounded",
+      "ScaleChecks.Chain.leg",
+      "ScaleChecks.Chain.inc_inj",
+      "ScaleChecks.Chain.leg_onto",
+      "ScaleChecks.Chain.agree",
+      "ScaleChecks.Chain.set_colimit",
+      "ScaleChecks.Chain.comparison_inclusion",
+      "ScaleChecks.Chain.no_colimit"
     ],
     "ex:no-companion": [
       "ScaleChecks.Comparison.Examples.two_values",
@@ -704,6 +838,21 @@
       "ScaleChecks.Finite.failure_of_preservation",
       "BondChecks.Bond.id_comp"
     ],
+    "ex:singleton-scale": [
+      "ScaleChecks.PointMaps.direct_iff",
+      "ScaleChecks.PointMaps.emptyColumn",
+      "ScaleChecks.PointMaps.closure",
+      "ScaleChecks.PointMaps.extents",
+      "ScaleChecks.PointMaps.pick",
+      "ScaleChecks.PointMaps.small",
+      "ScaleChecks.PointMaps.full",
+      "ScaleChecks.PointMaps.same",
+      "ScaleChecks.PointMaps.scale",
+      "ScaleChecks.PointMaps.residual_fixed",
+      "ScaleChecks.PointMaps.not_direct",
+      "ScaleChecks.Chain.determined",
+      "ScaleChecks.Chain.map_atom"
+    ],
     "lem:scale-closed-factorization": [
       "ScaleChecks.normalized_scale_iff",
       "CharacterizationsChecks.normalized_join_completion_iff",
@@ -727,6 +876,17 @@
       "ScaleChecks.Coproduct.separated_c"
     ],
     "prop:classical-scale-measures": [
+      "ScaleChecks.PointMaps.direct_iff",
+      "ScaleChecks.PointMaps.emptyColumn",
+      "ScaleChecks.PointMaps.closure",
+      "ScaleChecks.PointMaps.extents",
+      "ScaleChecks.PointMaps.pick",
+      "ScaleChecks.PointMaps.small",
+      "ScaleChecks.PointMaps.full",
+      "ScaleChecks.PointMaps.same",
+      "ScaleChecks.PointMaps.scale",
+      "ScaleChecks.PointMaps.residual_fixed",
+      "ScaleChecks.PointMaps.not_direct",
       "ScaleChecks.Classical.PointScale",
       "ScaleChecks.Classical.classical_iff",
       "ScaleChecks.Classical.point_id",
@@ -753,6 +913,8 @@
       "ScaleChecks.Comparison.Bundled.infoSection"
     ],
     "prop:context-category-comparison": [
+      "ScaleChecks.Chain.determined",
+      "ScaleChecks.Chain.map_atom",
       "ScaleChecks.Classical.preimage_down",
       "ScaleChecks.Classical.forget",
       "ScaleChecks.Classical.forget_laws",
@@ -774,6 +936,33 @@
       "ScaleChecks.Comparison.Bundled.dropAttr",
       "ScaleChecks.Comparison.forget_complete",
       "ScaleChecks.Comparison.Bundled.drop_not_faithful"
+    ],
+    "prop:reflected-recovery": [
+      "ScaleChecks.Reflected.family",
+      "ScaleChecks.Reflected.SameKernel",
+      "ScaleChecks.Reflected.pullback_iff",
+      "ScaleChecks.Reflected.family_separates",
+      "ScaleChecks.Reflected.compare_image",
+      "ScaleChecks.Reflected.threshold",
+      "ScaleChecks.Reflected.family_iff_kernel",
+      "ScaleChecks.Reflected.underlying_family",
+      "ScaleChecks.Reflected.scale_kernel",
+      "ScaleChecks.Reflected.lift",
+      "ScaleChecks.Reflected.image_correspondence",
+      "ScaleChecks.Reflected.AtMostTwo",
+      "ScaleChecks.Reflected.two_bound",
+      "ScaleChecks.Reflected.step",
+      "ScaleChecks.Reflected.step_joins",
+      "ScaleChecks.Reflected.step_family",
+      "ScaleChecks.Reflected.step_tests",
+      "ScaleChecks.Reflected.target_test",
+      "ScaleChecks.Reflected.exact_criterion",
+      "ScaleChecks.Reflected.exact_targets",
+      "ScaleChecks.Reflected.Automorphism",
+      "ScaleChecks.Reflected.image_automorphism",
+      "ScaleChecks.Reflected.rigid_iff",
+      "ScaleChecks.Reflected.exact_rigid",
+      "ScaleChecks.Reflected.three_tests"
     ],
     "prop:scale-bond-quotient": [
       "ScaleChecks.Comparison.toBond_forget",
@@ -817,6 +1006,10 @@
       "ScaleChecks.bond_preserves_product",
       "LimitsChecks.bond_product"
     ],
+    "sec:small-diagrams": [
+      "ScaleChecks.SmallColimits.square",
+      "ScaleChecks.SmallColimits.projection"
+    ],
     "thm:scale-coequalizers": [
       "ScaleChecks.Gen",
       "ScaleChecks.project",
@@ -827,7 +1020,9 @@
       "ScaleChecks.IsCoeq",
       "ScaleChecks.mediator_closed_values",
       "ScaleChecks.coequalizer",
-      "ScaleChecks.quotient_preserved"
+      "ScaleChecks.quotient_preserved",
+      "ScaleChecks.PointMaps.descends",
+      "ScaleChecks.PointMaps.generic"
     ],
     "thm:scale-coproducts": [
       "ScaleChecks.Coproduct.IsSum",
@@ -859,6 +1054,52 @@
       "ScaleChecks.ep_onto",
       "ScaleChecks.eq_realized",
       "ScaleChecks.equalizer_iff"
+    ],
+    "thm:small-diagrams": [
+      "ScaleChecks.SmallLimits.Diagram",
+      "ScaleChecks.SmallLimits.Arrow",
+      "ScaleChecks.SmallLimits.Tuples",
+      "ScaleChecks.SmallLimits.compareTuple",
+      "ScaleChecks.SmallLimits.compatible_compare",
+      "ScaleChecks.SmallLimits.extentBase",
+      "ScaleChecks.SmallLimits.extent_limit",
+      "ScaleChecks.SmallLimits.comparison",
+      "ScaleChecks.SmallLimits.extent_condition",
+      "ScaleChecks.SmallLimits.Condition",
+      "ScaleChecks.SmallLimits.Cone",
+      "ScaleChecks.SmallLimits.IsLimit",
+      "ScaleChecks.SmallLimits.HasLimit",
+      "ScaleChecks.SmallLimits.bit_joins",
+      "ScaleChecks.SmallLimits.bottom_tuple",
+      "ScaleChecks.SmallLimits.limit_onto",
+      "ScaleChecks.SmallLimits.limit_image",
+      "ScaleChecks.SmallLimits.necessary",
+      "ScaleChecks.SmallLimits.imageBase",
+      "ScaleChecks.SmallLimits.vertex",
+      "ScaleChecks.SmallLimits.vertex_onto",
+      "ScaleChecks.SmallLimits.projections",
+      "ScaleChecks.SmallLimits.tuple_arrow",
+      "ScaleChecks.SmallLimits.realized",
+      "ScaleChecks.SmallLimits.limit_iff",
+      "ScaleChecks.SmallColimits.Diagram",
+      "ScaleChecks.SmallColimits.CoSet",
+      "ScaleChecks.SmallColimits.CoSup",
+      "ScaleChecks.SmallColimits.Square",
+      "ScaleChecks.SmallColimits.SetColim",
+      "ScaleChecks.SmallColimits.SupColim",
+      "ScaleChecks.SmallColimits.Colim",
+      "ScaleChecks.SmallColimits.ExistsColim",
+      "ScaleChecks.SmallColimits.setTest",
+      "ScaleChecks.SmallColimits.covered",
+      "ScaleChecks.SmallColimits.setPart",
+      "ScaleChecks.SmallColimits.supPart",
+      "ScaleChecks.SmallColimits.assemble",
+      "ScaleChecks.SmallColimits.represented",
+      "ScaleChecks.SmallColimits.comparison",
+      "ScaleChecks.SmallColimits.colimit_iff",
+      "ScaleChecks.BondColimits.Universal",
+      "ScaleChecks.BondColimits.covered",
+      "ScaleChecks.BondColimits.preserves"
     ]
   }
 }

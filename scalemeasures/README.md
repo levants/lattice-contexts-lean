@@ -1,7 +1,7 @@
 # Scale Measures between Lattice-Theoretic Contexts
 
 Lean supplement to *Scale Measures between Lattice-Theoretic Contexts:
-Limits and Colimits of Object Maps* by Levan Tsinadze. Version `scalemeasures-v1.2`.
+Limits and Colimits of Object Maps* by Levan Tsinadze. Version `scalemeasures-v1.3`.
 
 [Reductions](ScaleChecks/Reductions.lean) checks the column test, both
 component counits, the normalized criterion on all source elements,
@@ -19,7 +19,17 @@ constructs the object quotient. The extent and bond universal properties are
 in [ExtentQuotient](ScaleChecks/ExtentQuotient.lean) and
 [Preservation](ScaleChecks/Preservation.lean).
 
+[PointMaps](ScaleChecks/PointMaps.lean) separates direct images of point
+maps from scale measures on powersets. [Reflected](ScaleChecks/Reflected.lean)
+checks when reflected extents recover the normalized map.
+[Inherited](ScaleChecks/Inherited.lean) treats inherited equalizers and
+the eight-element example. [SmallLimits](ScaleChecks/SmallLimits.lean)
+and [SmallColimits](ScaleChecks/SmallColimits.lean) prove the diagram
+criteria. [BondColimits](ScaleChecks/BondColimits.lean) checks preservation
+and [Chain](ScaleChecks/Chain.lean) gives a chain without a colimit.
+
 ## Reproduction
+
 
 Use Elan, Git and Ruby with its standard library. Run from this directory,
 with the checked-in Lean 4.37.0 toolchain and Mathlib manifest. On a clean

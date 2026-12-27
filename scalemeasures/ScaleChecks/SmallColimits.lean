@@ -49,6 +49,53 @@ theorem projection {A : Type u} (p : A → X) (hp : Function.Surjective p) :
     change p ((realize p hp).c a) = _
     rw [realized_c, project_top p hp]
 
+/-- On a realized surjection the ordinary closed subsets are exactly the inverse
+images of principal ideals. This gives the closed sets in the Section 9 comparison. -/
+theorem projectionIdeals {A : Type u} (p : A → X) (hp : Function.Surjective p) (S : A → Prop) :
+    let := fiberOrder p hp
+    (∃ t, (realize p hp).c t = t ∧ ∀ a, S a ↔ a ⊑ t) ↔ ∃ y, ∀ a, S a ↔ p a ⊑ y := by
+  let := fiberOrder p hp
+  have adj := preservesJoins_adjunction (project_joins p hp)
+  constructor
+  · rintro ⟨t, ht, hs⟩
+    refine ⟨p t, fun a ↦ ?_⟩
+    rw [adj, (realized_extents p hp).2.1 t ht]
+    exact hs a
+  · rintro ⟨y, hy⟩
+    exact ⟨residual p y, (realized_extents p hp).1 y, fun a ↦ (hy a).trans (adj a y)⟩
+
+/-- The hom-set adjunction in Section 9. An arrow to the identity projection is completely
+specified by its join map, even before requiring the source projection to be onto. -/
+def identityHom {A : Type u} (p : A → X) (M : Type u) [Lean.Order.CompleteLattice M] :
+    { m : (A → M) × (X → M) // PreservesJoins m.2 ∧ ∀ a, m.1 a = m.2 (p a) } ≃
+      { g : X → M // PreservesJoins g } where
+  toFun m := ⟨m.val.2, m.property.1⟩
+  invFun g := ⟨(g.val ∘ p, g.val), g.property, fun _ ↦ rfl⟩
+  left_inv m := Subtype.ext (Prod.ext (funext fun a ↦ (m.property.2 a).symm) rfl)
+  right_inv _ := rfl
+
+/-- Naturality of the inverse correspondence under precomposition by a square and
+postcomposition by a join map. The lower components agree by associativity. -/
+theorem identityHom_natural {A B : Type u} (p : A → X) (q : B → Y)
+    (f : A → B) (h : X → Y) (g : Y → U) (k : U → V)
+    (sq : ∀ a, q (f a) = h (p a)) (hh : PreservesJoins h) (hg : PreservesJoins g)
+    (hk : PreservesJoins k) :
+    ∃ hj : PreservesJoins (k ∘ g ∘ h),
+      ((identityHom p V).symm ⟨k ∘ g ∘ h, hj⟩).val =
+        (k ∘ ((identityHom q U).symm ⟨g, hg⟩).val.1 ∘ f, k ∘ g ∘ h) := by
+  have adj := adjunction_preservesJoins
+    (f := k ∘ g ∘ h) (h := residual h ∘ residual g ∘ residual k)
+    (fun a b ↦ (preservesJoins_adjunction hk _ _).trans
+      ((preservesJoins_adjunction hg _ _).trans (preservesJoins_adjunction hh _ _)))
+  refine ⟨adj, Prod.ext (funext fun a ↦ ?_) rfl⟩
+  exact congrArg (k ∘ g) (sq a).symm
+
+/-- In the space of principal ideals the closure of a subset is the ideal of its join.
+This identifies the identity projection with the two-element-base right adjoint. -/
+theorem principalHull (S : X → Prop) (x : X) :
+    (∀ y, (∀ z, S z → z ⊑ y) → x ⊑ y) ↔ x ⊑ Sup S :=
+  ⟨fun e ↦ e _ fun _ hz ↦ le_sup S hz, fun e _ ht ↦ rel_trans e (sup_le S ht)⟩
+
 /-- A diagram may be given by generating arrows. Extra path equations are unnecessary. -/
 structure Diagram where
   ι : Type u

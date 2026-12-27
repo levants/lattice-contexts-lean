@@ -1,5 +1,5 @@
 {
-  "article_sha256": "cdc6cba9c3bab7ecff4b442e5f9e7c4883c7c35aa7ed9db6b04acad09e6bf3ee",
+  "article_sha256": "144ee7250136c43152d795bde54893e28e08cce7f4178452bac5d71d81f07a7b",
   "statements": [
     [
       "definition",
@@ -69,7 +69,7 @@
     [
       "example",
       "ex:singleton-scale",
-      "98f8d2bdde38e5d2befec2c85eba980d970a66d3d70200ac17a3037d07d78931"
+      "7d1ced7877903be4738356fddfebf5ab394098c45a2061bc0bd7796966f6023a"
     ],
     [
       "corollary",
@@ -1007,6 +1007,10 @@
       "LimitsChecks.bond_product"
     ],
     "sec:small-diagrams": [
+      "ScaleChecks.SmallColimits.projectionIdeals",
+      "ScaleChecks.SmallColimits.identityHom",
+      "ScaleChecks.SmallColimits.identityHom_natural",
+      "ScaleChecks.SmallColimits.principalHull",
       "ScaleChecks.SmallColimits.square",
       "ScaleChecks.SmallColimits.projection"
     ],

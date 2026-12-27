@@ -6,7 +6,15 @@ of one result. Equations sharing a proof are grouped. See also the maps for
 and topology](ScaleChecks/Classical.md) and [products and coproducts](ScaleChecks/Products.md).
 The JSON manifest is the union of all four tables.
 
-Version 1.3 adds the point-map test, recovery from reflected extents,
+Version 1.4 checks the adjunction in Section 9 using an equivalence of
+hom-sets. The inverse sends a join map g to the pair (g ∘ p, g).
+Naturality is checked simultaneously in both variables. The proof
+of projectionIdeals identifies closed subsets of a realization with
+preimages of principal ideals. The theorem principalHull
+identifies the closure on the identity projection. The bibliographic
+comparison with Shen and Zhang is a reading of the two-element case.
+
+Version 1.3 added the point-map test, recovery from reflected extents,
 the exact criterion for inherited equalizers and Section 9. The diagram
 proofs use surjections to complete lattices and commuting squares. They
 express compatibility for each arrow directly. This also works for
@@ -56,6 +64,7 @@ pinned background sources use earlier numbering.
 | `eq:scale-restricted-equalizer`, `eq:scale-restricted-derivations` | `ScaleChecks.Inherited.restriction`, `ScaleChecks.Inherited.formulas`, `ScaleChecks.Inherited.extents`, `ScaleChecks.Inherited.greatest`, `ScaleChecks.Inherited.factor_residual` |
 | `cor:scale-restricted-equalizer` | `ScaleChecks.Inherited.Eight.Cube`, `ScaleChecks.Inherited.Eight.adjoin`, `ScaleChecks.Inherited.Eight.space`, `ScaleChecks.Inherited.Eight.embed`, `ScaleChecks.Inherited.Eight.inherited`, `ScaleChecks.Inherited.Eight.first_two`, `ScaleChecks.Inherited.Eight.compatible`, `ScaleChecks.Inherited.Eight.zero`, `ScaleChecks.Inherited.Eight.outside`, `ScaleChecks.Inherited.Eight.agreement_points`, `ScaleChecks.Inherited.Eight.exact_equalizer`, `ScaleChecks.Inherited.Eight.singletons`, `ScaleChecks.Inherited.Eight.binary_joins`, `ScaleChecks.Inherited.Eight.not_ambient` |
 | `eq:scale-coequalizer-extents`, `thm:scale-coequalizers` | `ScaleChecks.PointMaps.descends`, `ScaleChecks.PointMaps.generic` |
+| `sec:small-diagrams`, adjunction before Theorem 9.1 | `ScaleChecks.SmallColimits.projectionIdeals`, `ScaleChecks.SmallColimits.identityHom`, `ScaleChecks.SmallColimits.identityHom_natural`, `ScaleChecks.SmallColimits.principalHull` |
 | `eq:presentation-square`, `sec:small-diagrams` | `ScaleChecks.SmallColimits.square`, `ScaleChecks.SmallColimits.projection` |
 | `eq:diagram-comparisons`, `thm:small-diagrams` | `ScaleChecks.SmallLimits.Diagram`, `ScaleChecks.SmallLimits.Arrow`, `ScaleChecks.SmallLimits.Tuples`, `ScaleChecks.SmallLimits.compareTuple`, `ScaleChecks.SmallLimits.compatible_compare`, `ScaleChecks.SmallLimits.extentBase`, `ScaleChecks.SmallLimits.extent_limit`, `ScaleChecks.SmallLimits.comparison`, `ScaleChecks.SmallLimits.extent_condition`, `ScaleChecks.SmallLimits.Condition` |
 | `thm:small-diagrams` | `ScaleChecks.SmallLimits.Cone`, `ScaleChecks.SmallLimits.IsLimit`, `ScaleChecks.SmallLimits.HasLimit`, `ScaleChecks.SmallLimits.bit_joins`, `ScaleChecks.SmallLimits.bottom_tuple`, `ScaleChecks.SmallLimits.limit_onto`, `ScaleChecks.SmallLimits.limit_image`, `ScaleChecks.SmallLimits.necessary`, `ScaleChecks.SmallLimits.imageBase`, `ScaleChecks.SmallLimits.vertex`, `ScaleChecks.SmallLimits.vertex_onto`, `ScaleChecks.SmallLimits.projections`, `ScaleChecks.SmallLimits.tuple_arrow`, `ScaleChecks.SmallLimits.realized`, `ScaleChecks.SmallLimits.limit_iff` |

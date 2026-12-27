@@ -1,7 +1,7 @@
 # Scale Measures between Lattice-Theoretic Contexts
 
 Lean supplement to *Scale Measures between Lattice-Theoretic Contexts:
-Limits and Colimits of Object Maps* by Levan Tsinadze. Version `scalemeasures-v1.3`.
+Limits and Colimits of Object Maps* by Levan Tsinadze. Version `scalemeasures-v1.4`.
 
 [Reductions](ScaleChecks/Reductions.lean) checks the column test, both
 component counits, the normalized criterion on all source elements,
@@ -25,7 +25,8 @@ checks when reflected extents recover the normalized map.
 [Inherited](ScaleChecks/Inherited.lean) treats inherited equalizers and
 the eight-element example. [SmallLimits](ScaleChecks/SmallLimits.lean)
 and [SmallColimits](ScaleChecks/SmallColimits.lean) prove the diagram
-criteria. [BondColimits](ScaleChecks/BondColimits.lean) checks preservation
+criteria. SmallColimits also checks the hom-set adjunction with the
+identity projection and its naturality. [BondColimits](ScaleChecks/BondColimits.lean) checks preservation
 and [Chain](ScaleChecks/Chain.lean) gives a chain without a colimit.
 
 ## Reproduction

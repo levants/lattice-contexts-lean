@@ -25,6 +25,9 @@ end
 path = File.join(paper, 'scalemeasures.tex')
 if File.file?(path)
   source = expand(path, paper)
+  body, boundary, = source.partition('\section*{Statements and Declarations}')
+  abort 'missing declarations boundary' if boundary.empty?
+  body_hash = Digest::SHA256.hexdigest(body)
   formal = /\\begin\{(definition|lemma|theorem|corollary|proposition|example)\}(.*?)\\end\{\1\}/m
   labels = source.scan(formal).map do |kind, body|
     [kind, body[/\\label\{([^}]+)\}/, 1], Digest::SHA256.hexdigest(body)]
@@ -41,6 +44,7 @@ if File.file?(path)
 else
   abort 'Missing manuscript' if generate || ENV.key?('PAPER_ROOT')
   data = JSON.parse(File.read(manifest))
+  body_hash = data.fetch('article_sha256')
   labels = data.fetch('statements')
   eqs = data.fetch('equations')
   puts 'Standalone check against the released inventory.'
@@ -48,9 +52,10 @@ end
 expected = labels.map { |r| r[1] } + eqs
 missing = expected.select { |k| rows[k].empty? }
 abort "missing #{missing.inspect}" unless missing.empty?
-current = JSON.pretty_generate({statements: labels, equations: eqs, mapping: rows.sort.to_h}) + "\n"
+current = JSON.pretty_generate({article_sha256: body_hash, statements: labels,
+                                equations: eqs, mapping: rows.sort.to_h}) + "\n"
 File.write(manifest, current) if generate
-abort 'statement or coverage map changed' unless File.read(manifest) == current
+abort 'article or coverage map changed' unless File.read(manifest) == current
 vendor = JSON.parse(File.read('provenance.json'))
 vendor.each do |file, info|
   abort "vendored file #{file} changed" unless hashes.call(file) == info['sha256']
@@ -93,7 +98,7 @@ report = {toolchain: File.read('lean-toolchain').strip, statements: labels.size,
           equations: eqs.size, named_theorems: theorems.uniq.size,
           named_declarations: decls.uniq.size, audited: count, axioms: axioms}
 puts JSON.pretty_generate(report)
-report[:source_sha256] = (sources + [manifest, 'lake-manifest.json',
+report[:source_sha256] = (sources + [manifest, 'audit.rb', 'lake-manifest.json',
   'lakefile.toml', 'lean-toolchain']).to_h { |s| [s, hashes.call(s)] }
 result = JSON.pretty_generate(report) + "\n"
 File.write('checks.json', result) if generate

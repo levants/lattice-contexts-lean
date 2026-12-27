@@ -6,11 +6,14 @@ of one result. Equations sharing a proof are grouped. See also the maps for
 and topology](ScaleChecks/Classical.md) and [products and coproducts](ScaleChecks/Products.md).
 The JSON manifest is the union of all four tables.
 
-In version 1.1 the proof of Theorem 5.3 incorporates the three former
-composition propositions. Equations (5.1)–(5.4) retain their labels.
-The proof uses the same closed residual and the same equivalence on all
-source elements. The identity comparison for two topologies is now
-equation (7.12) in Section 7.4.
+Version 1.2 uses the object completion criterion in Theorem 4.2.
+Corollary 4.3 treats the two components together. Section 7 factors
+the induced bond through the object map. See [Reductions](ScaleChecks/Reductions.lean)
+for the tests and changes of domain used in these arguments and in Section 8.
+References to the first companion follow [arXiv:2612.29165v1](https://arxiv.org/html/2612.29165v1).
+In that edition Corollary 3.6 is the principal ideal criterion and
+Corollary 3.7 is the normalized join criterion. Some comments in the
+pinned background sources use earlier numbering.
 
 | Manuscript locator | Checked declarations |
 | --- | --- |
@@ -19,26 +22,21 @@ equation (7.12) in Section 7.4.
 | `eq:residual-candidate`, `eq:residual-unit` and global adjunctions | `CharacterizationsChecks.residual`, `CharacterizationsChecks.residual_mono`, `CharacterizationsChecks.le_residual`, `CharacterizationsChecks.preservesJoins_adjunction`, `CharacterizationsChecks.adjunction_preservesJoins`, `ScaleChecks.Comparison.Examples.failed_test` |
 | `eq:infomorphism`, `eq:infomorphism-fiber` | `CharacterizationsChecks.IsInfomorphism`, `CharacterizationsChecks.isInfomorphism_iff_le`, `CharacterizationsChecks.residual_G` |
 | `characterizations:def:scale-measure`, `eq:closed-adjunction`, underlying ordinary contexts | `ScaleChecks.Scale`, `ScaleChecks.Scale.principal`, `ScaleChecks.scale_of_principal`, `ScaleChecks.underlying_extent`, `ScaleChecks.underlying` |
-| `characterizations:lem:scale-measure-closure-property`, `eq:scale-closure` | `ScaleChecks.three`, `CharacterizationsChecks.infomorphism_continuous` |
-| `characterizations:lem:scale-measure-double-inclusion-property`, `eq:scale-counit` | `ScaleChecks.three` |
-| `cor:description-counit`, `eq:description-counit` | `CharacterizationsChecks.completion_necessary`, `ScaleChecks.scale_iff_info` |
-| `characterizations:lem:scale-measure-closure-monotonicity`, `eq:scale-monotonicity` | `ScaleChecks.three`, `CharacterizationsChecks.normalized_mono` |
-| `characterizations:thm:scale-measure-characterization` | `ScaleChecks.three`, `CharacterizationsChecks.object_completion_iff` |
-| `characterizations:prop:infomorphism-scale-measure`, `eq:infomorphism-extent-adjunction` | `ScaleChecks.both`, `ScaleChecks.scale_iff_info` |
-| `eq:transposed-derivations`, `eq:transposed-extents`, `eq:transposed-infomorphism`, `eq:attribute-residual` | `CharacterizationsChecks.Context.transpose`, `CharacterizationsChecks.transpose_infomorphism`, `CharacterizationsChecks.residual_F` |
-| `cor:infomorphism-transposed-scale-measure`, `eq:infomorphism-intent-adjunction`, `eq:infomorphism-intent-counit` | `ScaleChecks.both`, `ScaleChecks.three` |
+| `characterizations:thm:scale-measure-characterization`, column test | `ScaleChecks.three`, `ScaleChecks.column_counit_iff`, `CharacterizationsChecks.completion_necessary`, `CharacterizationsChecks.infomorphism_continuous`, `CharacterizationsChecks.normalized_mono`, `CharacterizationsChecks.object_completion_iff` |
+| `eq:transposed-derivations`, `eq:transposed-extents`, `eq:transposed-infomorphism` | `CharacterizationsChecks.Context.transpose`, `CharacterizationsChecks.transpose_infomorphism`, `CharacterizationsChecks.residual_F` |
+| `cor:infomorphism-transposed-scale-measure`, `eq:infomorphism-extent-adjunction`, `eq:infomorphism-intent-adjunction` and both counits | `ScaleChecks.both`, `ScaleChecks.component_counits`, `ScaleChecks.scale_iff_info` |
 | `prop:scale-measure-companion`, `eq:canonical-scale-companion` | `ScaleChecks.canonical`, `ScaleChecks.scale_iff_info`, `CharacterizationsChecks.companion_eq_normalization` |
 | `cor:identity-scale-measure`, `eq:identity-scale-closure` | `ScaleChecks.identity_test`, `CharacterizationsChecks.identity_object_completion` |
 | Composition proof, `eq:composed-closed-equivalence`, `eq:composed-residual-closedness` | `ScaleChecks.chain` |
 | Composition proof, `eq:composite-residual-identity`, `eq:composite-residual-equivalence` | `ScaleChecks.chain_residual`, `ScaleChecks.chain` |
 | `cat:thm:composition-of-scale-measures`, `cat:prop:identity-mapping`, `eq:extent-preserving-scale-measure` | `ScaleChecks.Scale.comp`, `ScaleChecks.scale_id`, `ScaleChecks.restrict_comp` |
-| `lem:scale-closed-factorization`, `eq:scale-closed-factorization` | `ScaleChecks.factorization`, `ScaleChecks.Scale.norm` |
+| `lem:scale-closed-factorization`, `eq:scale-closed-factorization` | `ScaleChecks.normalized_scale_iff`, `CharacterizationsChecks.normalized_join_completion_iff`, `ScaleChecks.closure_onto_extents`, `ScaleChecks.factorization`, `ScaleChecks.Scale.norm` |
 | `lem:scale-fiber-realization`, `eq:scale-fiber-context` and independence of fiber orders | `LimitsChecks.QuotientColumns.fiberLattice`, `LimitsChecks.QuotientColumns.classJoin_spec`, `ScaleChecks.fiberOrder`, `ScaleChecks.project_joins`, `ScaleChecks.realized_incidence`, `ScaleChecks.realized_c`, `ScaleChecks.project_top`, `ScaleChecks.realized_extents`, `ScaleChecks.change_order` |
 | `thm:scale-equalizers`, `eq:scale-equalizer-sets`, `eq:scale-equalizer-realization` | `ScaleChecks.IsEq`, `ScaleChecks.HasEq`, `ScaleChecks.Condition`, `ScaleChecks.eq_same`, `ScaleChecks.probe`, `ScaleChecks.eq_onto`, `ScaleChecks.eq_necessary`, `ScaleChecks.ep_onto`, `ScaleChecks.eq_realized`, `ScaleChecks.equalizer_iff` |
 | `cor:scale-restricted-equalizer`, `eq:scale-restricted-equalizer`, `eq:scale-restricted-derivations` and strictness | `ScaleChecks.sub_joins`, `ScaleChecks.cut_formulas`, `ScaleChecks.restricted_equalizer`, `ScaleChecks.ambient_of_maps`, `ScaleChecks.ambient_not_necessary` |
 | `ex:scale-equalizer-obstructions` | `ScaleChecks.Finite.no_agreement`, `ScaleChecks.Finite.common_bond`, `ScaleChecks.Finite.nonempty_failure`, `ScaleChecks.Finite.bottom_case`, `ScaleChecks.Finite.failure_of_preservation`, `BondChecks.Bond.id_comp` |
 | `eq:scale-coequalizer-extents` | `ScaleChecks.stable_residual`, `ScaleChecks.stable_meet`, `ScaleChecks.reflector`, `ScaleChecks.reflect_test`, `ScaleChecks.reflect_fixed`, `ScaleChecks.extent_quotient`, `ScaleChecks.sup_coequalizer` |
-| `thm:scale-coequalizers`, `eq:scale-coequalizer-fibers`, `eq:scale-coequalizer` | `ScaleChecks.Gen`, `ScaleChecks.project`, `ScaleChecks.reflect_pair`, `ScaleChecks.reflect_close`, `ScaleChecks.label`, `ScaleChecks.label_onto`, `ScaleChecks.IsCoeq`, `ScaleChecks.coequalizer`, `ScaleChecks.quotient_preserved` |
+| `thm:scale-coequalizers`, `eq:scale-coequalizer-fibers`, `eq:scale-coequalizer` | `ScaleChecks.Gen`, `ScaleChecks.project`, `ScaleChecks.reflect_pair`, `ScaleChecks.reflect_close`, `ScaleChecks.label`, `ScaleChecks.label_onto`, `ScaleChecks.IsCoeq`, `ScaleChecks.mediator_closed_values`, `ScaleChecks.coequalizer`, `ScaleChecks.quotient_preserved` |
 | `ex:scale-coequalizer-diamond` | `ScaleChecks.Finite.axis_scale`, `ScaleChecks.Finite.two_thresholds`, `ScaleChecks.Finite.four`, `ScaleChecks.Finite.collapse`, `ScaleChecks.Finite.codes`, `ScaleChecks.Finite.code_pair`, `ScaleChecks.Finite.close_code`, `ScaleChecks.Finite.diamond_coeq`, `ScaleChecks.Finite.code_not_joins` |
 | `sec:future-work`, tests on a meet-generating family | `ScaleChecks.meet_tests`, `ScaleChecks.scale_of_principal` |
 

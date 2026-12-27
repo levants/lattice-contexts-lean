@@ -1,10 +1,12 @@
 # Scale Measures between Lattice-Theoretic Contexts
 
 Lean supplement to *Scale Measures between Lattice-Theoretic Contexts:
-Limits and Colimits of Object Maps* by Levan Tsinadze. Version `scalemeasures-v1.1`.
+Limits and Colimits of Object Maps* by Levan Tsinadze. Version `scalemeasures-v1.2`.
 
-This edition updates the manuscript title and statement map. The Lean
-proofs are unchanged from `scalemeasures-v1.0`.
+[Reductions](ScaleChecks/Reductions.lean) checks the column test, both
+component counits, the normalized criterion on all source elements,
+the surjective closure adjunction, the kernel of the induced bond and
+the closed values of the coequalizer mediator.
 
 The [statement map](COVERAGE.md) connects the manuscript to the proofs.
 Start with [Basic](ScaleChecks/Basic.lean) for the definition of a scale
@@ -39,8 +41,9 @@ every proof module. The replay command checks the transitive environment.
 With a local copy of the paper, set `PAPER_ROOT` to the directory containing
 `scalemeasures.tex` and `PAPER_AUX` to the path of the built
 `scalemeasures.aux` when running the audit. This checks the active formal
-statements, labels, and numbered equations. The source hashes in the
-inventory refer to the TeX bodies of the statements including examples.
+statements, labels, and numbered equations. The inventory records hashes of individual
+statements, including examples, and of the expanded TeX through the
+last section before the declarations, including proofs and displays.
 After reviewing changes to the correspondence, maintainers can regenerate
 the manifest and report with `ruby audit.rb --refresh` in manuscript mode.
 Prose and proofs in the article still require human review.

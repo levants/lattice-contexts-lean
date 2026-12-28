@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "root_module": "BondChecksFactorization",
+  "root_module": "BondChecksSubobjects",
   "results": [
     {
       "label": "categories:prop:singleton-determination-powersets",
@@ -616,6 +616,24 @@
       "correspondence": "For any monic into the same target, Corollary 10.12 identifies its source with its image context. Corollary 10.15 then tests existence by inclusion of the two target images and epicity by equality."
     },
     {
+      "label": "cor:subcontexts:join-images",
+      "declarations": [
+        "BondChecks.JoinImages.Admissible",
+        "BondChecks.JoinImages.image_admissible",
+        "BondChecks.JoinImages.Carrier",
+        "BondChecks.JoinImages.carrierOrder",
+        "BondChecks.JoinImages.carrierLattice",
+        "BondChecks.JoinImages.restricted",
+        "BondChecks.JoinImages.embed",
+        "BondChecks.JoinImages.embed_mono",
+        "BondChecks.JoinImages.embed_image",
+        "BondChecks.JoinImages.mk_image",
+        "BondChecks.JoinImages.order_test",
+        "BondChecks.JoinImages.classification"
+      ],
+      "correspondence": "Order isomorphism on Mathlib subobjects. The inverse restricts objects to a join-closed subset of closed extents, retaining every target attribute."
+    },
+    {
       "label": "cor:point-representatives",
       "declarations": [
         "BondChecks.DirectImages.represented_iff",
@@ -880,14 +898,36 @@
         "BondChecks.Bond.closed_object_fiber",
         "BondChecks.Bond.closed_attribute_fiber"
       ]
+    },
+    {
+      "topic": "Identity case of the object restriction test following Corollary 10.15",
+      "declarations": [
+        "BondChecks.JoinImages.identity_test",
+        "BondChecks.RestrictionChecks.factors_iff",
+        "BondChecks.RestrictionChecks.imageSet_iff"
+      ]
+    },
+    {
+      "topic": "Two-point inequality polarity after the subobject classification. False represents point 1 and true represents point 2.",
+      "declarations": [
+        "BondChecks.TwoPoints.all_closed",
+        "BondChecks.TwoPoints.chain",
+        "BondChecks.TwoPoints.chain_card",
+        "BondChecks.TwoPoints.chain_iff",
+        "BondChecks.TwoPoints.chain_admissible",
+        "BondChecks.TwoPoints.no_point_restriction",
+        "BondChecks.TwoPoints.pointExtents",
+        "BondChecks.TwoPoints.chainSubobject",
+        "BondChecks.TwoPoints.chain_range"
+      ]
     }
   ],
   "deferred_sources": [],
   "deferred_results": [],
   "deferred_displays": [],
   "expected_counts": {
-    "active_results": 51,
-    "active_proofs": 49,
+    "active_results": 52,
+    "active_proofs": 50,
     "deferred_results": 0,
     "deferred_proofs": 0,
     "deferred_displays": 0

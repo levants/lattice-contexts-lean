@@ -83,7 +83,7 @@ def main() -> None:
         assert all(len(line) <= 100 for line in text.splitlines()), source
     audit = project / "AxiomAudit.lean"
     audit.write_text(
-        "import BondChecksFactorization\n\n"
+        "import BondChecksSubobjects\n\n"
         + "\n".join(f"#print axioms {name}" for name in names) + "\n"
     )
     lake = shutil.which("lake")
@@ -110,7 +110,7 @@ def main() -> None:
     replay = run_check(
         project,
         [lake, "env", "leanchecker", "--fresh", "--verbose",
-         "BondChecksFactorization"],
+         "BondChecksSubobjects"],
         "formalization-kernel-replay.log",
     )
     version = run_check(
@@ -135,7 +135,7 @@ def main() -> None:
     if revision != mathlib["rev"]:
         raise RuntimeError("Mathlib checkout differs from lake-manifest.json")
     evidence = {
-        "root_module": "BondChecksFactorization",
+        "root_module": "BondChecksSubobjects",
         "lean_version": version,
         "theorem_count": sum(x["kind"] == "theorem" for x in inventory),
         "audited_declaration_count": len(names),

@@ -1,6 +1,6 @@
 name = "bondChecks"
 version = "0.1.0"
-defaultTargets = ["BondChecksFactorization"]
+defaultTargets = ["BondChecksSubobjects"]
 
 [[lean_lib]]
 name = "CharacterizationsChecks"
@@ -51,3 +51,6 @@ name = "BondChecksFactorization"
 
 [[lean_lib]]
 name = "BondChecksCarrierModels"
+
+[[lean_lib]]
+name = "BondChecksSubobjects"

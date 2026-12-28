@@ -1,4 +1,4 @@
-import BondChecksFactorization
+import BondChecksSubobjects
 
 #print axioms BondChecks.Bond
 #print axioms BondChecks.Bond.ext
@@ -563,6 +563,28 @@ import BondChecksFactorization
 #print axioms BondChecks.Subcontexts.Regression.total_c
 #print axioms BondChecks.Subcontexts.Regression.topSublattice
 #print axioms BondChecks.Subcontexts.Regression.closed_bottom_not_ambient
+#print axioms BondChecks.JoinImages.identity_test
+#print axioms BondChecks.JoinImages.Admissible
+#print axioms BondChecks.JoinImages.image_admissible
+#print axioms BondChecks.JoinImages.Carrier
+#print axioms BondChecks.JoinImages.carrierOrder
+#print axioms BondChecks.JoinImages.carrierLattice
+#print axioms BondChecks.JoinImages.restricted
+#print axioms BondChecks.JoinImages.embed
+#print axioms BondChecks.JoinImages.embed_mono
+#print axioms BondChecks.JoinImages.embed_image
+#print axioms BondChecks.JoinImages.mk_image
+#print axioms BondChecks.JoinImages.order_test
+#print axioms BondChecks.JoinImages.classification
+#print axioms BondChecks.TwoPoints.all_closed
+#print axioms BondChecks.TwoPoints.chain
+#print axioms BondChecks.TwoPoints.chain_card
+#print axioms BondChecks.TwoPoints.chain_iff
+#print axioms BondChecks.TwoPoints.chain_admissible
+#print axioms BondChecks.TwoPoints.no_point_restriction
+#print axioms BondChecks.TwoPoints.pointExtents
+#print axioms BondChecks.TwoPoints.chainSubobject
+#print axioms BondChecks.TwoPoints.chain_range
 #print axioms BondChecks.UniquenessChecks.composite_target_closure
 #print axioms BondChecks.UniquenessChecks.column_F_val
 #print axioms BondChecks.UniquenessChecks.imageMap

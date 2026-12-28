@@ -1,6 +1,6 @@
 # Correspondence between the paper and Lean
 
-[RESULTS.md](RESULTS.md) lists all 51 numbered results. The manuscript gives 49
+[RESULTS.md](RESULTS.md) lists all 52 numbered results. The manuscript gives 50
 local proofs. Lemma 6.2 and Theorem 6.3 use Lemma 3.10 and Proposition 4.10
 of the companion paper, respectively. Both results are also checked in Lean.
 Ten definitions and one remark are indexed separately in [coverage-checks.json](coverage-checks.json).
@@ -69,7 +69,7 @@ including data definitions whose fields contain proofs. Category and
 functor laws enter their transitive dependencies. Only `propext`,
 `Classical.choice`, and `Quot.sound` are permitted. The source scan rejects
 admissions, `native_decide`, custom axioms, and unsafe declarations.
-`leanchecker --fresh --verbose BondChecksFactorization` replays the compiled
+`leanchecker --fresh --verbose BondChecksSubobjects` replays the compiled
 root module with Lean's own kernel. It is not a second, independently
 implemented proof checker.
 
@@ -117,3 +117,19 @@ the pinned toolchain. The manuscript map documents their interpretation.
 Hash and label checks identify the text audited and detect missing units;
 the correspondence between a Lean proposition and its printed statement
 requires mathematical reading. See [README.md](README.md) for reproduction.
+
+
+## Subobjects and point restrictions
+
+In [BondChecksSubobjects.lean](BondChecksSubobjects.lean), the predicate
+`JoinImages.Admissible` requires closed elements and closure under joins
+computed by applying the target closure to an ambient supremum. This
+includes the empty supremum. The order on the subtype is inherited.
+`embed_image` verifies the range of the restriction with unchanged
+attributes. `order_test` reads factorization as inclusion, and
+`classification` gives the order isomorphism on Mathlib's `Subobject`.
+
+For the inequality polarity, `TwoPoints.pointExtents` identifies the
+extents of a restriction with all predicates on the retained points.
+`no_point_restriction` rules out a bijection with the three-element
+chain by counting. `chain_range` realizes the chain in the power context.

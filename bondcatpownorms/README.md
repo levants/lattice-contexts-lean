@@ -1,7 +1,7 @@
 # Lattice-Theoretic Bonds: Functional Normalization and Image Factorization
 
 Lean formalization accompanying the paper by Levan Tsinadze.
-Release `bondcatpownorms-v1.10` pins Lean 4.37.0, Mathlib v4.37.0
+Release `bondcatpownorms-v1.11` pins Lean 4.37.0, Mathlib v4.37.0
 and the dependency revisions in [lake-manifest.json](lake-manifest.json).
 Each paper in the containing repository is an independent Lake project.
 
@@ -31,6 +31,7 @@ explains carriers, universes, examples and the scope of the audit.
 | [BondChecksBalanced.lean](BondChecksBalanced.lean) | Epic kernels, monic/epic closure characterizations, isomorphism tests, explicit inverse bonds, Mathlib IsIso and Balanced |
 | [BondChecksImage.lean](BondChecksImage.lean) | Image complete lattice, restricted context, explicit epi–mono factorization, monic-source isomorphism, target restriction criterion |
 | [BondChecksUniqueness.lean](BondChecksUniqueness.lean) | Equal image carriers, image comparison isomorphism, unique commuting factorization isomorphism |
+| [BondChecksSubobjects.lean](BondChecksSubobjects.lean) | Identity test, subobject order isomorphism and two-point example |
 | [BondChecksFactorization.lean](BondChecksFactorization.lean) | Strong bond uniqueness, restriction criterion, unique diagonals, Mathlib factorization and lifting classes |
 | [BondChecksCarrierModels.lean](BondChecksCarrierModels.lean) | Recognition of direct images, comparison with the polarity factorization, and the three-point image |
 | [CharacterizationsChecks/](CharacterizationsChecks/) | Six copied and rebuilt companion foundation modules |
@@ -131,7 +132,7 @@ the two commands above. To run the two kernel checks separately, use
 
 ```sh
 lake env lean AxiomAudit.lean
-lake env leanchecker --fresh --verbose BondChecksFactorization
+lake env leanchecker --fresh --verbose BondChecksSubobjects
 ```
 
 The theorem list and proofs can be checked independently of TeX. To
@@ -147,3 +148,19 @@ python3 coverage_xg.py --manuscript /path/to/extracted-paper
 The coverage command checks all active inputs and hashes the statements
 and proof blocks. The mathematical interpretation of each declaration is
 recorded in [coverage-manifest.json](coverage-manifest.json).
+
+
+## Subobjects and point restrictions
+
+In [BondChecksSubobjects.lean](BondChecksSubobjects.lean), the predicate
+`JoinImages.Admissible` requires closed elements and closure under joins
+computed by applying the target closure to an ambient supremum. This
+includes the empty supremum. The order on the subtype is inherited.
+`embed_image` verifies the range of the restriction with unchanged
+attributes. `order_test` reads factorization as inclusion, and
+`classification` gives the order isomorphism on Mathlib's `Subobject`.
+
+For the inequality polarity, `TwoPoints.pointExtents` identifies the
+extents of a restriction with all predicates on the retained points.
+`no_point_restriction` rules out a bijection with the three-element
+chain by counting. `chain_range` realizes the chain in the power context.

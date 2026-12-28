@@ -851,7 +851,7 @@
     "config/external-references.tex": "61e3e9e01afa80e3bf79463992ca5adf6a4d5bc5a8069f3cd881329b6bdef802",
     "config/notation.tex": "86eb2713bdda344ef4b08600a47ad254ea206f8d7e2dbe1134e611ba5328c8af",
     "config/metadata.tex": "3a3731ca52fdd9f5e56d6b3fed12790f347eda4c37a742b40846a1f9df29e49d",
-    "sections/abstract.tex": "10d9614c417677e4eeb88350cd4641fdccfe009c6145f6b768eab5ec5b818bdb",
+    "sections/abstract.tex": "6d8e11c933bb1d0db1d09ac55f41b389efbec187369fac9d1d8e7dd056bc9853",
     "sections/introduction.tex": "d664dd6ccdb0d9b4103c4b08c0881d2875049ac4d5bb73b930d882338801429a",
     "sections/related.tex": "bdf1b6ad7b38e2f934acb3fcaa438450434e728f259b4ff0894db84920333f61",
     "sections/contexts-and-bonds.tex": "56686f5e3dccb3dfdbb379eb6e9d6b7222d0e3a2e4d1d74a0d426b3cbb1e2b74",
@@ -883,6 +883,6 @@
     "sections/parts/subcontext-images.tex": "90f0fb9c98d73f30fda664fac024dabf41fdc3cfa59f6a232f086aca5ef41c96",
     "sections/discussion.tex": "9bd5d54eafe6680051a41780490fdc4db749e0499087b3707495da21a02be117",
     "sections/conclusion.tex": "e3f011e3a7ece3a331008c8cf72300701f89d25a4774f290f07c8a8df9640688",
-    "sections/ai-assistance.tex": "f89d3956077a880de17075810343f0c80bd1b3ced24b8f27674f7e7147434545"
+    "sections/ai-assistance.tex": "92fbdd8cc00d56ebea53f4f6b32e7615e10970d54689eacb9414ccbc9e10de02"
   }
 }

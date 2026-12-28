@@ -852,7 +852,7 @@
     "config/notation.tex": "86eb2713bdda344ef4b08600a47ad254ea206f8d7e2dbe1134e611ba5328c8af",
     "config/metadata.tex": "949baf1cb9c666b2baaf0b386429216136e48c5f854400821870c21bd9d0585b",
     "sections/abstract.tex": "6d8e11c933bb1d0db1d09ac55f41b389efbec187369fac9d1d8e7dd056bc9853",
-    "sections/introduction.tex": "d664dd6ccdb0d9b4103c4b08c0881d2875049ac4d5bb73b930d882338801429a",
+    "sections/introduction.tex": "0650e0b2550f23ccffbaec1cadf2686f37412c9d85d9fa9bf89ec2e39208ef97",
     "sections/related.tex": "bdf1b6ad7b38e2f934acb3fcaa438450434e728f259b4ff0894db84920333f61",
     "sections/contexts-and-bonds.tex": "56686f5e3dccb3dfdbb379eb6e9d6b7222d0e3a2e4d1d74a0d426b3cbb1e2b74",
     "sections/composition.tex": "2fa495d70984a9149eff61aa9e4d036f9168923737201b6b5b8614775b97e236",
@@ -881,8 +881,8 @@
     "sections/parts/subcontext-monics-epics.tex": "dac13b18f0944d88493cb79144b5b6c6823cc5fc4cbe4d4b8a513ac9afaf0a14",
     "sections/parts/subcontext-restrictions.tex": "60e8e5eacf0ad2f82ea1cab99053b7579f42ffcc05f77740addaab70b87edde3",
     "sections/parts/subcontext-images.tex": "90f0fb9c98d73f30fda664fac024dabf41fdc3cfa59f6a232f086aca5ef41c96",
-    "sections/discussion.tex": "502e188c2f2cbf60e0b378b420d806a13577b50e2c88d185c84d782a505547dd",
+    "sections/discussion.tex": "7979c2474540ec8cbc46c1a6805eb537cdcf4ebbf9aba3c80fce91b578f885c2",
     "sections/conclusion.tex": "e3f011e3a7ece3a331008c8cf72300701f89d25a4774f290f07c8a8df9640688",
-    "sections/ai-assistance.tex": "8e7cfa04257e16eff055a0bd869f161f9b9c43f4890444a38cb0a323793b9293"
+    "sections/ai-assistance.tex": "39fe8f3c001609334b81a855f1d65e6db88e9e6c3ccb66bd993f3694f26abe40"
   }
 }

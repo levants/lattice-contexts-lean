@@ -388,7 +388,7 @@
       "line": 19,
       "statement_sha256": "5216e3cd85bb189c69850a08a188103a351f9181623356c6ba6b8c0a8befade9",
       "proofs": [
-        "667a0ecd2ae343f43804d381d4c098f678389c58aadc3c88681fd0e3aa853f8a"
+        "4f34814d6ed4b4f5586787d254796f8ee8322abd9ef41954fc1fd82d7ce96b14"
       ]
     },
     {
@@ -836,7 +836,7 @@
       "scope": "active",
       "aliases": [],
       "file": "sections/discussion.tex",
-      "line": 48,
+      "line": 50,
       "statement_sha256": "0a1968754d8ed0959f8d10872552b789707a8ad53af5cf6330b4ac2ebbf9b261",
       "proofs": [
         "84837d81ee6c2d82e1ce4cfb6e0764048e867d7d191778dab0406564b487a9e4"
@@ -847,17 +847,17 @@
   "formalization_evidence_sha256": "2ec95e94820ed7bab46860bdb5d752b3e99fbd6024562348a2f3a401ca7de7c3",
   "manuscript_sources_sha256": {
     "bondcatpownorms.tex": "7a62d620b48bea5685937c3cc81fc8a2c14384cf5500e6705b1d9b26bebdfd34",
-    "config/preamble.tex": "e46afb0601b901391f410d81831d98d1c07492f13f009fdeef06ef162d033e27",
+    "config/preamble.tex": "8e3c91d5f19553f1cf87d9c026d92f6b35f2ff3ef05d03eaffc037b5b80b1f0e",
     "config/external-references.tex": "61e3e9e01afa80e3bf79463992ca5adf6a4d5bc5a8069f3cd881329b6bdef802",
     "config/notation.tex": "86eb2713bdda344ef4b08600a47ad254ea206f8d7e2dbe1134e611ba5328c8af",
-    "config/metadata.tex": "3a3731ca52fdd9f5e56d6b3fed12790f347eda4c37a742b40846a1f9df29e49d",
+    "config/metadata.tex": "949baf1cb9c666b2baaf0b386429216136e48c5f854400821870c21bd9d0585b",
     "sections/abstract.tex": "6d8e11c933bb1d0db1d09ac55f41b389efbec187369fac9d1d8e7dd056bc9853",
     "sections/introduction.tex": "d664dd6ccdb0d9b4103c4b08c0881d2875049ac4d5bb73b930d882338801429a",
     "sections/related.tex": "bdf1b6ad7b38e2f934acb3fcaa438450434e728f259b4ff0894db84920333f61",
     "sections/contexts-and-bonds.tex": "56686f5e3dccb3dfdbb379eb6e9d6b7222d0e3a2e4d1d74a0d426b3cbb1e2b74",
     "sections/composition.tex": "2fa495d70984a9149eff61aa9e4d036f9168923737201b6b5b8614775b97e236",
     "sections/parts/composition-introduction.tex": "8f0093ac75d199eceb8b8787c54f45b72cca1e49db44249d547589bdc1a41c63",
-    "sections/parts/composition-formulas.tex": "d02effbec7c2714ad746636efc98a91f7a2ff9bbf27a86acc348efc5190df754",
+    "sections/parts/composition-formulas.tex": "9b039cff36160cbd56a802a79b7b9e5d27aabf9931d9fecb7569b971e18c46bb",
     "sections/parts/classical-composition.tex": "2d8f0d12c58bd596a44d921d55aacc5e6cacd3d02160a81d9e487e6c6d0e6fda",
     "sections/parts/composition-closure.tex": "6ed62c7ea02bcf50b522c9fa5c2acb1fdf43573c3f80cfebffb2340c9ff07945",
     "sections/parts/composition-laws.tex": "c4e1786251ad09ae6878d174105dd51d650321fb52e92a1c8aa6b0f86aa16663",
@@ -868,7 +868,7 @@
     "sections/parts/adjoint-equivalences.tex": "b3ee74f31913a2a8bb88a763e696bb11e5e5807a182eddb8350aed55cd701c77",
     "sections/infomorphisms.tex": "921398b4efb752d39373c6bf3c7a612d4d2bab2e3e614876ed6655d055f9c57e",
     "sections/bonds-and-infomorphisms.tex": "560ba6ba6df479c077d7b58ece48ec40bb117b925c3d5f02792cbbdc127e6bb7",
-    "sections/induced-bonds.tex": "f3697bfc0a89e91f5fd35e829e0b33422657a369a0ea4799bd05b3da72571870",
+    "sections/induced-bonds.tex": "56f558ba92938b4f13a96c8660bea7a9523e00cf57be0065b6603972bec5b8c9",
     "sections/representatives.tex": "772d4102b467b4b843115465bfc2eefd4981aeda6e176234c44e142a65fe8c27",
     "sections/bonds-as-a-quotient.tex": "46a45a97eaf1f349008598cf66dbf6dd099b40cf22a35c26bd77aa07946674cb",
     "sections/terminal-obstruction.tex": "152b84aa2962296b9e17c136a08e4b9b6facf4da92ea649693a6c37a32442759",
@@ -881,8 +881,8 @@
     "sections/parts/subcontext-monics-epics.tex": "dac13b18f0944d88493cb79144b5b6c6823cc5fc4cbe4d4b8a513ac9afaf0a14",
     "sections/parts/subcontext-restrictions.tex": "60e8e5eacf0ad2f82ea1cab99053b7579f42ffcc05f77740addaab70b87edde3",
     "sections/parts/subcontext-images.tex": "90f0fb9c98d73f30fda664fac024dabf41fdc3cfa59f6a232f086aca5ef41c96",
-    "sections/discussion.tex": "9bd5d54eafe6680051a41780490fdc4db749e0499087b3707495da21a02be117",
+    "sections/discussion.tex": "502e188c2f2cbf60e0b378b420d806a13577b50e2c88d185c84d782a505547dd",
     "sections/conclusion.tex": "e3f011e3a7ece3a331008c8cf72300701f89d25a4774f290f07c8a8df9640688",
-    "sections/ai-assistance.tex": "92fbdd8cc00d56ebea53f4f6b32e7615e10970d54689eacb9414ccbc9e10de02"
+    "sections/ai-assistance.tex": "8e7cfa04257e16eff055a0bd869f161f9b9c43f4890444a38cb0a323793b9293"
   }
 }

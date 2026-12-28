@@ -788,7 +788,7 @@
         "eq:subcontexts-orthogonal-diagonal"
       ],
       "file": "sections/parts/subcontext-images.tex",
-      "line": 299,
+      "line": 295,
       "statement_sha256": "1e7c1c415aa2b9b0c27ca5aa54f15b8dd53f84a4dd457850e51050a9e1622eed",
       "proofs": [
         "322e767c90259e069a530ece8715d8e9eeb05b44e679a2ff8cee1c564a47f3ab"
@@ -800,7 +800,7 @@
       "scope": "active",
       "aliases": [],
       "file": "sections/parts/subcontext-images.tex",
-      "line": 347,
+      "line": 343,
       "statement_sha256": "07019ffc134ab9525c3751bf05a222405c3ad0185cf0773c14f32a6386de07be",
       "proofs": [
         "46decebf2dd139bc1b73493c629b3a62b4a2f2ee2d2e7a514f9b9f1fcbbae590"
@@ -812,7 +812,7 @@
       "scope": "active",
       "aliases": [],
       "file": "sections/parts/subcontext-images.tex",
-      "line": 426,
+      "line": 422,
       "statement_sha256": "512409945804062f8d05d5d8c384c4a1c1c9b241852015431ba7c1cb88557190",
       "proofs": [
         "a88b96e73075e7221c6d7f7bf5ff3d85405cf0dda6ff8b279d2459940d637a93"
@@ -824,7 +824,7 @@
       "scope": "active",
       "aliases": [],
       "file": "sections/parts/subcontext-images.tex",
-      "line": 477,
+      "line": 473,
       "statement_sha256": "826c36c2e3ec66bc32ef34526f4c370ef793e12d62397bdd48590f9a24cd544f",
       "proofs": [
         "25c4d2e0f94e3c0aed6be25749bc72be596d49055e6810cd502915131ae92690"
@@ -880,9 +880,9 @@
     "sections/subcontexts-and-images.tex": "06bca8d7378f4974d818a9b4c976d51f69daf55fa0fb880c5de0b18958a77f5b",
     "sections/parts/subcontext-monics-epics.tex": "dac13b18f0944d88493cb79144b5b6c6823cc5fc4cbe4d4b8a513ac9afaf0a14",
     "sections/parts/subcontext-restrictions.tex": "60e8e5eacf0ad2f82ea1cab99053b7579f42ffcc05f77740addaab70b87edde3",
-    "sections/parts/subcontext-images.tex": "90f0fb9c98d73f30fda664fac024dabf41fdc3cfa59f6a232f086aca5ef41c96",
+    "sections/parts/subcontext-images.tex": "46527bd8bccb0f3afbf9eb0794eee7f307ad08ac230d38bb63cfaa2186bd88d7",
     "sections/discussion.tex": "7979c2474540ec8cbc46c1a6805eb537cdcf4ebbf9aba3c80fce91b578f885c2",
     "sections/conclusion.tex": "e3f011e3a7ece3a331008c8cf72300701f89d25a4774f290f07c8a8df9640688",
-    "sections/ai-assistance.tex": "93f6ce8ea8d58581b482493df6428d1a64c9679e25202033ec614dc1991cce19"
+    "sections/ai-assistance.tex": "d9540fa326ee8d3b8cc9b21989805723424d9612c98579abe7a7f5628ef79595"
   }
 }

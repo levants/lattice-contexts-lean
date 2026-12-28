@@ -1,7 +1,7 @@
 # Lattice-Theoretic Bonds: Functional Normalization and Image Factorization
 
 Lean formalization accompanying the paper by Levan Tsinadze.
-Release `bondcatpownorms-v1.13` pins Lean 4.37.0, Mathlib v4.37.0
+Release `bondcatpownorms-v1.14` pins Lean 4.37.0, Mathlib v4.37.0
 and the dependency revisions in [lake-manifest.json](lake-manifest.json).
 Each paper in the containing repository is an independent Lake project.
 

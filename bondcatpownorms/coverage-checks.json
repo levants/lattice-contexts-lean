@@ -578,7 +578,7 @@
       "line": 7,
       "statement_sha256": "c7e5411c05eb6c24ccaf09ad8ac298866d0633ad825f71eb01d7e8795d4f881c",
       "proofs": [
-        "f38bfac6a2ccd17a2b85a8024e2e3ce660d3f1cdf218c78e800926712e16cd35"
+        "590350945ad9bfed1e5747deb58bb2d21915747cc9eeae0911fafcb06df2565e"
       ]
     },
     {
@@ -852,7 +852,7 @@
     "config/notation.tex": "86eb2713bdda344ef4b08600a47ad254ea206f8d7e2dbe1134e611ba5328c8af",
     "config/metadata.tex": "3a3731ca52fdd9f5e56d6b3fed12790f347eda4c37a742b40846a1f9df29e49d",
     "sections/abstract.tex": "10d9614c417677e4eeb88350cd4641fdccfe009c6145f6b768eab5ec5b818bdb",
-    "sections/introduction.tex": "23863376adac421dec2f3286986a513e1dabce75acbfe9053464d81099518f99",
+    "sections/introduction.tex": "d664dd6ccdb0d9b4103c4b08c0881d2875049ac4d5bb73b930d882338801429a",
     "sections/related.tex": "bdf1b6ad7b38e2f934acb3fcaa438450434e728f259b4ff0894db84920333f61",
     "sections/contexts-and-bonds.tex": "56686f5e3dccb3dfdbb379eb6e9d6b7222d0e3a2e4d1d74a0d426b3cbb1e2b74",
     "sections/composition.tex": "2fa495d70984a9149eff61aa9e4d036f9168923737201b6b5b8614775b97e236",
@@ -875,7 +875,7 @@
     "sections/quotient.tex": "6d6fea55ca53b5c370e030ea22978d2d083714e5c470d0e56a859c0658700441",
     "sections/transposition-and-duality.tex": "e9a27c50b322c0415afb340f35ced225f75a0d4f52d72bcaee81289d7784da3c",
     "sections/transposed-contexts.tex": "77f96a9df793c652ce104b80051b17d0a87621ff1855fd22b3cf97d583d4822d",
-    "sections/self-duality.tex": "a0792d6b0b8b2acc6787909d4bec9bbf561c2cc85b03b5a14fbb96f9271fa524",
+    "sections/self-duality.tex": "33807134b20b277e34e87c937906dde3eda3eb9d1a71d845851287909603938a",
     "sections/dual-bonds.tex": "70a06ea2660703105798fc55144397848059d556a6683e96cf2eb24f71827450",
     "sections/subcontexts-and-images.tex": "06bca8d7378f4974d818a9b4c976d51f69daf55fa0fb880c5de0b18958a77f5b",
     "sections/parts/subcontext-monics-epics.tex": "dac13b18f0944d88493cb79144b5b6c6823cc5fc4cbe4d4b8a513ac9afaf0a14",
@@ -883,6 +883,6 @@
     "sections/parts/subcontext-images.tex": "90f0fb9c98d73f30fda664fac024dabf41fdc3cfa59f6a232f086aca5ef41c96",
     "sections/discussion.tex": "9bd5d54eafe6680051a41780490fdc4db749e0499087b3707495da21a02be117",
     "sections/conclusion.tex": "e3f011e3a7ece3a331008c8cf72300701f89d25a4774f290f07c8a8df9640688",
-    "sections/ai-assistance.tex": "0ace8c83f7999aee463c974823911c84ccd898ce0b287bf57138d7fde75f18a6"
+    "sections/ai-assistance.tex": "f89d3956077a880de17075810343f0c80bd1b3ced24b8f27674f7e7147434545"
   }
 }

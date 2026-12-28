@@ -908,6 +908,12 @@
       ]
     },
     {
+      "topic": "Before Corollary 10.17, the principal ideals of a retained object and its row generator form a classical concept. Its intent is the row of the restriction.",
+      "declarations": [
+        "BondChecks.JoinImages.selected_concept_row"
+      ]
+    },
+    {
       "topic": "Two-point inequality polarity after the subobject classification. False represents point 1 and true represents point 2.",
       "declarations": [
         "BondChecks.TwoPoints.all_closed",

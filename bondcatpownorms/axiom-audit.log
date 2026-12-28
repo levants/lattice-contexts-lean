@@ -570,6 +570,7 @@
 'BondChecks.JoinImages.carrierOrder' depends on axioms: [Classical.choice]
 'BondChecks.JoinImages.carrierLattice' depends on axioms: [Classical.choice]
 'BondChecks.JoinImages.restricted' depends on axioms: [propext, Classical.choice]
+'BondChecks.JoinImages.selected_concept_row' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.JoinImages.embed' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.JoinImages.embed_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BondChecks.JoinImages.embed_image' depends on axioms: [propext, Classical.choice, Quot.sound]

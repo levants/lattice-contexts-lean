@@ -570,6 +570,7 @@ import BondChecksSubobjects
 #print axioms BondChecks.JoinImages.carrierOrder
 #print axioms BondChecks.JoinImages.carrierLattice
 #print axioms BondChecks.JoinImages.restricted
+#print axioms BondChecks.JoinImages.selected_concept_row
 #print axioms BondChecks.JoinImages.embed
 #print axioms BondChecks.JoinImages.embed_mono
 #print axioms BondChecks.JoinImages.embed_image

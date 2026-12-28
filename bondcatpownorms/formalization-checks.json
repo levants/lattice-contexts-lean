@@ -1,8 +1,8 @@
 {
   "root_module": "BondChecksSubobjects",
   "lean_version": "Lean (version 4.37.0, arm64-apple-darwin24.6.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)",
-  "theorem_count": 455,
-  "audited_declaration_count": 736,
+  "theorem_count": 456,
+  "audited_declaration_count": 737,
   "theorems": [
     {
       "name": "BondChecks.Bond.ext",
@@ -2069,58 +2069,64 @@
       "line": 51
     },
     {
+      "name": "BondChecks.JoinImages.selected_concept_row",
+      "kind": "theorem",
+      "file": "BondChecksSubobjects.lean",
+      "line": 114
+    },
+    {
       "name": "BondChecks.JoinImages.embed_image",
       "kind": "theorem",
       "file": "BondChecksSubobjects.lean",
-      "line": 116
+      "line": 135
     },
     {
       "name": "BondChecks.JoinImages.mk_image",
       "kind": "theorem",
       "file": "BondChecksSubobjects.lean",
-      "line": 130
+      "line": 149
     },
     {
       "name": "BondChecks.JoinImages.order_test",
       "kind": "theorem",
       "file": "BondChecksSubobjects.lean",
-      "line": 138
+      "line": 157
     },
     {
       "name": "BondChecks.TwoPoints.all_closed",
       "kind": "theorem",
       "file": "BondChecksSubobjects.lean",
-      "line": 167
+      "line": 186
     },
     {
       "name": "BondChecks.TwoPoints.chain_card",
       "kind": "theorem",
       "file": "BondChecksSubobjects.lean",
-      "line": 184
+      "line": 203
     },
     {
       "name": "BondChecks.TwoPoints.chain_iff",
       "kind": "theorem",
       "file": "BondChecksSubobjects.lean",
-      "line": 200
+      "line": 219
     },
     {
       "name": "BondChecks.TwoPoints.chain_admissible",
       "kind": "theorem",
       "file": "BondChecksSubobjects.lean",
-      "line": 221
+      "line": 240
     },
     {
       "name": "BondChecks.TwoPoints.no_point_restriction",
       "kind": "theorem",
       "file": "BondChecksSubobjects.lean",
-      "line": 232
+      "line": 251
     },
     {
       "name": "BondChecks.TwoPoints.chain_range",
       "kind": "theorem",
       "file": "BondChecksSubobjects.lean",
-      "line": 257
+      "line": 276
     },
     {
       "name": "BondChecks.UniquenessChecks.composite_target_closure",
@@ -6157,94 +6163,100 @@
       "line": 97
     },
     {
+      "name": "BondChecks.JoinImages.selected_concept_row",
+      "kind": "theorem",
+      "file": "BondChecksSubobjects.lean",
+      "line": 114
+    },
+    {
       "name": "BondChecks.JoinImages.embed",
       "kind": "definition",
       "file": "BondChecksSubobjects.lean",
-      "line": 110
+      "line": 129
     },
     {
       "name": "BondChecks.JoinImages.embed_mono",
       "kind": "definition",
       "file": "BondChecksSubobjects.lean",
-      "line": 113
+      "line": 132
     },
     {
       "name": "BondChecks.JoinImages.embed_image",
       "kind": "theorem",
       "file": "BondChecksSubobjects.lean",
-      "line": 116
+      "line": 135
     },
     {
       "name": "BondChecks.JoinImages.mk_image",
       "kind": "theorem",
       "file": "BondChecksSubobjects.lean",
-      "line": 130
+      "line": 149
     },
     {
       "name": "BondChecks.JoinImages.order_test",
       "kind": "theorem",
       "file": "BondChecksSubobjects.lean",
-      "line": 138
+      "line": 157
     },
     {
       "name": "BondChecks.JoinImages.classification",
       "kind": "definition",
       "file": "BondChecksSubobjects.lean",
-      "line": 145
+      "line": 164
     },
     {
       "name": "BondChecks.TwoPoints.all_closed",
       "kind": "theorem",
       "file": "BondChecksSubobjects.lean",
-      "line": 167
+      "line": 186
     },
     {
       "name": "BondChecks.TwoPoints.chain",
       "kind": "definition",
       "file": "BondChecksSubobjects.lean",
-      "line": 180
+      "line": 199
     },
     {
       "name": "BondChecks.TwoPoints.chain_card",
       "kind": "theorem",
       "file": "BondChecksSubobjects.lean",
-      "line": 184
+      "line": 203
     },
     {
       "name": "BondChecks.TwoPoints.chain_iff",
       "kind": "theorem",
       "file": "BondChecksSubobjects.lean",
-      "line": 200
+      "line": 219
     },
     {
       "name": "BondChecks.TwoPoints.chain_admissible",
       "kind": "theorem",
       "file": "BondChecksSubobjects.lean",
-      "line": 221
+      "line": 240
     },
     {
       "name": "BondChecks.TwoPoints.no_point_restriction",
       "kind": "theorem",
       "file": "BondChecksSubobjects.lean",
-      "line": 232
+      "line": 251
     },
     {
       "name": "BondChecks.TwoPoints.pointExtents",
       "kind": "definition",
       "file": "BondChecksSubobjects.lean",
-      "line": 245
+      "line": 264
     },
     {
       "name": "BondChecks.TwoPoints.chainSubobject",
       "kind": "definition",
       "file": "BondChecksSubobjects.lean",
-      "line": 253
+      "line": 272
     },
     {
       "name": "BondChecks.TwoPoints.chain_range",
       "kind": "theorem",
       "file": "BondChecksSubobjects.lean",
-      "line": 257
+      "line": 276
     },
     {
       "name": "BondChecks.UniquenessChecks.composite_target_closure",
@@ -9571,6 +9583,11 @@
       "propext",
       "Classical.choice"
     ],
+    "BondChecks.JoinImages.selected_concept_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "BondChecks.JoinImages.embed": [
       "propext",
       "Classical.choice",
@@ -10246,7 +10263,7 @@
     "BondChecksMonics.lean": "09572dc2cfbdc1e6ae8b85155d645a3613d423f8bc59e973987f95124bea84c6",
     "BondChecksRevision.lean": "318785946def62ed65f5f822c83a2adb1233b99a509694efaf5562bad713b810",
     "BondChecksSubcontexts.lean": "3934cd6cd5762c74d3cc7aec9c477a8364d8f657e022cc69be002de80dfe007a",
-    "BondChecksSubobjects.lean": "a18a8c9c423405dfbb6de6000fd15cbce82f055d79164263636a3da53e93368a",
+    "BondChecksSubobjects.lean": "96cc580fc4051e9e4a9377f27c6d6a06e1e00a09fff46595825fa9a16b9ff2cd",
     "BondChecksUniqueness.lean": "cd3a04e5b179a49528b824ae2ec915c8cb05d4c2af048537b1180d4382d8430a",
     "CharacterizationsChecks/Category.lean": "1937d3c69743086e8a1a0c2b5a85672f60d73ba8771ca3f089daea7c5ca6dd54",
     "CharacterizationsChecks/Completion.lean": "a6032546e8eb9393664f119e186187abf07cc70e5fbd04414340d4edb3022e5b",
@@ -10254,7 +10271,7 @@
     "CharacterizationsChecks/Context.lean": "c4dff59344c49e2f9fa64f6932130d619168d11c4650f8c609398d25b1859688",
     "CharacterizationsChecks/Order.lean": "b0430f90570fd7c8c26b2e19d7813231b3234d1a909303a44d5a4f103376aea3",
     "CharacterizationsChecks/Quotient.lean": "c88fd2422fb0ae7b9ac06c43b3b6583a392376abe4374024e9e5c89fc62d5857",
-    "AxiomAudit.lean": "5aeb3edcf02e0178eac44731915b97f5516f9d0815a465c9916d51addc1cf2df",
+    "AxiomAudit.lean": "6987381c69ff0d1a7291da81ef2a18438586b4e0c02b30e32ae37e12a9ba4180",
     "lakefile.toml": "b0d432b6cbb0be42b75dc431417c1122874e3dba460d2561900f3e2c1c9a18b7",
     "lake-manifest.json": "1b34dd39b032e0a66a06a0baa38eaa3dd6ae6bf045199f7ded253bebd426fcae",
     "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e"

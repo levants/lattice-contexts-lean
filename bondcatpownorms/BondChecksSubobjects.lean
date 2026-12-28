@@ -106,6 +106,25 @@ noncomputable def restricted : Context (Carrier S) V := by
   rw [J.incidence_iff_le_F, show J.F (J.c a) = J.F a from J.FGF a]
   exact (J.incidence_iff_le_F _ _).mp (J.join_left _ t (fun _ ⟨b, hb, he⟩ ↦ he ▸ ht b hb))
 
+/-- The rows used before Corollary 10.17, in the notation of Lemma 5.1.
+For a retained object b, the two principal ideals form a classical
+concept. Membership in its intent gives exactly the restricted incidence.
+This checks the comparison with the first step of Kauer and Krupka's
+construction, without assuming closure under ambient meets. -/
+theorem selected_concept_row (b : Carrier S) :
+    up J.incidence (fun y ↦ y ⊑ b.val) = (fun v ↦ v ⊑ J.F b.val) ∧
+    down J.incidence (fun v ↦ v ⊑ J.F b.val) = (fun y ↦ y ⊑ b.val) ∧
+    (∀ v, v ⊑ J.F b.val ↔ (restricted S).incidence b v) := by
+  refine ⟨?_, ?_, fun v ↦ (J.incidence_iff_le_F b.val v).symm⟩
+  · funext v
+    apply propext
+    rw [up_principal, sup_principal]
+  · funext y
+    apply propext
+    rw [down_principal, sup_principal]
+    change (y ⊑ J.c b.val) ↔ _
+    rw [S.property.1 _ b.property]
+
 /-- A monomorphism with the retained incidence and the original attributes. -/
 noncomputable def embed : ofContext (restricted S) ⟶ ofContext J :=
   inclusionBond J (restricted S) Subtype.val (fun _ _ ↦ Iff.rfl)

@@ -125,6 +125,9 @@ In [BondChecksSubobjects.lean](BondChecksSubobjects.lean), the predicate
 `JoinImages.Admissible` requires closed elements and closure under joins
 computed by applying the target closure to an ambient supremum. This
 includes the empty supremum. The order on the subtype is inherited.
+`selected_concept_row` identifies the classical concept of a retained
+extent via its two principal ideals and verifies that its intent is
+exactly the corresponding row of the restricted incidence.
 `embed_image` verifies the range of the restriction with unchanged
 attributes. `order_test` reads factorization as inclusion, and
 `classification` gives the order isomorphism on Mathlib's `Subobject`.
